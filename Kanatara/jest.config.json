@@ -1,0 +1,19 @@
+{
+  "testEnvironment": "jsdom",
+  "setupFilesAfterEnv": ["@testing-library/jest-dom"],
+  "moduleNameMapper": {
+    "^@/(.*)$": "<rootDir>/$1",
+    "\\.module\\.css$": "identity-obj-proxy"
+  },
+  "testMatch": ["**/__tests__/**/*.test.(ts|tsx)"],
+  "collectCoverageFrom": [
+    "components/**/*.{ts,tsx}",
+    "pages/**/*.{ts,tsx}",
+    "!**/node_modules/**",
+    "!**/.next/**",
+    "!**/*.d.ts"
+  ],
+  "transform": {
+    "^.+\\.(t|j)sx?$": "@swc/jest"
+  }
+}

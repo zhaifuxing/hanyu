@@ -1,0 +1,26 @@
+[
+  {
+    "day": 3,
+    "title": "1",
+    "level": "中级",
+    "cover": "/uploads/1774928245158-屏幕截图 2026-03-24 150301.png",
+    "fullVideo": "/uploads/1774928245092-320.mp4",
+    "segment": "/uploads/1774928245135-320.mp4",
+    "sentences": [
+      {
+        "korean": "한국어 문장",
+        "chinese": "中文翻译",
+        "words": [
+          "단어1",
+          "단어2"
+        ],
+        "note": "语法说明"
+      }
+    ],
+    "ownerRole": "teacher",
+    "isPublished": true,
+    "id": 1774928245161,
+    "createdAt": "2026-03-31T03:37:25.161Z",
+    "updatedAt": "2026-03-31T03:37:25.161Z"
+  }
+]

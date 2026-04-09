@@ -1,0 +1,101 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           Int            @id @default(autoincrement())
+  email        String         @unique
+  // 关键：将代码里的 passwordHash 映射到数据库里的 password 字段，以匹配 Python 代码
+  passwordHash String         @map("password") 
+  role         UserRole       @default(STUDENT)  // 用户角色：学生、教师、创作者
+  inviteCode   InviteCode     @relation(fields: [inviteCodeId], references: [id])
+  inviteCodeId Int
+  points       Points?
+  tasks        Task[]
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+  progress     WordProgress[]
+  videos       Video[]        // 创作者上传的视频
+
+  @@map("users") // 强制表名为 users
+}
+
+enum UserRole {
+  STUDENT    // 学生
+  TEACHER    // 教师
+  CREATOR    // 内容创作者（韩语博主）
+}
+
+model Video {
+  id          Int      @id @default(autoincrement())
+  title       String
+  description String?
+  day         Int      @unique  // 第几天的课程
+  level       String   @default("中级")  // 难度等级
+  coverUrl    String?  // 封面图片 URL
+  videoUrl    String   // 完整视频 URL
+  segmentUrl  String   // 片段视频 URL
+  originUrl   String?  // 原始链接（如 YouTube）
+  sentences   Json     // 句子学习内容（JSON 格式存储）
+  isPublished Boolean  @default(false)  // 是否发布
+  creator     User     @relation(fields: [creatorId], references: [id])
+  creatorId   Int
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("videos")
+}
+
+model InviteCode {
+  id        Int      @id @default(autoincrement())
+  code      String   @unique
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+  users     User[]
+
+  @@map("invite_codes")
+}
+
+model Task {
+  id          Int       @id @default(autoincrement())
+  title       String
+  description String?
+  points      Int       @default(10)
+  completed   Boolean   @default(false)
+  user        User?     @relation(fields: [userId], references: [id])
+  userId      Int?
+  completedAt DateTime?
+  createdAt   DateTime  @default(now())
+
+  @@map("tasks")
+}
+
+model Points {
+  id        Int      @id @default(autoincrement())
+  total     Int      @default(0)
+  user      User     @relation(fields: [userId], references: [id])
+  userId    Int      @unique
+  updatedAt DateTime @updatedAt
+
+  @@map("points")
+}
+
+model WordProgress {
+  id        Int      @id @default(autoincrement())
+  userId    Int
+  user      User     @relation(fields: [userId], references: [id])
+  bookId    String
+  wordId    String
+  status    String   // 'known', 'fuzzy', 'unknown'
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, bookId, wordId])
+  @@index([userId])
+
+  @@map("word_progress") // 强制表名为 word_progress
+}

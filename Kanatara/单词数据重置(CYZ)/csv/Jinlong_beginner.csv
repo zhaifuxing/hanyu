@@ -1,0 +1,1039 @@
+﻿unit_no,unit_title,order,item_type,headword,pos,gloss,example_ko,example_zh,notes,relations
+1,UNIT 1,1,word,꺼내다,verb,拿出;;掏出,가방에서 책을 꺼냈습니다.,从包里掏出了书。,"hanja_origin:拿出, 摘出",
+1,UNIT 1,2,word,자주,adverb,常常;;经常,저는 요즘 카페에 자주 갑니다.,我最近常去咖啡厅。,"hanja_origin:常常, 经常",synonym:늘:经常
+1,UNIT 1,3,word,설렁탕,noun,牛杂碎汤,저는 설렁탕을 가장 좋아합니다.,我最喜欢牛杂碎汤。,hanja_origin:牛杂碎汤,
+1,UNIT 1,4,word,별,noun,星星,밤하늘에 별들이 반짝입니다.,夜空中，星星闪闪发亮。,hanja_origin:星星,
+1,UNIT 1,5,word,벚꽃,noun,樱花,벚꽃 축제가 열렸습니다.,樱花庆典开幕了。,hanja_origin:樱花,
+1,UNIT 1,6,word,피다,verb,开;;长,복숭아 꽃이 피었습니다.,桃花开了。,"hanja_origin:(花)开, 长",
+1,UNIT 1,7,word,샤워,noun,淋浴,매일 아침 일어나면 샤워를 합니다.,每天早上起床后先淋浴。,loanword:(shower) 淋浴,
+1,UNIT 1,8,word,시작하다,verb,开始,저는 요즘 한국어 공부를 시작했습니다.,我最近开始学习韩语。,hanja_origin:(試作) 开始,
+1,UNIT 1,9,word,부인,noun,夫人,부인도 함께 오세요.,与您的夫人一起来吧。,hanja_origin:(婦人) 夫人,
+1,UNIT 1,10,word,발,noun,脚;;足,손과 발이 차갑습니다.,手脚冰凉。,"hanja_origin:脚, 足",synonym:발가락:脚趾
+1,UNIT 1,11,word,모르다,verb,不知道;;不懂,모르는 단어는 사전을 찾습니다.,不懂的单词查词典。,"hanja_origin:不知道, 不懂",antonym:알다:知道
+1,UNIT 1,12,word,좀,adverb,稍微,,,hanja_origin:稍微,
+1,UNIT 1,13,word,가격,adjective,价格有点贵,가격이 좀 비쌉니다.,价格有点贵。,,
+1,UNIT 1,14,word,나오다,verb,出来;;走出,2번 출구로 나오십시오.,请从2号口出来吧。,hanja_origin:出,synonym:들어가다:进去
+1,UNIT 1,15,word,따로,adverb,单独;;各自,따로 운동할 시간이 없습니다.;;따로 계산해 주세요.,没有单独做运动的时间。;;请分开结账。,hanja_origin:单独，各自,
+1,UNIT 1,16,word,문구점,noun,文具店,문구점에 가서 새학기 학용품을 샀습니다.,去文具店买了新学期的文具。,hanja_origin:文具店,
+1,UNIT 1,17,word,딸,noun,女儿,아들 딸과 함께 살고 있습니다.,跟儿女住在一起。,hanja_origin:女儿,
+1,UNIT 1,18,word,오리,noun,鸭子,많은 사람들이 겨울철에 오리털 패딩을 즐겨 입습니다.,很多人在冬天喜欢穿羽绒服。,hanja_origin:鸭子,
+1,UNIT 1,19,word,농구,noun,篮球,농구는 실내와 야외에서 모두 할 수 있는 운동입니다.;;내일 같이 농구 보러 갈래요?,打篮球是室内和室外都可以进行的运动。;;明天一起去看打篮球怎么样？,hanja_origin:篮球,
+1,UNIT 1,20,word,놀라다,verb,吃惊,소식을 듣고 깜짝 놀랐습니다.,听到消息吓了一跳。,hanja_origin:吃惊,
+1,UNIT 1,21,word,직장,noun,职场;;公司;;单位,직장생활에서 스트레스를 많이 받습니다.,在职场生活中受到很大压力。,hanja_origin:职场，公司，单位,
+1,UNIT 1,22,word,국제,noun,国际,올해 완도에서 국제박람회가 열립니다.,今年将在완도举行国际博览会。,hanja_origin:国际,synonym:국내:国内
+1,UNIT 1,23,word,이모,noun,姨妈,"어린 시절, 이모네 집에 자주 놀러 갔습니다.",小时候常去姨妈家玩。,hanja_origin:姨母,synonym:이모부:姨父
+1,UNIT 1,24,word,동물,noun,动物,동물원의 동물들이 크리스마스를 맞이해 깜짝 선물을 받았습니다.,动物园里的动物们迎接圣诞节，收到了意想不到的礼物。,hanja_origin:动物,synonym:동식물:动植物
+1,UNIT 1,25,word,인터넷,noun,互联网,,,loanword:internet,
+1,UNIT 1,26,word,유학,noun,留学,저는 내년에 한국으로 유학을 갑니다.,我明年去韩国留学,hanja_origin:留学,synonym:유학생:留学生
+1,UNIT 1,27,word,끓이다,verb,烧开,저는 라면을 끓일 때 계란을 꼭 넣습니다.,我煮方便面时，一定放鸡蛋,hanja_origin:烧开,
+1,UNIT 1,28,word,환자,noun,患者,현재 독감 환자가 매주 늘어나고 있습니다.,目前流感患者的人数每周递增,hanja_origin:患者,
+1,UNIT 1,29,word,빼다,verb,减去,건강한 운동과 식단으로 살을 빼려고 합니다.,想通过健康的运动和食谱减肥,hanja_origin:减去,antonym:더하다:添加
+1,UNIT 1,30,word,어울리다,verb,协调；相配,단발머리도 잘 어울리시네요.,短发也很适合您啊,"hanja_origin:协调, 相配",
+1,UNIT 1,31,word,마지막,noun,最后,마지막 차는 언제입니까?,最后一班车是几点?,hanja_origin:最后,
+1,UNIT 1,32,word,콩,noun,大豆,콩으로 두부를 만듭니다.,用大豆做豆腐,hanja_origin:大豆,
+1,UNIT 1,33,word,출근하다,verb,上班,저는 요즘 자전거를 타고 출근합니다.,我最近骑自行车上班,hanja_origin:出勤,
+1,UNIT 1,34,word,드시다,verb,吃（敬语）,점심은 맛있게 드셨어요?,午饭吃得好吗?,hanja_origin:吃（敬语）,synonym:먹다:吃
+1,UNIT 1,35,word,외국,noun,外国,저는 외국에 여행을 자주 갑니다.,我经常去外国旅游,hanja_origin:外国,synonym:외국어:外语;;synonym:외국인:外国人
+1,UNIT 1,36,word,각,noun,各,각 지역의 대표 빵을 소개해 주시겠어요?,能介绍一下各地区的代表性面包吗?,hanja_origin:各,
+1,UNIT 1,37,word,브라질,noun,巴西,브라질은 축구와 삼바로 유명합니다.,巴西以足球和桑巴闻名,loanword:Brazil,
+1,UNIT 1,38,word,추억,noun,回忆,잊지 못할 추억이 많습니다.,有很多难忘的回忆,hanja_origin:回忆,
+1,UNIT 1,39,word,기억,unknown,,,,hanja_origin:记忆,
+1,UNIT 1,40,word,제주도,noun,济州岛,· 제주도에 한 번 가 보고 싶습니다.,我想去济州岛看看。,hanja_origin:濟州島,
+1,UNIT 1,41,word,자료,noun,资料,· 자료를 정리해서 이메일로 보냈습니다.,把资料整理后用邮件发送去了。,hanja_origin:資料,
+1,UNIT 1,42,word,선택하다,verb,选择,· 하나 또는 모두를 선택할 수 있습니다.,可以选择一个或全部。,hanja_origin:選擇,synonym:선정하다:选定，选择
+1,UNIT 1,43,word,깨끗하다,adjective,干净,· 방을 깨끗하게 청소했습니다.,把房间打扫干净了。,hanja_origin:干净,
+1,UNIT 1,44,word,출구,noun,出口,· 7번 출구로 나오면 특별한 골목이 펼쳐집니다.,从7号出口出来的话，可以看到特别的小巷。,hanja_origin:出口,
+1,UNIT 1,45,word,교통,noun,交通,· 교통이 편리해요.,交通便利。,hanja_origin:交通,
+1,UNIT 1,46,word,교통사고,noun,交通事故,· 촬영 도중 교통사고가 났습니다.,拍摄过程中发生了交通事故。,hanja_origin:交通事故,
+1,UNIT 1,47,word,버리다,verb,扔掉,· 쓰레기는 쓰레기통에 버리십시오.,垃圾请扔到垃圾桶里。,hanja_origin:扔掉,
+1,UNIT 1,48,word,다르다,adjective,不同,· 용량에 따라 가격이 다릅니다.,根据容量不同，价格也不同。,hanja_origin:不同,synonym:같다:相同
+1,UNIT 1,49,word,후배,noun,后辈，学弟（妹），师弟（妹）,· 선ㆍ후배들의 도움으로 학교생활에 쉽게 적응할 수 있었습니다.;;· 동료와 후배들이 도와줘서 힘들지 않았습니다.,在学长学姐和学弟学妹的帮助下能够轻松适应学校生活。;;因为同事和后辈们的帮忙，所以没觉得辛苦。,hanja_origin:後輩,synonym:선배:前辈;;related:선후배:前后辈
+1,UNIT 1,50,word,호주,noun,澳大利亚,· 호주 여행을 계획하고 있습니다.,我打算去澳大利亚旅游。,hanja_origin:澳大利亚,
+2,UNIT 2,1,word,올림픽,noun,奥运会,올림픽 경기는 4년에 한 번 열립니다.,奥运会四年举办一次。,loanword:Olympic,
+2,UNIT 2,2,word,그리다,verb,画,유명한 화가가 그린 그림입니다.,这是一幅著名画家画的画。,hanja_origin:画,
+2,UNIT 2,3,word,알다,verb,知道;;想知道,사용방법을 알고 싶습니다.,想知道使用方法。,hanja_origin:知道,antonym:모르다:不知道
+2,UNIT 2,4,word,알리다,verb,“알다”的使动形;;通知,대학원 합격 소식을 알리려고 합니다.,想告知研究生录取的消息。,"hanja_origin:告知, 告诉, 通知",
+2,UNIT 2,5,word,비누,noun,肥皂,세숫비누로 손을 씻는 것은 가장 기본적이고 효과적인 감염병 예방 방법입니다.,用香皂洗手是最基本、最有效的预防传染病的方法。,hanja_origin:肥皂,
+2,UNIT 2,6,word,러시아,noun,俄罗斯,저는 러시아에서 왔습니다.,我来自俄罗斯。,loanword:Russia,
+2,UNIT 2,7,word,골프,noun,高尔夫,골프를 배우고 싶습니다.,想学习打高尔夫。,loanword:golf,
+2,UNIT 2,8,word,공중전화,noun,公用电话,추억의 공중전화가 점차 사라지고 있습니다.,记忆里的公用电话正在逐渐消失。,hanja_origin:공중電話,related:휴대전화:手机
+2,UNIT 2,9,word,싫다,adjective,烦;;不喜欢,싫으면 하지 않아도 됩니다.,如果不喜欢，可以不做。,"hanja_origin:烦, 不喜欢",antonym:좋다:好
+2,UNIT 2,10,word,가위,noun,剪刀,가위로 종이를 오렸습니다.,用剪刀剪了纸。,hanja_origin:剪刀,
+2,UNIT 2,11,word,두껍다,adjective,厚,날씨가 추워서 두꺼운 옷을 입었습니다.,天冷，所以穿上了厚厚的衣服。,hanja_origin:厚,antonym:얇다:薄
+2,UNIT 2,12,word,간호사,noun,护士,저는 한국병원 간호사입니다.,我是韩国医院的护士。,hanja_origin:看護師,synonym:의사:医生
+2,UNIT 2,13,word,사탕,noun,糖,"사탕, 초콜릿 같은 간식을 좋아하시나요?",你喜欢吃糖果、巧克力之类的零食吗?,hanja_origin:沙糖·砂糖,
+2,UNIT 2,14,word,댁,noun,家（敬语）,방학하면 할머니 댁에 갈 거예요.,放假了会到奶奶家去。,"hanja_origin:府上, 家（敬语）",synonym:집:家
+2,UNIT 2,15,word,교수,noun,教授,저의 꿈은 대학교수입니다.,我的梦想是成为大学教授。,hanja_origin:教授,
+2,UNIT 2,16,word,학원,noun,补习班,학원에서 입시생들이 공부에 매진하고 있습니다.,在补习班，准备考大学的学生们正在专心学习。,hanja_origin:學園,
+2,UNIT 2,17,word,싸다,adjective,便宜,선물을 예쁜 포장지로 쌌습니다.;;품질 좋고 값도 싸서 인기가 많습니다.,把礼物用漂亮的包装纸包了起来。;;品质好价格也便宜，所以很有人气。,hanja_origin:도·㉿裆；（东西）,antonym:비싸다:贵
+2,UNIT 2,18,word,씹다,verb,嚼,담배를 끊고자 하는 많은 사람이 껌을 씹으면서 충동을 억제하곤 합니다.,试图戒烟的许多人嚼口香糖抑制冲动。,hanja_origin:嚼,
+2,UNIT 2,19,word,늘,adverb,常常，老是,아파트 내에서 마주칠 때마다 늘 웃으면서 인사를 합니다.,每次在公寓楼道里见面都会笑着打招呼。,hanja_origin:常,
+2,UNIT 2,20,word,센터,noun,中心,주민센터는 주민들이 손쉽게 이용할 수 있도록 마련된 문화체험 및 정보습득의 공간입니다.,居民中心是居民可以轻松使用的文化体验及获取信息的空间。,loanword:center,
+2,UNIT 2,21,word,조용하다,adjective,安静,저는 말이 없고 조용한 편입니다.,我话很少，比较安静。,hanja_origin:安静,related:시끄럽다:喧杂
+2,UNIT 2,22,word,이집트,noun,埃及,세계 4대 문명 가운데 하나인 이집트 문명.,世界四大文明之一的埃及文明。,"loanword:Egypt, 埃及",
+2,UNIT 2,23,word,비슷하다,adjective,相似，类似,두 사람은 성격이 비슷합니다.,两个人性格相似。,hanja_origin:相似,
+2,UNIT 2,24,word,저희,noun,我们（谦语）,주말에 저희 집으로 놀러 오세요.,周末到我家来玩吧。,hanja_origin:我们（谦语）,
+2,UNIT 2,25,word,콧물,noun,鼻涕,감기에 걸려서 콧물이 납니다.,因为感冒了，所以流鼻涕。,hanja_origin:鼻涕,
+2,UNIT 2,26,word,호랑이,noun,老虎,호랑이 보러 동물원에 가고 싶습니다.,想去动物园看老虎。,hanja_origin:虎狼,synonym:범:虎
+2,UNIT 2,27,word,걱정하다,verb,担心,집 나간 자식을 걱정합니다.,担心离家出走的孩子。,hanja_origin:担心,synonym:근심하다:担心
+2,UNIT 2,28,word,감,noun,柿子,감을 자주 먹으면 눈 건강을 비롯해 피부 보호에도 좋습니다.,常吃柿子有助于眼睛健康以及保护皮肤。,hanja_origin:柿子,
+2,UNIT 2,29,word,감사하다,verb,感谢,오늘 초대해 주셔서 감사합니다.,谢谢您今天盛情款待。,hanja_origin:感谢,
+2,UNIT 2,30,word,광고,noun,广告,요즘 재미있는 광고들이 많습니다.,最近有很多有趣的广告。,hanja_origin:广告,
+2,UNIT 2,31,word,장마,noun,梅雨,드디어 장마가 끝났어요.,梅雨终于结束了。,hanja_origin:梅雨,synonym:장마철:梅雨季节
+2,UNIT 2,32,word,휴일,noun,休息日,여러분은 휴일에 뭘 하시나요?,大家休息日都做什么？,hanja_origin:休日,synonym:공휴일:公休日
+2,UNIT 2,33,word,그런,adjective,那样的,그런 집을 찾기가 힘듭니다.,很难找到那样的房子。,hanja_origin:那样的,
+2,UNIT 2,34,word,아프리카,noun,非洲,저는 아프리카 여행을 꿈 꾸고 있습니다.,我梦想着去非洲旅行。,loanword:Africa,
+2,UNIT 2,35,word,메모,noun,纸条;;笔记,메모를 남겨 주세요.,请留纸条。,loanword:memo,
+2,UNIT 2,36,word,멀다,adjective,远,버스 정류장이 멀어서 많은 주민들이 불편을 겪고 있습니다.,因为公交车站很远，许多居民出行不便。,hanja_origin:（距离）远,
+2,UNIT 2,37,word,가깝다,adjective,近，接近,,,hanja_origin:近,
+2,UNIT 2,38,word,김치,noun,泡菜,처음으로 김장 김치를 담가 보았습니다.,第一次尝试做了过冬泡菜。,hanja_origin:泡菜,
+2,UNIT 2,39,word,점퍼,noun,夹克,날씨가 추워져서 따뜻한 패딩점퍼를 입었습니다.,天变冷了，我穿上了暖和的羽绒夹克。,loanword:jumper/夹克,
+2,UNIT 2,40,word,가을,noun,秋天,가을이면 단풍이 붉게 물듭니다.,如果到了秋天，枫叶会被染红。,hanja_origin:秋天,
+2,UNIT 2,41,word,문장,noun,文章;;句子,중요한 문장에 밑줄 치세요.,请在重要的句子下面画线。,hanja_origin:文章;句子,
+2,UNIT 2,42,word,미용실,noun,美容院;;美发厅,미용실에서 머리를 잘랐습니다.,在美容院理发了。,hanja_origin:美容室,
+2,UNIT 2,43,word,미래,noun,未来,,,hanja_origin:未来,
+2,UNIT 2,44,word,등산,noun,登山,등산복과 등산화는 신체를 보호하는 안전장비로 등산 시 반드시 지참해야 합니다.,登山服和登山鞋是保护身体的安全装备，所以登山时必须随身携带。,hanja_origin:登山,"synonym:등산복, 등산화:登山服, 登山鞋"
+2,UNIT 2,45,word,늘다,verb,增加,1인 가구가 늘어나면서 소형 주택이 주목 받고 있습니다.,随着单人家庭的增多，小户型受到了关注。,hanja_origin:増加,antonym:줄다:减少
+3,UNIT 3,1,word,부르다,verb,唱，呼叫,저는 노래도 잘 부르고 춤도 잘 춥니다.,我唱歌唱得好，舞也跳得好。,hanja_origin:呼唤,
+3,UNIT 3,2,word,봄,noun,春天，以至于季节,"봄, 여름, 가을, 겨울 중 어느 계절을 좋아합니까?",春夏秋冬，你喜欢哪个季节？,hanja_origin:春天,
+3,UNIT 3,3,word,선수,noun,选手，运动员,저는 농구선수가 되고 싶습니다.,我想成为篮球运动员。,hanja_origin:選手,
+3,UNIT 3,4,word,슈퍼마켓,noun,超市,집에서 가장 가까운 슈퍼마켓에 과일 사러 갔습니다.,我去离家最近的超市买了水果。,"loanword:supermarket, 超市",synonym:마트:超市;;synonym:卖场:卖场
+3,UNIT 3,5,word,가끔,adverb,偶尔，有时,가끔 산책으로 기분전환합니다.,偶尔散散步调整心情。,hanja_origin:偶尔，时而,"synonym:때때로, 간혹:偶尔"
+3,UNIT 3,6,word,무,noun,萝卜,가을과 겨울은 무 요리하기 좋은 시기입니다.,秋季和冬季是适合做萝卜料理的好时机。,hanja_origin:萝卜,
+3,UNIT 3,7,word,조카,noun,侄子，侄女,유치원 다니는 조카가 집에 놀러 왔습니다.,上幼儿园的侄子到我家里来玩了。,hanja_origin:侄子，侄女,
+3,UNIT 3,8,word,양말,noun,袜子,크리스마스 선물로 양말을 준비했습니다.,作为圣诞礼物，准备了一双袜子。,hanja_origin:洋襪,
+3,UNIT 3,9,word,목욕하다,verb,洗澡,따뜻한 우유를 마시거나 뜨거운 물로 목욕하면 잠을 잘 잡니다.,喝杯热牛奶或者洗个热水澡会睡得很香。,hanja_origin:沐浴,
+3,UNIT 3,10,word,사무실,noun,办公室,사무실이 어디에 있어요?,办公室在哪里？,hanja_origin:事務室,
+3,UNIT 3,11,word,만화,noun,漫画,요즘 아이들은 만화책을 즐겨 읽습니다.,现在的孩子们喜欢读漫画书。,hanja_origin:漫畫,synonym:만화가:漫画家
+3,UNIT 3,12,word,끝,unknown,结束,오늘 숙제 끝!;;그 책을 처음부터 끝까지 다 읽었어요.,今天作业结束!;;把那本书从头到尾都读完了。,"hanja_origin:终结, 尽头, 头, 末尾",
+3,UNIT 3,13,word,끝나다,verb,结束,기말 시험이 끝나고 종강을 했습니다.,期末考试结束后停课了。,hanja_origin:结束,
+3,UNIT 3,14,word,만두,noun,饺子,모두들 같이 이야기를 나누며 만두를 빚기 시작했어요.,大家开始一起边聊天边包饺子了。,hanja_origin:饅頭,
+3,UNIT 3,15,word,먼저,adverb,首先,먼저 무엇부터 해야 하나요?,首先该做什么？,hanja_origin:先,
+3,UNIT 3,16,word,낮다,adjective,低,구두를 샀는데 굽이 좀 낮아요.,买了皮鞋，鞋跟有点低。,"hanja_origin:低, 矮",
+3,UNIT 3,17,word,능력,noun,能力,탁월한 진행 능력을 발휘했습니다.,发挥了卓越的主持能力。,hanja_origin:能力,
+3,UNIT 3,18,word,홍차,noun,红茶,따뜻한 홍차 한잔 어떠신가요?,您想喝一杯热红茶吗？,hanja_origin:红茶,synonym:녹차:绿茶
+3,UNIT 3,19,word,쇼핑,noun,购物,백화점에서 쇼핑을 했습니다.,在百货商店购物了。,loanword:shopping,related:쇼핑몰:购物中心
+3,UNIT 3,20,word,바나나,noun,香蕉,바나나는 제가 가장 즐겨 먹는 과일입니다.,香蕉是我最喜欢吃的水果。,loanword:banana,
+3,UNIT 3,21,word,금요일,noun,星期五,금요일에 영화 보러 갑니다.,星期五去看电影。,hanja_origin:金曜日,
+3,UNIT 3,22,word,초콜릿,noun,巧克力,편의점에서 초콜릿을 사 먹었습니다.,我在便利店买了巧克力吃。,loanword:chocolate,
+3,UNIT 3,23,word,밤,noun,夜晚,밤잠을 설쳤습니다.,晚上没睡好觉。,hanja_origin:夜晚,antonym:낮:白天
+3,UNIT 3,24,word,주스,noun,果汁,해독주스가 인기를 끌고 있습니다.,排毒果汁很受欢迎。,loanword:juice,
+3,UNIT 3,25,word,짜다,adjective,咸,,,hanja_origin:咸,
+3,UNIT 3,26,phrase,소금은 맛이 짭니다,unknown,盐的味道很咸,소금은 맛이 짭니다.,盐的味道很咸。,hanja_origin:盐的味道很咸,antonym:싱겁다:淡
+3,UNIT 3,27,word,움직이다,verb,动，动弹,빠르게 움직이세요.;;움직이면 허리가 아파요.,快行动吧。;;只要一动腰就疼。,hanja_origin:动，动弹,
+3,UNIT 3,28,word,조사하다,verb,调查,사고 원인을 조사합니다.,调查事故原因。,hanja_origin:调查,
+3,UNIT 3,29,word,벗다,verb,脱,모자를 벗고 인사했습니다.,脱下帽子后打招呼了。,hanja_origin:脱,synonym:쓰다:戴（帽子）;;synonym:입다:穿（衣服）
+3,UNIT 3,30,word,닦다,verb,擦,그냥 걸레로 닦으면 잘 지워지지 않습니다.,只用抹布擦是擦不掉的。,hanja_origin:擦,
+3,UNIT 3,31,word,초등학교,noun,小学,초등학교에 입학했습니다.,升入小学了。,hanja_origin:初等学校,synonym:중학교:初中;;synonym:고등학교:高中
+3,UNIT 3,32,word,두부,noun,豆腐,두부는 단백질 함유량이 높습니다.,豆腐的蛋白质含量很高。,hanja_origin:豆腐,
+3,UNIT 3,33,word,뒤,noun,后面,책상 뒤에 공간이 있습니다.,书桌后面有空间。,hanja_origin:后面,antonym:앞:前面
+3,UNIT 3,34,word,봉지,noun,纸袋，袋,비닐봉지에 넣어드릴까요?,需要装到塑料袋里吗?,hanja_origin:纸袋，袋,
+3,UNIT 3,35,word,대한민국,noun,大韩民国,대한민국의 수도는 서울입니다.,韩国的首都是首尔。,hanja_origin:大韩民国,
+3,UNIT 3,36,word,기차,noun,火车,기차를 타고 고향으로 갑니다.,坐火车回老家。,hanja_origin:火车,
+3,UNIT 3,37,word,쪽,noun,页,한 시간에 책 몇 쪽을 읽을 수 있습니까?,一小时能读几页书?,hanja_origin:页,
+3,UNIT 3,38,word,남대문시장,noun,南大门市场,남대문시장으로 구경을 갈 예정입니다.,打算去南大门市场看看。,hanja_origin:南大门市场,
+3,UNIT 3,39,word,속,noun,里面,,,hanja_origin:事物的,
+3,UNIT 3,40,word,가방,unknown,包里有手机，化妆品,"가방 속에 핸드폰, 화장품이 있습니다.",包里有手机，化妆品。,,
+3,UNIT 3,41,word,시내,noun,市区,시내버스를 타고 출근합니다.,坐市区公交车上班。,hanja_origin:市内,
+3,UNIT 3,42,word,골목,noun,胡同,이 골목으로 들어가. 계속 직진하세요.,进这条胡同一直往里走。,hanja_origin:胡同,
+3,UNIT 3,43,word,닮다,verb,相像,서로가 많이 닮았습니다.;;그들 형제는 닮은 데가 없어요.,彼此很相像。;;他们兄弟之间没有一点像的。,hanja_origin:像,
+3,UNIT 3,44,word,치다,verb,打，敲,복을 치면서 노래를 부릅니다.,一边打鼓、一边唱歌。,hanja_origin:打,
+3,UNIT 3,45,word,끄다,verb,关（灯、火等）,습관적으로 알람을 끄고 5~10분 더 자는 사람이 많습니다.,很多人会习惯性地关掉闹钟，多睡5~10分钟。,hanja_origin:熄（灭）,
+3,UNIT 3,46,word,계절,noun,季节,국도 여행을 하면 계절이 변화하는 모습을 잘 볼 수 있습니다.,去国道旅行能很好地欣赏季节变化的样子。,hanja_origin:季节,related:사계절:四季
+3,UNIT 3,47,word,까맣다,adjective,黑色的,자외선에 노출되어 피부가 까맣게 탔습니다.,暴露在紫外线下，皮肤晒黑了。,hanja_origin:黑,antonym:하얗다:白
+3,UNIT 3,48,word,똑바로,adverb,端正地，直接地,의자에 똑바로 앉으세요.;;똑바로 가다가 사거리에서 왼쪽으로 가세요.,请在椅子上坐端正。;;直走，然后在十字路口往左走。,hanja_origin:端正地，照直,synonym:바로:直接地，正确地
+3,UNIT 3,49,word,정리하다,verb,整理,자료들을 정리하고 있습니다.,正在整理资料。,hanja_origin:整理,
+3,UNIT 3,50,word,묻다,verb,问，询问,한가지 묻고 싶은 게 있습니다.,我想问你一件事。,hanja_origin:询问,
+3,UNIT 3,51,word,쌀,noun,大米,쌀에 현미를 혼합해서 밥을 지었습니다.,把糙米混入大米里煮饭了。,hanja_origin:大米,
+3,UNIT 3,52,word,앉다,verb,坐下，坐着,어디에 앉을까요?,要坐在哪里呢？,hanja_origin:坐下,
+4,UNIT 4,1,word,파,noun,葱,요리에 파를 넣으면 더 맛있습니다.,菜里放点葱更好吃。,hanja_origin:名 蔥,synonym:양파:洋葱
+4,UNIT 4,2,word,씨,noun,姓,철수 씨는 지금 뭐 해요?,哲洙现在在干什么?,hanja_origin:氏,
+4,UNIT 4,3,word,덥다,adjective,热,오늘은 날씨가 덥습니다.,今天天气很热。,hanja_origin:形 热,antonym:춥다:冷
+4,UNIT 4,4,word,변호사,noun,律师,변호사가 되려면 사법고시에 합격해야 합니다.,要想成为律师，就要通过司法考试。,hanja_origin:辯護士,
+4,UNIT 4,5,word,소화제,noun,消化剂;;消食药,체해서 소화제를 먹었습니다.,因为积食，所以吃了消食药。,hanja_origin:消化劑,
+4,UNIT 4,6,word,일찍,adverb,早早地,오늘은 아침 일찍 일어났습니다.,今天一大早就起来了。,hanja_origin:副 早早地,
+4,UNIT 4,7,word,등,noun,背;;后背,등이 아픕니다.,后背疼。,hanja_origin:名 背，后背,
+4,UNIT 4,8,word,스타킹,noun,长筒袜,스타킹을 즐겨 신는 여성들이 많습니다.,喜欢穿长筒袜的女性很多。,loanword:stocking,
+4,UNIT 4,9,word,그동안,noun,这段时间,그동안 정말 고마웠습니다.,这段时间真的谢谢您。,hanja_origin:名 这段时间,
+4,UNIT 4,10,word,그때,noun,当时,내가 그때 왜 그랬을까?,我当时为什么会那么做呢?,hanja_origin:名 当时,
+4,UNIT 4,11,word,얼음,noun,冰,어제 얼음 축제에 갔다 왔습니다.,昨天去了冰上盛典。,hanja_origin:名 冰,
+4,UNIT 4,12,word,휴지통,noun,废纸桶;;垃圾桶,쓰레기는 휴지통에 버리십시오.,请把垃圾扔进垃圾桶。,hanja_origin:休紙桶,
+4,UNIT 4,13,word,지나다,verb,经过,백화점을 지나 병원앞 정류장에서 내리세요.,经过百货店后在医院门口的车站下车吧。,,
+4,UNIT 4,14,word,내과,noun,内科,내과에 가서 여러가지 검사를 받았습니다.,去内科接受了各项检查。,hanja_origin:内科,synonym:외과:外科
+4,UNIT 4,15,word,북쪽,noun,北边,그는 손가락으로 북쪽을 가리켰습니다.,他用手指指向了北边。,hanja_origin:北边,antonym:남쪽:南边
+4,UNIT 4,16,word,그냥,adverb,仍然;;仍旧;;一直,아이가 그냥 울기만 합니다.,孩子只是一个劲地哭。,hanja_origin:仍然，仍旧，一直,
+4,UNIT 4,17,word,그러면,adverb,那么,그러면 어떻게 해야 할까요?,那么该怎么办呢?,hanja_origin:那么,synonym:그럼:那么 （‘그러면’的略语）
+4,UNIT 4,18,word,가슴,noun,胸,가슴이 답답합니다.,心里烦闷。,hanja_origin:胸,
+4,UNIT 4,19,word,생신,noun,生辰，生日的尊称,할머니 생신을 맞이해서 가족들이 한자리에 모였습니다.,奶奶过生日，亲人们聚在了一起。,hanja_origin:生辰，生日,
+4,UNIT 4,20,word,사이즈,noun,尺寸,사이즈가 어떻게 되세요?,尺寸是多少?,loanword:size,
+4,UNIT 4,21,word,일어나다,verb,起来,오늘 너무 늦게 일어나서 지각을 했습니다.,今天起得太晚了，所以迟到了。,hanja_origin:起来,
+4,UNIT 4,22,word,연세,noun,年龄，年岁的尊称,올해 연세가 어떻게 되세요?,您今年多大岁数了?,hanja_origin:年岁,
+4,UNIT 4,23,word,삼계탕,noun,参鸡汤,오늘 초복이라 가족이랑 삼계탕 먹으러 왔습니다.,今天是初伏，所以我和家人一起来喝参鸡汤。,hanja_origin:参鸡汤,
+4,UNIT 4,24,word,설탕,noun,白糖,설탕은 조금만 넣어 주세요.,请少放点糖。,hanja_origin:雪糖,
+4,UNIT 4,25,word,춤,noun,舞蹈,리듬에 맞춰 춤을 춥니다.,合着节拍跳舞。,hanja_origin:舞蹈,
+4,UNIT 4,26,word,급하다,adjective,急;;快;;急切,,,hanja_origin:急，快，急切,
+4,UNIT 4,27,phrase,성격이 급하고 승부욕이 강합니다,adjective,性子急，好胜心强,성격이 급하고 승부욕이 강합니다.,性子急，好胜心强。,,antonym:느긋하다:慢
+4,UNIT 4,28,word,직업,noun,职业,직업이 무엇입니까?,您的职业是什么？,hanja_origin:職業,
+4,UNIT 4,29,word,다이어트,noun,减肥,다이어트를 하기로 결심했습니다.,我决定要减肥。,loanword:diet,
+4,UNIT 4,30,word,강아지,noun,小狗,선물로 강아지를 받았습니다.;;이 강아지는 얼굴이 사람을 닮아 화제가 되었습니다.,作为礼物，收到了小狗。;;这只小狗的脸长得像人，成为人们的话题。,hanja_origin:小狗,"synonym:애완견, 반려견:宠物狗"
+4,UNIT 4,31,word,교회,noun,教会,교회에 가시는 분들이 주위에 많습니다.,周围有很多人去教会。,hanja_origin:敎會,synonym:목사:牧师
+4,UNIT 4,32,word,박수,noun,鼓掌,많은 사람들로부터 박수갈채를 받았습니다.,得到了很多人的掌声。,hanja_origin:拍手,
+4,UNIT 4,33,word,휴대전화,noun,手机,휴대전화로 연락하면 됩니다.,用手机联系就可以。,hanja_origin:攜帶電話,synonym:핸드폰:手机
+4,UNIT 4,34,word,국어,noun,国语,저는 국어 과목을 제일 좋아합니다.,我最喜欢语文课。,hanja_origin:國語,
+4,UNIT 4,35,word,우선,adverb,首先,우선 제 소개를 하겠습니다.,首先自我介绍一下。,hanja_origin:于先,
+4,UNIT 4,36,word,정하다,verb,确定，决定,날짜와 장소를 정해야 합니다.,要确定日期和地点。,hanja_origin:定,
+4,UNIT 4,37,word,주사,noun,注射，打针,감기에 걸려서 주사 한 대 맞고 왔습니다.,感冒了所以去打了一针回来。,hanja_origin:注射,
+4,UNIT 4,38,word,수저,noun,勺子和筷子,포크와 수저를 준비했습니다.,准备了叉子和勺筷。,hanja_origin:勺和筷（숟가락和젓가락的缩略语）,
+4,UNIT 4,39,word,로션,noun,润肤露,세수를 하고 로션을 바릅니다.,洗脸后擦润肤露。,loanword:lotion,
+4,UNIT 4,40,word,배달,noun,投递，配送,,,hanja_origin:配達,
+4,UNIT 4,41,phrase,오늘 책을 배달해 줘요?,unknown,今天可以配送书吗？,오늘 책을 배달해 줘요?,今天可以配送书吗？,,
+4,UNIT 4,42,word,그런데,unknown,但是,그런데 이름이 뭐예요?,但是你叫什么名字？,,synonym:그러나:但是;;synonym:하지만:但是
+4,UNIT 4,43,word,잡다,verb,抓住,서로의 손을 꼭 잡았습니다.,握紧了对方的手。,hanja_origin:抓住,
+4,UNIT 4,44,word,보내다,verb,派送;;寄送,소포를 한국에 보내려고 합니다.,想把包裹寄到韩国。,hanja_origin:派，送,
+4,UNIT 4,45,word,연예인,noun,艺人,어렸을 때부터 연예인이 꿈이였습니다.;;자너가 연예인이 되기를 바라는 부모들은 많지 않습니다.,从小就梦想成为艺人。;;希望子女成为艺人的父母并不多。,hanja_origin:演藝人,
+4,UNIT 4,46,word,유월,noun,六月,유월이면 보리가 누렇게 익습니다.,到了六月，麦子就熟了。,hanja_origin:六月,
+4,UNIT 4,47,word,거실,noun,客厅,아내는 거실에서 텔레비전을 보고 있습니다.,妻子在客厅看电视。,hanja_origin:居室,related:침실:卧室
+4,UNIT 4,48,word,종류,noun,种类,어떤 종류의 영화를 좋아합니까?,你喜欢看哪种类型的电影？,hanja_origin:種類,
+4,UNIT 4,49,word,공항,noun,机场,비행기 타러 공항에 갑니다.,我去机场坐飞机。,hanja_origin:空港,
+4,UNIT 4,50,word,밖,noun,外面,밖에 나가서 여유롭게 산책하고 싶습니다.,想去外面悠闲地散步。,hanja_origin:外边,antonym:안:里面
+4,UNIT 4,51,word,달다,adjective,甜,빵이 너무 달아요.,面包太甜了。,hanja_origin:甜,antonym:쓰다:苦
+4,UNIT 4,52,word,고장,noun,故障,세탁기가 고장이 났어요.,洗衣机出故障了。,hanja_origin:故障,
+5,UNIT 5,1,word,반지,noun,戒指,요즘 이런 반지가 유행한다면서요.,听说最近流行这种戒指。,hanja_origin:半指,
+5,UNIT 5,2,word,목걸이,noun,项链,목걸이와 귀걸이 상품이 인기를 얻고 있습니다.,项链和耳环受欢迎。,hanja_origin:项链,related:귀걸이:耳环
+5,UNIT 5,3,word,입학,noun,入学,입학시 필요한 서류가 무엇입니까?,入学时需要什么材料？,hanja_origin:入學,related:졸업:毕业
+5,UNIT 5,4,word,깎다,verb,削；切,배가 고파서 사과를 깎아 먹었습니다.,因为肚子饿，所以削了苹果吃。,hanja_origin:削、切,
+5,UNIT 5,5,word,하얀색,noun,白色,하얀색 강아지가 길을 잃었습니다.,白色的小狗迷路了。,hanja_origin:白色,antonym:검은색:黑色
+5,UNIT 5,6,word,잘생기다,verb,长得好看；漂亮,잘생겼고 성품이 착합니다.,长得好看，人品也好。,hanja_origin:长得帅，漂亮,antonym:못생기다:长得难看
+5,UNIT 5,7,word,자르다,verb,剪断,미용실에서 머리를 잘랐어요.,在理发店理发了。,hanja_origin:剪断,
+5,UNIT 5,8,word,무역,noun,贸易,무역회사에서 근무하고 있습니다.,在贸易公司工作。,hanja_origin:貿易,
+5,UNIT 5,9,word,자장면,noun,炸酱面,점심식사로 자장면을 자주 먹습니다.,午餐经常吃炸酱面。,hanja_origin:炸酱面,
+5,UNIT 5,10,word,고향,noun,故乡,고향이 어디세요?,故乡在哪里？,hanja_origin:故鄉,
+5,UNIT 5,11,word,춥다,adjective,冷,오늘은 어제보다 덜 춥습니다.,今天没有昨天冷。,hanja_origin:冷,antonym:덥다:热
+5,UNIT 5,12,word,북,noun,鼓,북을 치며 깃발을 흔들고 노래를 부릅니다.,敲着鼓，挥着旗，唱起歌来。,hanja_origin:鼓,
+5,UNIT 5,13,word,무용,noun,舞蹈,그녀는 대학에서 무용을 전공했습니다.,她在大学主修舞蹈。,hanja_origin:舞踊,
+5,UNIT 5,14,word,터미널,noun,车站;;客运总站,친구가 서울로 간다고 해서 고속터미널로 배웅을 해 주러 갔습니다.,听说朋友要去首尔，所以我送她到高速客运站。,"loanword:terminal, 车站, 客运总站",
+5,UNIT 5,15,word,미리,adverb,预先;;提前,여름휴가 여행 미리 계획해 보았습니다.,提前安排了暑期休假旅行。,hanja_origin:预先,
+5,UNIT 5,16,word,이제,adverb,马上,이제 곧 집에 갈 겁니다.,马上就要回家了。,hanja_origin:马上,
+5,UNIT 5,17,word,느끼다,verb,感到;;感觉,잔잔한 감동과 즐거움을 느낄 수 있습니다.,能感受到淡淡的感动和乐趣。,hanja_origin:感到,
+5,UNIT 5,18,word,개인,noun,个人,개인정보가 유출되는 사건이 발생했습니다.,发生了个人信息泄露事件。,hanja_origin:個人,related:집단:群体
+5,UNIT 5,19,word,정류장,noun,车站,정류장을 지나쳐 버렸습니다.,坐过站了。,hanja_origin:停留场,
+5,UNIT 5,20,word,넣다,verb,装进;;放进,저는 항상 가방에 책을 한 권씩 넣고 다닙니다.;;쓰지 않는 물건을 전부 창고 안에 넣었습니다.,我经常放一本书在书包里。;;把不用的东西全部放进仓库里了。,hanja_origin:装进,related:꺼내다:拿出
+5,UNIT 5,21,word,담배,noun,香烟;;烟草,실내는 물론 건물 밖에서도 담배를 피울 수 없습니다.;;내일부터 이 건물 안에서는 담배를 못 피우게 합니다.,别说室内，就算在建筑物外也不能抽烟。;;明天开始这座建筑物里禁止抽烟。,hanja_origin:香烟;;usage:因흡연已有吸烟的意思，所以不能用담배를 흡연하다。,related:흡연:吸烟
+5,UNIT 5,22,word,매일,adverb,每天,매일 한 시간씩 걷습니다.,每天走一个小时。,hanja_origin:每天,
+5,UNIT 5,23,word,맵다,adjective,辣,매운 음식 좋아하세요?,喜欢辣的食物吗？,hanja_origin:辣,
+5,UNIT 5,24,word,다시,unknown,再次,다시 한번 말씀해 주세요.;;건강은 한번 잃으면 다시 찾기 어렵습니다.,请您再说一遍。;;健康一旦失去，就很难重新找回。,hanja_origin:再,
+5,UNIT 5,25,word,동쪽,noun,东边,동쪽에 골목길이 있습니다.,东边有条小巷。,hanja_origin:東邊,antonym:서쪽:西边
+5,UNIT 5,26,word,좁다,adjective,狭窄,길이 너무 좁아요.,路太窄了。,hanja_origin:狹窄,antonym:넓다:宽
+5,UNIT 5,27,word,힘,noun,力量,그는 나보다 힘이 셉니다.,他比我力气大。,hanja_origin:力量,
+5,UNIT 5,28,word,고맙다,adjective,感谢,도와 주셔서 고맙습니다.,谢谢您帮我。,hanja_origin:感谢,
+5,UNIT 5,29,word,위,noun,上面,테이블 위에 올려 놓았습니다.,放在桌子上了。,hanja_origin:上面,antonym:아래:下面
+5,UNIT 5,30,word,노력하다,verb,努力,앞으로 더 좋은 모습 보여드릴 수 있도록 열심히 노력하겠습니다.,今后我会努力展现出更好的面貌。,hanja_origin:努力,
+5,UNIT 5,31,word,케이크,noun,蛋糕,제가 직접 치즈 케이크를 만들었습니다.,我亲手做了芝士蛋糕。,loanword:cake 蛋糕,
+5,UNIT 5,32,word,방송,noun,广播,음악방송을 듣습니다.,听音乐广播。,hanja_origin:放送,related:방송국:电视台，广播电台
+5,UNIT 5,33,word,벌다,verb,挣钱，赚钱,그는 돈을 벌기 위해 열심히 일했습니다.,他为了赚钱而努力工作。,hanja_origin:賺（錢）,related:쓰다:花（钱）
+5,UNIT 5,34,word,프랑스,noun,法国,저는 프랑스에 여행가고 싶습니다.,我想去法国旅行。,loanword:France 法国,related:파리:巴黎
+5,UNIT 5,35,word,울다,verb,哭泣,속상해서 펑펑 울었습니다.,伤心得哭了起来。,hanja_origin:哭泣,antonym:웃다:笑
+5,UNIT 5,36,word,주말,noun,周末,주말에 뭐 하세요?,周末干什么?,hanja_origin:週末,
+5,UNIT 5,37,word,인터뷰,noun,采访,방송에 출연하여 인터뷰를 진행하였습니다.,出演节目并接受了采访。,loanword:interview 采访,
+5,UNIT 5,38,word,더럽다,adjective,脏,손이 더럽습니다.,手很脏。,hanja_origin:脏,antonym:깨끗하다:干净
+5,UNIT 5,39,word,빌리다,verb,借来,책을 빌리러 도서관에 갔습니다.,去图书馆借了书。,hanja_origin:借来,synonym:빌려주다:借出
+5,UNIT 5,40,word,카드,noun,卡片,저는 오늘 헬스클럽 회원 카드를 만들었습니다.,我今天办了健身俱乐部的会员卡。,loanword:card 卡片,
+5,UNIT 5,41,word,왜냐하면,unknown,因为,지금 한국어를 배우고 있는데 왜냐하면 저는 한국어와 한국문화를 좋아하기 때문입니다.,"现在正在学习韩语,因为我喜欢韩语和韩国文化。",hanja_origin:因为,
+5,UNIT 5,42,word,종로,noun,钟路,종로에 유명한 냉면집이 있습니다.,钟路有一家有名的冷面店。,hanja_origin:钟路,
+5,UNIT 5,43,word,사전,noun,词典,이 단어는 사전에도 안 나와 있습니다.,这个词连词典都查不到。,hanja_origin:辭典 词典,
+5,UNIT 5,44,word,떡,noun,糕,저는 면보다 떡을 더 좋아합니다.,比起面条，我更喜欢糕。,hanja_origin:糕,
+5,UNIT 5,45,word,반바지,noun,短裤,반바지를 한 벌 사고 싶습니다.,我想买一条短裤。,hanja_origin:短裤,synonym:청바지:牛仔裤
+5,UNIT 5,46,word,끼다,verb,笼罩;;戴,오늘 아침은 안개가 많이 끼었습니다.;;저는 시력이 안 좋아서 안경을 끼고 다닙니다.,"今天早上大雾弥漫。;;因为我视力不好,所以戴着眼镜。",hanja_origin:ⓝ·ⓐ 笼罩（雾气），戴,
+5,UNIT 5,47,word,이사,noun,搬家,얼마 전에 이사 왔습니다.,不久前搬过来了。,hanja_origin:移徙 搬家,
+6,UNIT 6,1,word,똑같다,adjective,完全一样,매일 똑같은 일을 반복합니다.,每天重复同样的事情。,hanja_origin:完全一样,
+6,UNIT 6,2,word,할인,noun,打折;;折扣,다양한 할인 행사를 진행합니다.,进行各种各样的打折活动。,hanja_origin:折扣,
+6,UNIT 6,3,word,오렌지,noun,橙子;;橘子,저는 오렌지 주스로 주세요.,我要橙汁。,hanja_origin:橙子,
+6,UNIT 6,4,word,계획하다,verb,计划,제주도 여행을 계획하고 있습니다.,我计划去济州岛旅行。,hanja_origin:计划,
+6,UNIT 6,5,word,막히다,verb,堵塞,길이 너무 막혀서 예상했던 시간보다 삼십분 정도 늦게 도착했습니다.,路上太堵了，比预想的时间晚了半个小时才到达。,hanja_origin:堵塞,
+6,UNIT 6,6,phrase,공,noun,球,어제 축구공 샀어요.,昨天买了足球。,hanja_origin:球,
+6,UNIT 6,7,word,때,noun,污垢,때가 덕지덕지 꼈습니다.,污垢积得厚厚的。,hanja_origin:污垢,
+6,UNIT 6,8,word,스웨터,noun,毛衣,제가 이 스웨터를 입어 봐도 괜찮겠습니까?,这件毛衣我可以试试吗？,hanja_origin:毛衣,
+6,UNIT 6,9,word,귀엽다,adjective,可爱,"남동생이 귀엽긴 한데, 장난이 너무 심합니다.",弟弟很可爱，但是太淘气了。,hanja_origin:可爱,
+6,UNIT 6,10,word,밀리다,verb,被延迟，被推迟,방세가 두달이나 밀렸습니다.,房租拖延了两个月。,hanja_origin:被延迟，被推迟,
+6,UNIT 6,11,word,열다,verb,打开，召开,방문을 열고 거실로 나갔습니다.;;취업 박람회를 언제 엽니까?,打开房门，去了客厅。;;就业博览会什么时候举办？,hanja_origin:打开，召开,antonym:닫다:关闭;;related:열리다:被召开，被举办
+6,UNIT 6,12,word,햇빛,noun,阳光,장마가 시작되면서 햇빛을 본 지가 오래 되었습니다.,"随着梅雨季的到来,已经很久没看到太阳了。",hanja_origin:阳光,
+6,UNIT 6,13,word,장갑,noun,手套,따뜻한 장갑을 선물로 받았습니다.,收到了⼀份礼物，是温暖的手套。,hanja_origin:掌匣 手套,
+6,UNIT 6,14,word,분위기,noun,气氛,아늑한 분위기가 마음에 들었습니다.,很喜欢温馨的氛围。,hanja_origin:氛围,
+6,UNIT 6,15,word,거짓말,noun,谎言,거짓말을 하지 마세요.,别撒谎。,hanja_origin:谎言,
+6,UNIT 6,16,word,좋아하다,verb,喜欢,저는 음악 듣는 것을 좋아합니다.,我喜欢听音乐。,,antonym:싫어하다:讨厌
+6,UNIT 6,17,word,외롭다,adjective,孤独,혼자 살면 외롭지 않아요?,如果独自生活的话不会觉得孤单吗？,hanja_origin:孤独,
+6,UNIT 6,18,word,모양,noun,样子,모양은 좋은데 색이 너무 진합니다.,样子不错，可是颜色太深了。,hanja_origin:模样,
+6,UNIT 6,19,word,약간,adverb,若干，一点,약간의 오해가 있었습니다.,有一些误会。,hanja_origin:若干,
+6,UNIT 6,20,word,스케이트,noun,滑冰,스케이트 타다가 넘어졌는데 무릎에 멍이 들었습니다.,滑冰摔了一跤，膝盖上出现了瘀青。,loanword:(skate),
+6,UNIT 6,21,word,비싸다,adjective,贵,이것은 비싸고 저것은 쌉니다.,这个贵，那个便宜。,hanja_origin:贵,antonym:싸다:便宜
+6,UNIT 6,22,word,사거리,noun,十字路口,저기 사거리에서 오른쪽으로 가면 바로 수산시장이 있습니다.,从那边十字路口往右拐就是水产市场。,hanja_origin:十字路口,
+6,UNIT 6,23,word,독일,unknown,德国,저는 이제 곧 독일로 돌아갑니다.,我马上就要回德国。,hanja_origin:德国,
+6,UNIT 6,24,word,땀,noun,汗,매운 음식을 먹으면 땀이 잘 납니다.,吃辛辣食物容易出汗。,hanja_origin:汗,
+6,UNIT 6,25,word,국적,noun,国籍,,,hanja_origin:国籍,
+6,UNIT 6,26,word,놀다,verb,玩耍，娱乐,여동생과 신나게 놀았습니다.,跟妹妹玩得很开心。,hanja_origin:玩,
+6,UNIT 6,27,word,드라마,noun,电视剧,그 드라마는 정말 인기가 있었습니다.;;배우의 경험과 연기력이 드라마의 질을 좌우합니다.,那部电视剧非常受欢迎。;;演员的经验和演技决定电视剧的品质。,loanword:(drama) 电视剧,
+6,UNIT 6,28,word,제일,adverb,最，第一,제일 좋아하는 과목은 한국어입니다.,最喜欢的科目是韩语。,hanja_origin:(第一) 第一，最,
+6,UNIT 6,29,word,기분,noun,心情；气氛,꽃을 보면 기분이 좋습니다.,看着花心情很好。,hanja_origin:(氣分) 心情，气氛,synonym:분위기:气氛
+6,UNIT 6,30,word,도움,noun,帮助，援助,도움이 필요하세요?,需要帮助吗？,hanja_origin:帮助,
+6,UNIT 6,31,word,나가다,verb,出去；离开,밖에 나가 벚꽃 구경하려고 합니다.,我想出去赏樱花。,hanja_origin:出去,synonym:들어오다:进来
+6,UNIT 6,32,word,오르다,verb,上升，攀登,산에 오르니까 참 상쾌하죠?,上山后心情真的很舒畅吧？,hanja_origin:上升,synonym:내리다:下降
+6,UNIT 6,33,word,포도,noun,葡萄,싱그럽고 맛있는 포도를 먹었습니다.,吃了清香又好吃的葡萄。,hanja_origin:(葡萄) 葡萄,related:포도주:葡萄酒
+6,UNIT 6,34,word,모으다,verb,收集，积攒,돈을 모아서 부모님에게 선물을 사 드리고 싶습니다.,我想攒钱给父母买礼物。,hanja_origin:收集,
+6,UNIT 6,35,word,갑자기,adverb,突然，忽然,갑자기 비가 내리기 시작했습니다.;;갑자기 출장을 가게 되어 오늘 신제품 보고회에 못 갈 것 같습니다.,突然下起雨来了。;;突然要出差，恐怕不能去今天的新产品发布会。,hanja_origin:突然,
+6,UNIT 6,36,word,일하다,verb,工作，干活,무역회사에서 일하고 싶습니다.,我想在贸易公司工作。,hanja_origin:干活，工作,
+6,UNIT 6,37,word,잠깐,adverb,稍微，片刻，暂时,잠깐만 기다려 주세요.,请稍等。,hanja_origin:稍微,
+6,UNIT 6,38,word,경복궁,noun,景福宫,경복궁에서 한복을 곱게 차려입은 외국인 관광객들이 즐거운 시간을 보내고 있습니다.,身穿美丽韩服的外国游客正在景福宫欢度美好时光。,hanja_origin:景福宫,
+6,UNIT 6,39,word,넥타이,noun,领带,저는 아버지께 넥타이를 사 드렸습니다.,我给父亲买了条领带。,loanword:(necktie) 领带,
+6,UNIT 6,40,word,해외여행,noun,海外旅行,이번 해외여행이 저에게는 처음입니다.,这是我第一次出境游。,hanja_origin:(海外旅行) 海外旅行,synonym:국내여행:国内游
+6,UNIT 6,41,word,태풍,noun,台风,태풍이 오면 평소보다 바람이 세게 불게 됩니다.;;갑작스러운 태풍으로 농가들이 막대한 피해를 입었습니다.,台风来临时，风力比平时大得多。;;突如其来的台风使农民遭受了重大损失。,hanja_origin:(颱風) 台风,
+6,UNIT 6,42,word,걸다,verb,挂衣服等,옷을 옷걸이에 걸었습니다.,衣服挂在衣架上了。,hanja_origin:(挂) 挂,
+6,UNIT 6,43,word,베트남,unknown,越南,베트남 쌀국수는 한국인들에게 많은 사랑을 받습니다.,越南米粉深受韩国人的喜爱。,loanword:(Vietnam) 越南,
+6,UNIT 6,44,word,질문하다,verb,提问,질문 하나 해도 될까요?,可以问一个问题吗?,hanja_origin:(提问) 提问,synonym:대답하다:回答，答复
+6,UNIT 6,45,word,인기,noun,人气，受欢迎程度,요즘 어떤 게 인기가 있어요?,最近什么样的比较受欢迎?,hanja_origin:(人氣) 人气,
+6,UNIT 6,46,word,비밀,noun,秘密,누구나 비밀은 있습니다.,每个人都有秘密。,hanja_origin:(秘密) 秘密,synonym:비밀번호:密码
+6,UNIT 6,47,word,무겁다,adjective,重,아이들 책가방이 너무 무겁습니다.,孩子们的书包太重了。,hanja_origin:(重) 重,synonym:가볍다:轻;;antonym:가볍다:轻
+6,UNIT 6,48,word,오징어,noun,鱿鱼,신선한 오징어 회를 맛보았습니다.,品尝了新鲜的鱿鱼生鱼片。,hanja_origin:(鱿鱼) 鱿鱼,synonym:문어:章鱼
+7,UNIT 7,1,word,어른,noun,成年，老人,아이들의 입장 표는 어른보다 쌉니다.,孩子们的门票比大人便宜。,"hanja_origin:成年人,老人",
+7,UNIT 7,2,word,손님,noun,客人，顾客,손님이 많아서 너무 바쁩니다.,客人太多，忙死了。,hanja_origin:客人,
+7,UNIT 7,3,word,개나리,noun,迎春花,개나리 꽃이 활짝 피었습니다.,迎春花盛开了。,hanja_origin:迎春花,synonym:무궁화:木槿花（韩国国花）
+7,UNIT 7,4,word,청소기,noun,吸尘器,청소기가 고장났습니다.,吸尘器坏了。,hanja_origin:(清掃機) 吸尘器,
+7,UNIT 7,5,word,불다,verb,吹,바람이 세게 불고 있습니다.,风刮得很厉害。,hanja_origin:吹,
+7,UNIT 7,6,word,통하다,verb,相通，通往，道路,사방으로 통하는 길.;;서로 말이 잘 통하는 것 같아요.,通往四方的路。;;彼此好像很谈得来。,hanja_origin:(通) 通，相通，相投,
+7,UNIT 7,7,word,지방,noun,地方，地区,지방에서 서울로 이사 왔습니다.,从地方搬到首尔了。,hanja_origin:(地方) 地方,synonym:지역:地区
+7,UNIT 7,8,word,도로,noun,道路,도로에 차들이 많습니다.,路上车辆很多。,hanja_origin:(道路) 道路,synonym:길:路
+7,UNIT 7,9,word,반,noun,半；班级,빵을 반으로 나누었습니다.;;우리 반에 전학생이 왔습니다.,把面包分成两半。;;我们班来了一名转校生。,"hanja_origin:半,班",synonym:절반:一半
+7,UNIT 7,10,word,앞,noun,前面,우리 집 앞에 지하철역이 있습니다.,我家前面有地铁站。,hanja_origin:前面,antonym:뒤:后面
+7,UNIT 7,11,word,알맞다,adjective,合适,빈칸에 알맞은 말을 넣으시오.,请在空格里填入适当的句子。,hanja_origin:合适,
+7,UNIT 7,12,word,탤런트,noun,才能,학생 개개의 탤런트 개발이 무엇보다 중요합니다.,对每个学生才能的开发比什么都重要。,loanword:talent,
+7,UNIT 7,13,word,점수,noun,分数,점수가 몇 점인지 아세요?,知道得了多少分吗？,hanja_origin:점數,
+7,UNIT 7,14,word,바르다,verb,涂抹,약을 바릅니다.,涂药。,hanja_origin:涂、抹,
+7,UNIT 7,15,word,공부,noun,学习,저는 의사가 되려고 열심히 공부를 하고 있습니다.,我为了成为医生正在努力学习。,hanja_origin:工夫,
+7,UNIT 7,16,word,고르다,verb,挑选,마음에 드는 걸로 고르세요.;;인간은 정보를 골라서 받아들입니다.,挑您喜欢的。;;人们是经过挑选后接收（对自己有效的）信息。,,
+7,UNIT 7,17,word,외할머니,noun,外婆,어렸을 때부터 외할아버지 외할머니 손에서 자랐습니다.,我从小在外公外婆家长大。,hanja_origin:外婆,related:외할아버지:外公
+7,UNIT 7,18,word,이상하다,adjective,奇怪,이 요리는 맛이 이상한데요.,这道菜味道很怪。,hanja_origin:異常,
+7,UNIT 7,19,word,어서,adverb,快,어서 들어가서 쉬어요.,快回去休息吧。,hanja_origin:快,
+7,UNIT 7,20,word,센티미터,noun,厘米,중서부 지역에 20센티미터의 눈이 쌓였습니다.,中西部地区积雪达20厘米。,loanword:centimeter,related:밀리미터:毫米
+7,UNIT 7,21,word,미래,noun,未来,미래에 문제가 될 수도 있습니다.,未来可能会成为问题。,hanja_origin:未來,related:과거:过去
+7,UNIT 7,22,word,달러,noun,美元,달러를 원화로 바꾸고 싶습니다.,想把美元兑换成韩元。,loanword:dollar,
+7,UNIT 7,23,word,위험하다,adjective,危险,위험하니까 꼭 안쪽으로 걸어요.,因为有危险，所以一定要靠里面走。,hanja_origin:危險,related:안전하다:安全
+7,UNIT 7,24,word,맞은편,noun,对面,꽃집은 백화점 맞은편에 있어요.,花店在百货商店的对面。,hanja_origin:对面,synonym:건너편:对面
+7,UNIT 7,25,word,공짜,noun,免费的,세상에 공짜는 없습니다.,世上没有免费的午餐。,hanja_origin:不花钱的，免费的,synonym:무료:免费
+7,UNIT 7,26,word,가지다,verb,拥有;;拿着,컴퓨터를 가지고 갈 수 있나요?,能带电脑去吗？,hanja_origin:拥有，拿着,
+7,UNIT 7,27,word,계단,noun,楼梯;;台阶,계단을 조심하세요.;;나는 계단에 앉아서 책을 읽었습니다.,小心台阶。;;我坐在楼梯上读了书。,hanja_origin:楼梯，台阶,
+7,UNIT 7,28,word,직원,noun,职员,현재 직원이 몇 명이나 됩니까?,现在有多少员工？,hanja_origin:职员,synonym:사원:社员，公司职员
+7,UNIT 7,29,word,놓다,verb,放,가방을 버스에 놓고 내렸습니다.,下车时，把包落在公交车上了。,hanja_origin:放,
+7,UNIT 7,30,word,햄버거,noun,汉堡,햄버거와 콜라를 주세요.,请给我汉堡和可乐。,hanja_origin:汉堡,
+7,UNIT 7,31,word,결과,noun,结果,결과는 큰 차이가 없습니다.,结果没有太大差异。,hanja_origin:结果,synonym:결론:结论
+7,UNIT 7,32,word,청소하다,verb,打扫,방을 청소하고 있는 중입니다.,正在打扫房间。,hanja_origin:打扫,
+7,UNIT 7,33,word,씻다,verb,洗,식사를 하기 전에 먼저 손을 씻으십시오.,吃饭之前请先洗手。,hanja_origin:洗,
+7,UNIT 7,34,word,재료,noun,资料;;材料,자연 재료로 만든 천연화장품입니다.,这是自然材料制成的天然化妆品。,hanja_origin:材料,synonym:소재:原材料，素材
+7,UNIT 7,35,word,데이트,noun,约会,이번 주말에 남자친구와 데이트를 하기로 약속했습니다.,这个周末约好了要和男朋友约会。,hanja_origin:约会,
+7,UNIT 7,36,word,봉투,noun,信封,,,hanja_origin:信封,
+7,UNIT 7,37,phrase,약 봉투에 적힌 용법대로 정확하게 복용하세요.,unknown,请按照药袋上的用法正确服药。,,,,
+7,UNIT 7,38,word,사계절,noun,四季，四季分明,사계절이 뚜렷합니다.,四季分明。,hanja_origin:四季,
+7,UNIT 7,39,word,깜짝,verb,惊吓；突然一跳,전화벨 소리에 깜짝 놀랐습니다.,被电话铃声吓了一跳。,hanja_origin:动词,
+7,UNIT 7,40,word,키,noun,身高，个头,제 남동생은 저보다 키가 훨씬 큽니다.,我弟弟比我高很多。,hanja_origin:个子,
+7,UNIT 7,41,word,고프다,adjective,饿，肚子饿,배가 고파서 잠이 안옵니다.,肚子饿得无法入睡。,hanja_origin:饿,
+7,UNIT 7,42,word,회색,noun,灰色,회색은 검은색과 흰색의 중간색입니다.,灰色是黑色和白色的中间色。,hanja_origin:灰色,
+7,UNIT 7,43,word,아직,adverb,还；尚；还没,아직 두달이나 남았어요.,还剩两个月。,hanja_origin:尚未,
+7,UNIT 7,44,word,틀리다,verb,不对；错；不可能,사진으로 보는 것과 실제로 보는 것은 정말 틀려요.;;완전히 틀렸어요.;;오늘까지 시험 준비를 끝내기는 다 불렀다.,看照片和实际看到的确实不同。;;完全错了。;;今天内完成备考是不可能了。,hanja_origin:不同，错，不可能,
+7,UNIT 7,45,word,취소하다,verb,取消,약속을 취소할 수 있나요?,能取消约会吗？,hanja_origin:取消,
+7,UNIT 7,46,word,편지,noun,信，书信,편지를 받았어요?,收到信了吗？,hanja_origin:信,
+7,UNIT 7,47,word,모레,noun,后天,모레 무엇을 할 계획입니까?,后天你打算干什么？,hanja_origin:后天,
+7,UNIT 7,48,word,미터,noun,米（单位）,저희 운동장 둘레가 몇 미터예요?,我们操场的周长是多少米？,hanja_origin:米,
+7,UNIT 7,49,word,횡단보도,noun,人行横道，人行道,횡단보도로 안전하게 건너가요.,通过人行横道安全地过马路吧。,hanja_origin:人行道,
+8,UNIT 8,1,word,잡수시다,verb,吃饭，进食（尊敬用语）,"아버지, 진지 잡수세요.","父亲, 用餐吧。","hanja_origin:用膳, 吃（敬语）",
+8,UNIT 8,2,word,버스,noun,公交车,버스를 타고 왔어요.,坐公交车来了。,loanword:bus 公交车,
+8,UNIT 8,3,word,안경,noun,眼镜,안경을 쓰니 글씨가 잘 보입니다.,戴了眼镜后，字看得很清楚。,hanja_origin:眼鏡,
+8,UNIT 8,4,word,호텔,noun,酒店，宾馆,호텔까지 어떻게 갑니까?,怎么去酒店？,loanword:hotel 酒店，宾馆,
+8,UNIT 8,5,word,위하다,verb,为了,건강을 위하여 운동을 합니다.,为了健康而运动。,hanja_origin:爲,
+8,UNIT 8,6,word,냄비,noun,汤锅,라면은 냄비에 끓여 먹어야 맛있습니다.,方便面要用汤锅煮——煮才好吃。,hanja_origin:汤锅,synonym:솥:锅
+8,UNIT 8,7,word,기숙사,noun,宿舍,저는 학교 기숙사에 삽니다.,我住在学校宿舍。,hanja_origin:寄宿舍,synonym:원룸:单间
+8,UNIT 8,8,word,같다,adjective,一样，相同,저와 사촌형은 같은 학교에 다닙니다.,我和表哥在同一所学校就读。,,antonym:다르다:不同
+8,UNIT 8,9,word,하늘색,noun,天蓝色,제가 좋아하는 색깔은 하늘색입니다.,我喜欢的颜色是天蓝色。,hanja_origin:天蓝色,
+8,UNIT 8,10,word,인구,noun,人口,인구가 도심으로 몰리고 있습니다.,人口正在涌向城市中心。,hanja_origin:人口,
+8,UNIT 8,11,word,담그다,verb,浸泡,장을 담그다.;;김치를 담그다.;;욕조에 몸을 담그고 음악을 들으면 스트레스가 해소됩니다.,做酱。;;腌泡菜。;;泡在浴缸听音乐，能缓解压力。,"hanja_origin:浸, 泡",
+8,UNIT 8,12,word,피아노,noun,钢琴,5살 때부터 피아노를 배웠습니다.,从五岁开始就学钢琴了。,loanword:(piano) 钢琴,related:피아니스트:钢琴家
+8,UNIT 8,13,word,텔레비전,noun,电视,지금 텔레비전을 보고 있습니다.,现在正在看电视。,loanword:(television) 电视,
+8,UNIT 8,14,word,영상,noun,气温零上,오늘 낮 최고기온은 영상 5도입니다.,今天白天最高温度是5℃。,hanja_origin:(气温) 零上,related:영하:零下
+8,UNIT 8,15,word,아시아,noun,亚洲,아시아에는 많은 나라들이 있습니다.,亚洲有很多国家。,loanword:(Asia) 亚洲,synonym:유럽:欧洲
+8,UNIT 8,16,word,공간,noun,空间,공간이 더 많이 필요합니다.,需要更多空间。,hanja_origin:空间,
+8,UNIT 8,17,word,선물하다,verb,送礼物,생일선물로 화장품을 선물했습니다.,作为生日礼物，送了化妆品。,"hanja_origin:送礼, 慎赠",
+8,UNIT 8,18,word,설명하다,verb,说明,설명해 주셔서 감사합니다.,谢谢你的说明。,hanja_origin:说明,
+8,UNIT 8,19,word,녹차,noun,绿茶,녹차는 건강에 아주 좋습니다.,绿茶对身体有益。,hanja_origin:(녹차) 绿茶,
+8,UNIT 8,20,word,베이징,noun,北京,베이징은 중국의 수도입니다.,北京是中国的首都。,hanja_origin:北京,synonym:북경:北京
+8,UNIT 8,21,word,취직하다,verb,就职，找到工作,광고회사에 취직하고 싶습니다.,我想在广告公司就职。,hanja_origin:(就职) 自 就职，就业,synonym:취업하다:就业
+8,UNIT 8,22,word,장점,noun,优点,당신의 장점과 단점은 무엇입니까?,你的优点和缺点是什么？,hanja_origin:优点,synonym:단점:缺点;;related:장단점:优缺点
+8,UNIT 8,23,word,시설,noun,设施,완벽한 시설을 갖추었습니다.,具备齐全的设施。,hanja_origin:设施,
+8,UNIT 8,24,word,친척,noun,亲戚,명절에는 친척들이 함께 모입니다.,节日里亲戚们会聚在一起。,hanja_origin:亲戚,
+8,UNIT 8,25,word,위치,noun,位置,현재 위치를 가르쳐 주세요.,请告诉我现在的位置。,hanja_origin:位置,
+8,UNIT 8,26,word,소개하다,verb,介绍,자신을 소개해 보십시오.,请自我介绍一下。,hanja_origin:介绍,
+8,UNIT 8,27,word,비행기,noun,飞机,비행기를 타러 공항에 갑니다.,我去机场坐飞机。,hanja_origin:飞机,
+8,UNIT 8,28,word,바라다,verb,希望,참고하시기 바랍니다.;;저에게 바라는 점이 무엇입니까?,请参考一下。;;你对我有何期待？,hanja_origin:希望,
+8,UNIT 8,29,word,나라,noun,国家,어느 나라 사람이에요?,你是哪个国人？,hanja_origin:国家,synonym:국가:国家
+8,UNIT 8,30,word,배,noun,肚子;;船;;梨,너무 웃었더니 배가 아파요.;;배를 타고 강을 건너요.;;우리 가족이 즐겨 먹는 배와 사과를 사 왔습니다.,笑得我肚子都疼了。;;乘船过河。;;我买了全家人都喜欢吃的梨和苹果。,"hanja_origin:肚子, 船, 梨",
+8,UNIT 8,31,word,마음,noun,心;;称心;;看中,마음에 드세요?,喜欢吗？,"hanja_origin:心, 称心, 看中",
+8,UNIT 8,32,word,게임,noun,游戏,제가 디자인한 게임이 다음주에 출시됩니다.,我设计的游戏将于下周上市。,loanword:game,
+8,UNIT 8,33,word,맞다,unknown,合适,옷이 커서 몸에 잘 맞지 않습니다.,衣服太肥，不合身。,hanja_origin:合适,
+8,UNIT 8,34,word,공무원,noun,公务员,올해 공무원 선발시험 원서접수 기간은 7월 26~28일입니다.,今年公务员选拔考试将于7月26日~28日接受报名。,hanja_origin:公务员,
+8,UNIT 8,35,word,진달래,noun,金达莱（春天的花）,봄을 알리는 대표적인 꽃 ‘진달래꽃’ 이 피었습니다.,象征春天到来的花——金达莱盛开了。,hanja_origin:金达莱,
+8,UNIT 8,36,word,외삼촌,noun,舅舅,저녁에 외삼촌과 외숙모가 오셔서 같이 식사를 했습니다.,晚上舅舅和舅妈过来一起吃了饭。,hanja_origin:外三寸,
+8,UNIT 8,37,word,그렇다,unknown,没有特别的变化;;不满意,"아, 그렇군요. 잘 알겠습니다.;;맛이 그냥 그래요.",啊，是这样啊。我知道了。;;味道就那样吧。,hanja_origin:状态，模样，性质相同,related:그러하다:的略语
+8,UNIT 8,38,word,패션,unknown,时装,서울패션위크가 코앞으로 다가오고 있습니다.,首尔时装周即将到来。,hanja_origin:时装,
+8,UNIT 8,39,word,정말,unknown,确实;;非常,정말 잊지 못할 순간이었습니다.,真是难忘的瞬间。,hanja_origin:确实，非常,
+8,UNIT 8,40,word,소포,unknown,包裹,소포를 부치려고 합니다.,想寄一下包裹。,hanja_origin:包裹,
+8,UNIT 8,41,word,맑다,unknown,清澈;;晴朗,서울은 날씨가 맑습니다.,首尔天气晴朗。,hanja_origin:清澈，晴朗,synonym:흐리다:浑浊，（天）阴;;antonym:흐리다:浑浊，（天）阴
+8,UNIT 8,42,word,방법,unknown,方法,다른 방법은 없나요?,没有其他方法吗？,hanja_origin:方法,synonym:수단:手段，方法
+8,UNIT 8,43,word,통,unknown,封,편지 한 통이 도착했습니다.,来了一封信。,hanja_origin:封,
+8,UNIT 8,44,word,소설,unknown,小说,그는 다수의 소설과 극본을 발표하며 소설가로서도 명성을 쌓았습니다.,他发表了很多小说和剧本，作为小说家积累了声誉。,hanja_origin:小说,related:소설가:小说家
+8,UNIT 8,45,word,몇,unknown,几;;多少,몇 시에 만날까요?,几点见面？,hanja_origin:几，多少,
+9,UNIT 9,1,word,병원,noun,医院,배가 아파서 병원에 갔습니다.,肚子疼，所以去了医院。,hanja_origin:病院,
+9,UNIT 9,2,word,모임,noun,聚会,오늘 동창 모임이 있습니다.,今天有同学聚会。,hanja_origin:聚会,
+9,UNIT 9,3,word,내년,noun,明年,내년에 한국에 가고 싶어요.,明年想去韩国。,hanja_origin:来年,
+9,UNIT 9,4,word,축제,noun,庆典,매년 전국에서 벚꽃 축제가 열립니다.,每年在全国举行樱花庆典。,hanja_origin:祝祭,
+9,UNIT 9,5,word,무슨,unknown,什么(用作疑问),무슨 일이 있어요?,发生了什么事吗？,hanja_origin:什么,
+9,UNIT 9,6,word,크기,noun,大小,박스 크기가 얼마나 되는 거죠?,盒子的尺寸是多少？,hanja_origin:大小,
+9,UNIT 9,7,word,왼쪽,noun,左边,은행이 약국 왼쪽에 있어요?,银行在药店左边吗？,hanja_origin:左边,synonym:오른쪽:右边
+9,UNIT 9,8,word,그리고,unknown,而且,저는 중국에서 왔습니다. 그리고 한국 문화를 좋아합니다.,我来自中国，而且喜欢韩国文化。,hanja_origin:而且,
+9,UNIT 9,9,word,잠시,adverb,暂时;暂且,잠시 후에 다시 시도해 주세요.,请稍后再试一次。,hanja_origin:暂时,
+9,UNIT 9,10,word,뛰다,verb,跳跃,높이 뛰다.,跳得高。,hanja_origin:跳,
+9,UNIT 9,11,word,찾다,verb,寻找,목격자를 찾습니다.,找目击者。,hanja_origin:找,
+9,UNIT 9,12,word,손수건,noun,手绢,여러분은 평소에 손수건 가지고 다니시나요?,大家平时带手绢吗？,hanja_origin:手绢,
+9,UNIT 9,13,word,작년,noun,去年,작년에 제주도에서 찍은 사진입니다.,这是去年在济州岛拍摄的照片。,hanja_origin:昨年,
+9,UNIT 9,14,word,가져가다,verb,携带走;;拿走,가져가실 거예요? 여기서 드실 거예요?,是带走，还是在这里吃？,hanja_origin:拿走,synonym:가져오다:拿来
+9,UNIT 9,15,word,주위,noun,周围;;周边,3년 동안 주위의 환경들이 많이 바뀌었습니다.,三年间周围环境发生了巨大变化。,hanja_origin:周围,synonym:주변:周边，周围
+9,UNIT 9,16,word,도쿄,noun,东京（日本的首都）,도쿄는 일본의 수도입니다.,东京是日本的首都。,hanja_origin:东京,
+9,UNIT 9,17,word,다음,noun,下面;;下一次,다음에 또 만나요.,下次再见吧。,hanja_origin:下面，下回,
+9,UNIT 9,18,word,바다,noun,大海;;海边,바다도 구경하고 사진도 찍었습니다.,"既欣赏了大海,又拍摄了照片。",hanja_origin:大海,synonym:바닷가:海边
+9,UNIT 9,19,word,노랗다,adjective,黄色的,노란 꽃을 좋아합니다.,我喜欢黄色的花。,hanja_origin:黄,
+9,UNIT 9,20,word,잔,noun,酒杯;;盏,소주 한 잔 하실래요?,要不要喝一杯烧酒？,hanja_origin:杯,
+9,UNIT 9,21,word,재미없다,adjective,无趣，无意思,이 드라마는 전혀 재미없어요.,这部电视剧真没意思。,hanja_origin:无趣,synonym:재미있다:有趣;;antonym:재미있다:有趣
+9,UNIT 9,22,word,월급,noun,月薪;;工资,첫 월급을 받았습니다.,领到了第一份工资。,hanja_origin:月薪,synonym:월금쟁이:工薪族;;related:연봉:年薪，时薪
+9,UNIT 9,23,word,반갑다,adjective,高兴，开心,친구야! 만나서 반가워.,朋友！见到你很高兴。,hanja_origin:高兴,
+9,UNIT 9,24,word,자전거,noun,自行车,가끔 한강에 자전거를 타고 놀러 가기도 합니다.,偶尔也会骑自行车去汉江玩。,hanja_origin:自行车,
+9,UNIT 9,25,word,사인하다,verb,签字,문제가 없으시다면 지불하시고 사인해 주세요.,如果没有问题，请您交钱并签字。,hanja_origin:签字,
+9,UNIT 9,26,word,샴푸,noun,洗发水,저는 매일 샴푸로 머리를 감습니다.,我每天用洗发水洗头。,hanja_origin:洗发水,
+9,UNIT 9,27,word,언니,noun,姐姐,저보다 세 살 언니네요.,您比我大三岁，是姐姐啊。,hanja_origin:(妹妹称) 姐姐,
+9,UNIT 9,28,word,열차,noun,列车,열차가 종착역에 도착했습니다.,列车到达了终点站。,hanja_origin:(列车) 列车,synonym:기차:火车
+9,UNIT 9,29,word,파티,noun,派对,내일에 파티가 있으니까 꼭 오세요.,明天有派对，一定要来。,hanja_origin:派对,
+9,UNIT 9,30,word,칫솔,noun,牙刷,칫솔로 이를 닦습니다.,用牙刷刷牙。,hanja_origin:牙刷,synonym:치약:牙膏
+9,UNIT 9,31,word,대화,noun,对话,대화를 나눠 보면 그 사람에 대해 어느 정도 압니다.,如果进行对话，多少可以了解那个人。,hanja_origin:对话,
+9,UNIT 9,32,word,설날,noun,春节,어느덧 설날이 다가왔어요.,不知不觉春节就要到了。,hanja_origin:春节,
+9,UNIT 9,33,word,주변,noun,周边,우리 주변에는 소중한 사람들이 많습니다.,我们周围有很多值得珍惜的人。,hanja_origin:周边,
+9,UNIT 9,34,word,이따가,adverb,一会儿,이따가 연락 드릴게요.,一会儿联系你。,hanja_origin:一会儿,
+9,UNIT 9,35,word,선풍기,noun,电风扇,여름철 무더위가 찾아 오면서 선풍기와 에어콘을 가동하는 곳이 늘어나고 있습니다.,随暑夏季炎热天气的到来，开电风扇和空调的地方正在增多。,hanja_origin:电风扇,synonym:가습기:加湿器
+9,UNIT 9,36,word,생선,noun,鱼,생선이 신선해요.,鱼很新鲜。,hanja_origin:鱼,
+9,UNIT 9,37,word,사원,noun,职员,신입 사원이 입사하였습니다.,新职员入职了。,hanja_origin:职员,synonym:신입 사원:新职员
+9,UNIT 9,38,word,쓰레기,noun,垃圾,쓰레기를 분리 수거하세요.,请将垃圾分类回收。,hanja_origin:垃圾,
+9,UNIT 9,39,word,무척,adverb,非常；十分,저는 가을을 무척 좋아합니다.,我非常喜欢秋天。,hanja_origin:非常，十分,
+9,UNIT 9,40,word,장,noun,张（量词，用于纸等）,종이 한 장 주세요.,请给我一张纸。,hanja_origin:张,
+9,UNIT 9,41,word,샌드위치,noun,三明治,오늘은 아이들과 샌드위치를 만들어 먹었습니다.,今天和孩子们一起做了三明治吃。,hanja_origin:三明治,
+9,UNIT 9,42,word,멋있다,adjective,帅；很酷,오빠 오늘 너무 멋있어요.,哥哥今天太帅了。,hanja_origin:帅,
+9,UNIT 9,43,word,통장,noun,存折,통장을 하나 만들고 싶습니다.,我想办一个存折。,hanja_origin:存折,related:은행 계좌:银行账户
+9,UNIT 9,44,word,다녀오다,verb,去；去……回来,"엄마 아빠, 학교에 다녀오겠습니다.",爸妈，我去上学了。,hanja_origin:去，去……回来,
+9,UNIT 9,45,word,소리,noun,声音,소리가 안 들려요.,听不到声音。,hanja_origin:声音,
+9,UNIT 9,46,word,독서,noun,读书,제 취미는 독서입니다.,我的爱好是读书。,hanja_origin:读书,
+9,UNIT 9,47,word,아랍어,noun,阿拉伯语,아랍어를 배워 보고 싶습니다.,我想学习阿拉伯语。,hanja_origin:阿拉伯语,
+9,UNIT 9,48,word,감다,verb,缠绕,머리에 봉대를 감았습니다.,在头上缠了绷带。,hanja_origin:缠绕,
+9,UNIT 9,49,word,가장,adverb,最,가장 가까운 지하철역이 어디입니까?,最近的地铁站在哪里？,hanja_origin:最,
+9,UNIT 9,50,word,출발하다,verb,出发,비행기를 타고 상하이로 출발합니다.,乘飞机前往上海。,hanja_origin:出发,
+9,UNIT 9,51,word,기간,noun,期间,우유가 유효기간이 지났습니다.,牛奶过期了。,hanja_origin:期间,
+9,UNIT 9,52,word,축구,noun,足球,브라질 사람들은 축구를 각별히 사랑합니다.,巴西人特别喜爱足球。,hanja_origin:足球,
+9,UNIT 9,53,word,빨래,noun,衣物；要洗的衣服,쇼파에는 빨래가 산더미처럼 쌓여 있습니다.,沙发上要洗的衣服堆积如山。,hanja_origin:衣物,
+10,UNIT 10,1,word,중국집,noun,中餐馆,중국집에서 야식을 주문했습니다.,在中餐馆订了宵夜。,hanja_origin:中国,
+10,UNIT 10,2,word,미술,noun,美术,저는 어제 부모님과 함께 미술관에 갔습니다.,我昨天跟父母一起去了美术馆。,hanja_origin:美术,related:미술관:美术馆
+10,UNIT 10,3,word,실수,noun,失误;错误,이후에는 같은 실수를 반복하지 않을 겁니다.,以后不会再犯同样的错误了。,hanja_origin:失手,
+10,UNIT 10,4,word,같이,adverb,一起,영화 같이 보실래요?,一起看电影怎么样？,,synonym:함께:一起
+10,UNIT 10,5,word,배우다,verb,学习,수영을 배우려고 합니다.,我想学游泳。,hanja_origin:学习,
+10,UNIT 10,6,word,인삼,noun,人参,"화장품, 인삼, 김치 등을 샀습니다.",买了化妆品、人参、泡菜等。,hanja_origin:人参,related:홍삼:红参
+10,UNIT 10,7,word,밥,noun,饭；米饭,어머니가 해 주신 따뜻한 집밥이 그립습니다.,我怀念母亲给我做的热腾腾的家常饭。,hanja_origin:饭,
+10,UNIT 10,8,word,아이스크림,noun,冰激凌,아이스크림을 너무 많이 먹어서 배가 아픕니다.,吃了太多的冰激凌，肚子疼。,loanword:ice cream,
+10,UNIT 10,9,word,낚시,noun,钓鱼,오늘밤에 아버지와 함께 낚시하러 갑니다.,今晚和爸爸一起去钓鱼。,hanja_origin:垂钓,
+10,UNIT 10,10,word,사용하다,verb,使用,이걸 어떻게 사용하나요?,这个怎么用？,hanja_origin:使用,
+10,UNIT 10,11,word,화가,noun,画家,내 꿈은 유명한 화가가 되는 것입니다.,我的梦想是成为有名的画家。,hanja_origin:画家,
+10,UNIT 10,12,word,짓다,verb,建造；盖（房子等）,,,hanja_origin:盖,
+10,UNIT 10,13,word,아파트,noun,公寓,아파트보다 자연이 좋아 시골에 집을 짓고 생활하고 있습니다.,比起公寓，我更喜欢大自然，所以在乡下盖了间房子住。,hanja_origin:比起公寓,
+10,UNIT 10,14,word,월드컵,noun,世界杯每四年举办一次,월드컵은 4년에 한 번씩 개최됩니다.,世界杯每四年举办一次。,loanword:World Cup/世界杯,
+10,UNIT 10,15,word,빌딩,noun,市中心高楼大厦林立,도심에 고층 빌딩이 늘어납니다.,市中心高楼大厦林立。,loanword:building/大厦,
+10,UNIT 10,16,word,마르다,adjective,因为口渴，所以喝水了,목이 말라 물을 마셨습니다.,因为口渴，所以喝水了。,hanja_origin:干渴,
+10,UNIT 10,17,word,양파,noun,切洋葱的时候会流泪,양파를 썰 때 눈물이 납니다.,切洋葱的时候会流泪。,hanja_origin:洋葱,
+10,UNIT 10,18,word,신호등,noun,红绿灯,신호등은 빨강·초록·노랑색으로 구성되었습니다.,红绿灯由红色、绿色、黄色构成。,hanja_origin:信号灯，红绿灯,
+10,UNIT 10,19,word,나중,noun,以后再给您打电话,나중에 다시 전화하겠습니다.,以后再给您打电话。,hanja_origin:以后,
+10,UNIT 10,20,word,날씨,noun,天气寒冷还下了雪,날씨가 춥고 눈이 옵니다.,天气寒冷还下了雪。,hanja_origin:天气,
+10,UNIT 10,21,word,까만색,noun,丢了黑色的包,까만색 가방을 잃어버렸어요.,丢了黑色的包。,hanja_origin:黑色,
+10,UNIT 10,22,word,열쇠,noun,把钥匙落在屋里了,열쇠를 방 안에 두고 나왔어요.,把钥匙落在屋里了。,hanja_origin:钥匙,related:자물쇠:锁
+10,UNIT 10,23,word,남편,noun,丈夫,남편과 함께 집 근처 마트에 갔습니다.,跟丈夫一起去了家附近的超市。,"hanja_origin:男便,丈夫",related:아내:妻子
+10,UNIT 10,24,word,군인,noun,我想当军人,저는 군인이 되고 싶습니다.,我想当军人。,hanja_origin:军人,
+10,UNIT 10,25,word,녹색,noun,用绿色植物装饰了房子,녹색 식물로 집을 꾸며 보았습니다.,用绿色植物装饰了房子。,hanja_origin:绿色,
+10,UNIT 10,26,word,제목,noun,这首歌的歌名是什么？,이 노래 제목이 뭐죠?,这首歌的歌名是什么？,hanja_origin:题目，标题,
+10,UNIT 10,27,word,서다,verb,站立,사람들이 줄을 서 있습니다.,人们排着队。,hanja_origin:自 站立,antonym:앉다:坐
+10,UNIT 10,28,word,순서,noun,顺序,접수된 순서대로 서류 심사를 거치게 됩니다.,按照接收的顺序进行文件审查。,hanja_origin:顺序,
+10,UNIT 10,29,word,말하다,verb,说,외국어를 말하는 것은 어렵습니다.,说外语是很难的。,hanja_origin:说,
+10,UNIT 10,30,word,손가락,noun,手指,넘어져서 손가락을 다쳤습니다.,摔了一跤，伤了手指。,hanja_origin:手指,
+10,UNIT 10,31,word,돌아가다,verb,回去,유학생활이 끝나면 고향에 돌아가고 싶습니다.,我想留学结束后回到故乡。,hanja_origin:回去;;usage:“去”和“来”均以说话者的位置为基准。,synonym:돌아오다:回来
+10,UNIT 10,32,word,새벽,noun,凌晨,시험기간에 도서관에서 새벽까지 공부했습니다.,考试期间，在图书馆一直学到了凌晨。,hanja_origin:凌晨,
+10,UNIT 10,33,word,그러니까,unknown,所以,그러니까 빨리 답변 좀 해 주세요.,所以请尽快回答一下。,hanja_origin:所以,
+10,UNIT 10,34,word,짜리,unknown,表示一个的价格,5000원짜리 도서문화 상품권을 샀습니다.,买了面值5000韩元的图书文化商品券。,hanja_origin:㈜钱的面额,
+10,UNIT 10,35,word,숟가락,noun,勺子,숟가락으로 아이스크림을 떠서 먹었습니다.,用勺子舀着冰激凌吃。,hanja_origin:勺子,
+10,UNIT 10,36,word,미국,noun,美国,저는 미국에서 태어났습니다.,我在美国出生。,hanja_origin:美国,
+10,UNIT 10,37,word,파랗다,adjective,蓝；天高且蓝,가을 하늘은 높고 파랗습니다.,秋天的天空又高又蓝。,hanja_origin:蓝,
+10,UNIT 10,38,word,내려가다,verb,下去,내려가는 길은 올라가는 것보다 어렵습니다.,下坡比上坡难。,hanja_origin:下去,synonym:내려오다:下来
+10,UNIT 10,39,word,강,noun,江，河,강이 얼었습니다.,河水结冰了。,"hanja_origin:江,河",
+10,UNIT 10,40,word,전하다,verb,传递，转达，传达,부모님께 안부를 전해 주세요.,替我向你的父母问好。,hanja_origin:传递(口信),
+10,UNIT 10,41,word,붙이다,verb,贴，粘贴,봉투에 우표를 붙이면 됩니다.,往信封上贴邮票就行了。,hanja_origin:粘，贴,
+10,UNIT 10,42,word,그치다,verb,停止，停歇,비가 그쳤으면 좋겠어요.,要是雨停了就好了。,hanja_origin:停歇,
+10,UNIT 10,43,word,붓다,verb,灌注，倒入,밑 빠진 독에 물 붓기.,竹篮打水一场空。,hanja_origin:倒 (液体),
+10,UNIT 10,44,word,아마,adverb,大概；恐怕,아마 바빠서 못 올 거예요.,恐怕他得来不了了。,hanja_origin:恐怕,
+10,UNIT 10,45,word,운전하다,verb,驾驶，开车,주차장에서는 천천히 운전하십시오.,请在停车场开慢点。,hanja_origin:驾驶，开,related:운전석:驾驶座
+10,UNIT 10,46,word,학기,noun,学期,새 학기가 시작되었습니다.,新学期开始了。,,
+10,UNIT 10,47,word,명절,noun,节日，节令,요즘에는 많은 사람들이 명절을 간소하게 보냅니다.;;명절에 폭식 후 다이어트를 하려는 사람들이 많아집니다.,最近，很多人过节的时候从简。;;节日暴饮暴食后想减肥的人正在增多。,hanja_origin:节日,
+10,UNIT 10,48,word,기억하다,verb,记住，记得,딱 한번 가 봤지만 인상에 남아서 기억하고 있습니다.,虽然只去过一次，但印象深刻，还记得。,hanja_origin:记住,
+10,UNIT 10,49,word,가지,noun,种类；茄子,몇 가지 확인하고 싶은 사항이 있습니다.;;저녁에는 가지를 볶아 먹어요.,有几个事项想确认一下。;;晚上我们吃炒茄子吧。,hanja_origin:多种，类，个，样，方面；茄子,
+10,UNIT 10,50,word,웃기다,verb,使人发笑；逗笑,웃기지 마세요.,别逗了。,hanja_origin:使人笑（“웃다”的使动形）,
+11,UNIT 11,1,word,유럽,noun,欧洲;;,유럽의 커피문화는 다양합니다.,欧洲的咖啡文化多种多样。,loanword:Europe; 欧洲,
+11,UNIT 11,2,word,눕다,verb,躺;;,누워서 침 뱉기.,躺着吐唾沫，吐在自己的脸上。,"hanja_origin:躺, 卧;;usage:比喻自作自受，自食其果。",
+11,UNIT 11,3,word,착하다,adjective,善良；可爱;;,너무 사랑스럽고 착한 아이입니다.,是个非常可爱和善良的孩子。,hanja_origin:善良,
+11,UNIT 11,4,word,시다,adjective,酸;;,포도가 너무 시네요.,葡萄太酸了。,hanja_origin:酸,
+11,UNIT 11,5,word,시청하다,verb,收看;;,드라마를 시청하고 있습니다.,正在看电视剧。,hanja_origin:(視聽) 收看;;usage:相关词：시청자 观众，시청률 收视率,
+11,UNIT 11,6,word,계시다,verb,有；在;;,"죄송하지만, 지금 자리에 안 계시는데요.",对不起，他现在不在位置上。,hanja_origin:有，在 (敬语),synonym:있다:有，在
+11,UNIT 11,7,word,뵙다,verb,拜见;;,처음 뵙겠습니다.,初次见面。,hanja_origin:拜见，看望 (谦称),synonym:보다:拜见
+11,UNIT 11,8,word,아까,adverb,刚才;;,아까 편의점에 맥주 사러 갔습니다.,刚才去便利店买了啤酒。,hanja_origin:刚才,
+11,UNIT 11,9,word,특징,noun,特征；特点;;,그 외에는 별다른 특징을 찾을 수 없습니다.,除此之外，找不到别的特征。,hanja_origin:(特徵) 特征，特点,
+11,UNIT 11,10,word,걷다,verb,走;;,매일 30분 걷기를 하면 신체에 놀라운 변화가 나타날 수 있습니다.,每天走30分钟，身体就会出现惊人的变化。,hanja_origin:走 (路),
+11,UNIT 11,11,word,팔다,verb,卖;;,차를 팔려고 합니다.,想卖车。,hanja_origin:卖,synonym:사다:购买
+11,UNIT 11,12,word,힘들다,unknown,吃力; 困难,지치고 힘들 때 여행을 떠나고 싶습니다.,每当疲劳的时候就会想去旅游。,"hanja_origin:吃力, 困难",
+11,UNIT 11,13,word,삼촌,unknown,叔叔,저분은 저의 삼촌입니다.,那位是我叔叔。,hanja_origin:叔 (父),
+11,UNIT 11,14,word,공휴일,unknown,公休日; 节假日,직장인 10명 중 6명은 공휴일에도 정상 출근합니다.;;공휴일과 일요일이 겹치면 다음날 하루를 더 쉴 수 있습니다.,每十名上班族中就有六名在节假日上班。;;公休日和星期日重叠时，第二天可以多休一天。,"hanja_origin:公休日, 节假日",synonym:연휴:长假
+11,UNIT 11,15,word,수영,unknown,游泳,저는 주말 아침마다 수영을 합니다. 오늘도 어김없이 수영복을 챙기고 실내 수영장으로 갔습니다.,我每个周末的早上都会游泳。今天也照常带泳衣去了室内泳池。,hanja_origin:游泳,synonym:수영복:泳衣;;synonym:수영장:泳池
+11,UNIT 11,16,word,복잡하다,unknown,复杂,목적지까지 가는 길이 좀 복잡합니다.,到目的地的路途有点拥堵。,hanja_origin:复杂,synonym:간단하다:简单
+11,UNIT 11,17,word,태어나다,unknown,出生,나는 중국 베이징에서 태어났습니다.,我在中国北京出生。,hanja_origin:出生,
+11,UNIT 11,18,word,친절하다,unknown,亲切,다른 가게에 비해서 아주머니가 아주 친절합니다.,比起其他商店，这里的大婶非常亲切。,hanja_origin:亲切,
+11,UNIT 11,19,word,의미,unknown,意思; 意义,솔직히 의미가 없다고 생각합니다.,说实话，我认为没有意义。,"hanja_origin:意思, 意义",
+11,UNIT 11,20,word,언제나,unknown,无论什么时候; 一直,나는 언제나 너를 응원해.,我会一直为你加油。,hanja_origin:无论什么时候，一直,synonym:항상:总是
+11,UNIT 11,21,word,수술하다,unknown,做手术,수술한 지 얼마 안 됐어요.,做手术没多久。,hanja_origin:做手术,
+11,UNIT 11,22,word,인도,unknown,印度,인도 사람들은 카레를 즐겨 먹어요.,印度人喜欢吃咖喱。,hanja_origin:印度,
+11,UNIT 11,23,word,부산,unknown,釜山,부산은 한국에서 두 번째로 큰 도시입니다.,釜山是韩国第二大城市。,hanja_origin:釜山,
+11,UNIT 11,24,word,전혀,adverb,完全不;;根本不,전혀 모르겠어요.,完全不知道。,hanja_origin:全然,
+11,UNIT 11,25,word,열심히,adverb,努力地;;认真地,공부를 열심히 해서 꼭 시험에 합격하겠습니다.,努力学习，一定要通过考试。,hanja_origin:热心,
+11,UNIT 11,26,word,이메일,noun,电子邮件,이메일 주소 좀 알려 주실래요?,告诉我你的电子邮件地址好吗？,loanword:e-mail,
+11,UNIT 11,27,word,신발,noun,鞋子,근처 신발 가게에 들어가 신발을 샀습니다.,在附近的鞋店里买了鞋。,hanja_origin:鞋,
+11,UNIT 11,28,word,오른쪽,noun,右边,오른쪽으로 가면 박물관이 있어요.,往右走，就会看到博物馆。,hanja_origin:右边,
+11,UNIT 11,29,word,그래서,unknown,所以,그래서 저는 정말 행복합니다.,所以我很幸福。,"hanja_origin:所以,···서的略语",
+11,UNIT 11,30,word,송이,unknown,朵，束（花或果实的量词）,장미 한 송이 주세요.,给我一朵玫瑰。,hanja_origin:朵,
+11,UNIT 11,31,word,노란색,noun,黄色,사람들은 노란색을 보면 따뜻함을 느낀다고 합니다.,据说人们看到黄色就会感到温暖。,hanja_origin:黄色,
+11,UNIT 11,32,word,그렇지만,unknown,但是,그렇지만 현실은 그렇지 않습니다.,但现实并非如此。,hanja_origin:但是,synonym:그러나:然而;;synonym:하지만:可是;;synonym:더라도:即使
+11,UNIT 11,33,word,마치다,verb,完成，结束,6개월간의 인턴생활을 마치고 학교로 복귀했습니다.,结束了为期6个月的实习，回到了学校。,hanja_origin:完成,
+11,UNIT 11,34,word,물어보다,verb,问，询问,질문이 있으면 물어보십시오.,有疑问的话，请提问。,hanja_origin:询问,
+11,UNIT 11,35,word,느낌,noun,感觉，感受,느낌이 어때요?,感觉怎么样？,hanja_origin:感受,
+11,UNIT 11,36,word,양복,noun,西服,"양복이 색상도 너무 좋고, 입으니 너무 멋지네요.",西装颜色也很美，穿着太帅了。,hanja_origin:洋服,
+11,UNIT 11,37,word,스트레스,noun,压力,여러분은 스트레스가 쌓이면 어떻게 푸시나요?,大家压力累积时怎么消除呢？,loanword:stress,
+11,UNIT 11,38,word,김밥,noun,紫菜包饭,김밥이 맛있어요?,紫菜包饭好吃吗？,hanja_origin:紫菜包饭,
+11,UNIT 11,39,word,밀가루,noun,面粉,밀가루로 만든 흰 빵은 탄수화물이 많고 흡수도 빠릅니다.,用面粉制作的白面包，碳水化合物很多，吸收也很快。,hanja_origin:面粉,
+11,UNIT 11,40,phrase,세수,verb,洗脸,아침에 일어나면 세수하고 식사를 합니다.,早上起床后洗脸吃饭。,hanja_origin:洗脸,
+11,UNIT 11,41,phrase,카메라,noun,照相机;;相机,카메라로 찍은 사진입니다.,这是用照相机拍的照片。,hanja_origin:照相机,
+11,UNIT 11,42,word,차갑다,adjective,凉;;冷;;冰凉,생강 진피 차는 차갑게 마시면 효능이 떨어집니다.,如果喝凉的生姜陈皮茶，功效会减弱。,hanja_origin:凉,antonym:뜨겁다:烫
+11,UNIT 11,43,word,벌써,adverb,早就;已经;这么快,벌써 시간이 이렇게 됐네요.,时间已经这么晚了。,usage:描述过去，一般用过去时。如内容持续到现在且未结束，则用现在时。,
+11,UNIT 11,44,word,돼지고기,noun,猪肉,돼지고기 한 근 주세요.,请给我一斤猪肉。,hanja_origin:猪肉,related:소고기:牛肉
+11,UNIT 11,45,phrase,탁구,noun,乒乓球,저는 탁구를 잘 못 칩니다.,我乒乓球打得不好。,hanja_origin:乒乓球,
+11,UNIT 11,46,word,슬프다,adjective,伤心;悲痛,영화가 너무 슬퍼요.,电影太伤感了。,hanja_origin:伤心，悲痛,related:슬퍼하다:伤心，悲痛
+11,UNIT 11,47,word,쉬다,verb,休息,여기서 좀 쉽다 (가) 갑시다.,在这儿歇一会儿再走吧。,hanja_origin:休息,
+11,UNIT 11,48,phrase,촬영하다,verb,用照相机拍摄,국내의 풍경 사진을 카메라로 촬영했습니다.,用照相机拍下了国内的风景。,hanja_origin:摄影,
+11,UNIT 11,49,phrase,고등학교,noun,高中;高中毕业后进大学,고등학교를 졸업하면 대학에 진학할 거예요.,高中毕业后我要升入大学。,hanja_origin:高中,related:고등학생:高中生
+11,UNIT 11,50,word,눈,noun,眼睛;雪,현대인들의 눈 피로도가 점점 높아지고 있습니다.,现代人的眼疲劳越来越严重。,hanja_origin:眼睛，雪,related:눈물:眼泪;;related:눈사람:雪人;;related:눈싸움:打雪仗
+12,UNIT 12,1,word,시원하다,adjective,凉快，凉爽,바닷가에서 부는 바람이 아주 시원합니다.,从海边吹来的风很凉爽。,"hanja_origin:凉快, 凉爽",
+12,UNIT 12,2,word,모자,noun,帽子,소년은 심한 탈모증으로 늘 모자를 쓰고 다녀야만 했습니다.,男孩因严重的脱发只能经常戴着帽子。,hanja_origin:帽子,
+12,UNIT 12,3,word,비디오,noun,录像，视频,여기서 비디오를 찍어도 돼요?,这里可以录像吗？,"loanword:video, 录像",
+12,UNIT 12,4,word,아름답다,adjective,美丽,공기가 맑고 경치가 아름답습니다.,空气清新，景色迷人。,hanja_origin:美丽,
+12,UNIT 12,5,word,켜다,verb,开启(电器),불 좀 켜 주시겠어요?,能帮我开一下灯吗？,hanja_origin:开(电器),
+12,UNIT 12,6,word,기자,noun,记者,기자의 취재내용은 즉시 신문에 게재되었습니다.;;기자들이 사진기를 들고 주민들과 인터뷰를 했습니다.,记者的采访内容立刻刊登在了报纸上。;;记者们拿着相机采访了居民。,hanja_origin:记者,
+12,UNIT 12,7,word,경기장,noun,竞技场，赛场,이번 콘서트는 2월 24일 서울 올림픽공원 핸드볼 경기장에서 열립니다.,本次演唱会将于2月24日在首尔奥林匹克公园手球竞技场举行。,"hanja_origin:竞技场, 竞赛场",
+12,UNIT 12,8,word,나다,verb,发生，出现,브레이크가 고장이 났습니다.,刹车失灵了。,"hanja_origin:发生, 出现",
+12,UNIT 12,9,word,설거지,noun,洗碗,설거지는 제가 할게요.,我来洗碗吧。,hanja_origin:洗碗,
+12,UNIT 12,10,word,들다,verb,提，拿,짐을 들고 가지 마시고 우체국으로 부치세요.,不要捎着行李走，去邮局寄吧。,"hanja_origin:提, 拎",
+12,UNIT 12,11,word,잊어버리다,verb,忘记，丢失,약속을 자주 잊어버려요.,经常忘记约定。,hanja_origin:忘掉,
+12,UNIT 12,12,word,보통,unknown,通常，平常,보통 몇 시에 일어납니까?,通常几点起床？,hanja_origin:通常,
+12,UNIT 12,13,word,와이셔츠,noun,衬衫,그는 하얀 와이셔츠를 입고 출근을 했습니다.,他穿着白衬衫上班了。,"loanword:white shirts, 衬衫",
+12,UNIT 12,14,word,인형,noun,人偶;;娃娃,제 취미는 인형을 모으는 것입니다.,我的爱好是收集娃娃。,"hanja_origin:人形,娃娃",
+12,UNIT 12,15,word,아무,pronoun,任何人,이건 아무한테도 말하지 마세요.,这件事情不要跟任何人讲。,hanja_origin:任何人,
+12,UNIT 12,16,word,자연,noun,自然,그 나라는 자연 자원이 풍부합니다.,那个国家拥有丰富的大自然资源。,hanja_origin:自然,
+12,UNIT 12,17,word,국수,noun,面条,아주 간단한 재료로 맛있는 잔치국수를 만들었습니다.,用非常简单的食材做了美味的喜面。,hanja_origin:面条,
+12,UNIT 12,18,word,주차,noun,停车,여기는 주차금지 구역입니다.,这里禁止停车。,hanja_origin:停车,synonym:주차장:停车场
+12,UNIT 12,19,word,고모,noun,姑姑,고모와 고모부가 미국에 계십니다.,姑姑和姑父在美国。,hanja_origin:姑姑,synonym:고모부:姑父
+12,UNIT 12,20,word,기사,noun,司机;;新闻;;技术人员,택시기사 아저씨가 너무 친절하십니다.;;그것에 대한 기사를 많이 보았습니다.,出租车师傅太热情了。;;看了很多关于它的报道。,"hanja_origin:技士, 기사, 司机, 新闻",
+12,UNIT 12,21,word,가깝다,adjective,近,저의 집은 지하철 역에서 가깝습니다.,我家离地铁站近。,hanja_origin:近,
+12,UNIT 12,22,word,걸어가다,verb,走过去,오솔길을 걸어갑니다.,走在小路上。,hanja_origin:走过去,synonym:걸어오다:走过来
+12,UNIT 12,23,word,죄송하다,adjective,过意不去,죄송하지만 약속을 취소해야겠습니다.,不好意思，恐怕我得取消约会了。,hanja_origin:罪悚，过意不去,
+12,UNIT 12,24,word,기온,noun,气温,남북의 기온 차이가 매우 큽니다.;;기온이 갑자기 내려가면 감기 환자가 늘다.,南北之间的气温差异很大。;;如果突然降温，感冒患者会增加。,hanja_origin:气温;;usage:亡亡的原型是늘다,
+12,UNIT 12,25,word,대,noun,,,,hanja_origin:棹,
+12,UNIT 12,26,word,얇다,unknown,薄的，薄薄的,오늘 옷을 얇게 입어서 추워요.,今天穿得少，所以冷。,hanja_origin:薄,
+12,UNIT 12,27,word,꾸다,unknown,做梦,어젯밤에 또 꿈을 꾸었어요.,昨晚又做了梦。,hanja_origin:做（梦）,
+12,UNIT 12,28,word,여기저기,unknown,到处，各处,여기저기 구경하고 사진도 찍었습니다.,到处游览还拍了照。,hanja_origin:到处,
+12,UNIT 12,29,word,지난달,unknown,上个月,지난달에 야구경기를 보러 갔습니다.,上个月去看了棒球比赛。,hanja_origin:上个月,
+12,UNIT 12,30,word,직접,unknown,亲自，直接,생일카드를 직접 만들고 있습니다.,正在亲自制作生日贺卡。,hanja_origin:直接,
+12,UNIT 12,31,word,잔치,unknown,宴会；庆典,백일 잔치는 아기가 태어난 지 100일을 기념하는 행사입니다.,百日宴是纪念婴儿出生100天的活动。,hanja_origin:庆典,
+12,UNIT 12,32,word,몸,unknown,身体，体,라면을 자주 먹는 것은 몸에 좋지 않습니다.,经常吃方便面对身体不好。,hanja_origin:身体,
+12,UNIT 12,33,word,가운데,unknown,中间，中央,가운데 자리로 주세요.,请给我中间的座位。,hanja_origin:中间,
+12,UNIT 12,34,word,지키다,unknown,遵守；守护，看守,계획을 세우는 것보다 지키는 것이 더 중요합니다.,比起制订计划，遵守计划更重要。,hanja_origin:遵守，看守,
+12,UNIT 12,35,word,맛,unknown,味道，口味,어머니의 요리는 맛있을 때도 있고 맛없을 때도 있습니다.,妈妈做的菜有时候好吃，有时候不好吃。,hanja_origin:味道,synonym:맛있다:好吃
+12,UNIT 12,36,word,무궁화,unknown,木槿花，韩国国花,무궁화는 한국의 국화입니다.,木槿花是韩国的国花。,hanja_origin:木槿花,
+12,UNIT 12,37,word,콜라,unknown,可乐,콜라 두 캔 주세요.,来两罐可乐。,loanword:cola,
+12,UNIT 12,38,word,소금,unknown,盐,소금으로 음식의 간을 맞춥니다.,用盐调味。,hanja_origin:盐,
+12,UNIT 12,39,word,공기,unknown,空气,창문을 열어서 공기가 잘 통할 수 있게 해야 합니다.,要打开窗户，使空气能流通得很顺畅。,hanja_origin:空气,
+12,UNIT 12,40,word,누르다,verb,按;;按下,위급상황 시 버튼을 누르세요.,在危急情况下请按按钮。,hanja_origin:按,
+12,UNIT 12,41,word,삼거리,noun,三岔路口,삼거리에서 버스와 택시가 추돌하는 사고가 발생했습니다.,在三岔口发生了一起公交车和出租车相撞的事故。,hanja_origin:三岔路,
+12,UNIT 12,42,word,편하다,adjective,方便;;舒适,혼자서도 편하게 먹을 수 있는 분위기의 식당을 찾았습니다.,我找到了一家方便独自用餐的饭店。,"hanja_origin:方便, 舒适",antonym:불편하다:不方便
+12,UNIT 12,43,word,시간표,noun,时间表;;时刻表,대학수학능력시험의 시간표를 보면 달라진 점이 있습니다.,从高考的时间表上来看，有变化的地方。,hanja_origin:時間表,
+12,UNIT 12,44,word,합격,noun,合格,최종 합격자 발표는 홈페이지를 통해 발표될 예정입니다.,最终合格者名单将通过官网公布。,hanja_origin:合格,antonym:불합격:不合格，不及格
+12,UNIT 12,45,word,답장,noun,回复;;答复,답장이 늦어서 미안합니다.;;메일을 보낸 지 일주일이 되었지만 아직 답장을 받지 못했습니다.,很抱歉我回复晚了。;;邮件已经发了一周了，但还没收到答复。,hanja_origin:答状,
+12,UNIT 12,46,word,인천,noun,仁川(地名),최소한 아침 7시에 인천 공항에 도착해야 합니다.,至少应该在早上7点到达仁川机场。,hanja_origin:仁川,
+12,UNIT 12,47,word,거울,noun,镜子,거울을 한번 보세요.,照一下镜子吧。,hanja_origin:镜子,
+12,UNIT 12,48,word,발표,noun,发表;;公布,발표를 시작하겠습니다.,我要开始发表了。,hanja_origin:發表,
+13,UNIT 13,1,word,동안,noun,这段时间,그동안 안녕하셨어요?,这段时间您过得好吗?,hanja_origin:期间,
+13,UNIT 13,2,word,영국,noun,英国,영국은 비가 자주 옵니다.,英国经常下雨。,hanja_origin:英国,
+13,UNIT 13,3,word,기다리다,verb,等待,기다리게 해서 미안합니다.,抱歉，让你久等了。,hanja_origin:等,
+13,UNIT 13,4,word,종일,noun,整天，一天到晚,하루 종일 컴퓨터 앞에 앉아 일합니다.,整天坐在电脑前工作。,hanja_origin:整天，一天到晚,
+13,UNIT 13,5,word,액세서리,noun,饰品；装饰,헤어 액세서리로 다양한 스타일을 연출할 수 있습니다.,可以用发饰展示多种风格。,hanja_origin:饰品,
+13,UNIT 13,6,word,찍다,verb,用斧子砍树等,도끼로 나무를 찍습니다.,用斧子砍树。,hanja_origin:劈，砍,
+13,UNIT 13,7,word,늦다,adjective,迟到,늦어서 미안합니다.,我迟到了，对不起。,hanja_origin:迟,antonym:일찍하다:早
+13,UNIT 13,8,word,도와주다,verb,帮助,어려운 사람들을 많이 도와주었습니다.,帮助了很多困难的人。,hanja_origin:帮忙,
+13,UNIT 13,9,word,라디오,noun,广播，收音机,저는 매일 저녁 라디오를 듣습니다.,我每天晚上听收音机。,hanja_origin:广播，收音机,
+13,UNIT 13,10,word,풀다,verb,打开；松开,숙소에서 짐을 풀고 잠시 휴식했습니다.,在宿舍里打开行李，暂时休息了一下。,hanja_origin:解开,
+13,UNIT 13,11,word,달력,noun,日历,달력을 보세요.,请看日历。,hanja_origin:日历,
+13,UNIT 13,12,phrase,동아리,noun,社团,동아리에 가입하셨나요?,加入社团了吗?,hanja_origin:社团,
+13,UNIT 13,13,word,킬로그램,noun,千克,1 킬로그램에 얼마에요?,一千克要多少钱？,loanword:千克/kilogram,
+13,UNIT 13,14,word,어깨,noun,肩膀,어깨가 너무 아파요.,肩膀很疼。,hanja_origin:肩膀,
+13,UNIT 13,15,word,바이올린,noun,小提琴,저의 취미는 바이올린 연주입니다.,我的爱好是拉小提琴。,loanword:小提琴/violin,
+13,UNIT 13,16,word,꼭,unknown,紧紧，必须,두손을 꼭 잡고 기도합니다.;;바쁘지만 꼭 가겠습니다.,紧握双手祈祷。;;虽然忙，但一定会去。,hanja_origin:紧紧，必须,
+13,UNIT 13,17,word,높다,adjective,高,그 건물은 높아요.,那座建筑很高。,hanja_origin:高,antonym:낮다:低
+13,UNIT 13,18,phrase,관계,noun,关系,관계가 어떻게 되세요?,是什么样的关系？,hanja_origin:关系,
+13,UNIT 13,19,phrase,월세,noun,月租金,월세는 얼마에요?,月租多少钱？,hanja_origin:月租金,
+13,UNIT 13,20,word,별로,adverb,不怎么样,오늘 기분이 별로 좋지 않습니다.,今天心情不怎么样。,hanja_origin:不怎么样,synonym:그다지:不太，不怎么样
+13,UNIT 13,21,phrase,관광하다,verb,旅游,유적지를 관광했습니다.,参观了遗址。,hanja_origin:旅游,synonym:관광객:游客
+13,UNIT 13,22,word,아기,noun,婴儿，小孩,아기가 자고 있어요.,小孩在睡觉。,hanja_origin:婴儿，小孩,
+13,UNIT 13,23,phrase,국내,noun,国内,국내 배낭여행 가려고 합니다.,我想在国内背包旅行。,hanja_origin:国内,
+13,UNIT 13,24,phrase,일상생활,noun,日常生活,천일염은 음식에 사용하는 것 외에도 일상생활에 유용하게 쓰입니다.,海盐除了可以用于食物外，在日常生活中也能派上用场。,,
+13,UNIT 13,25,phrase,퇴근,noun,下班,퇴근시간은 저녁 6시입니다.,下班时间是晚上6点。,hanja_origin:下班,"synonym:출근, 상班:上班"
+13,UNIT 13,26,word,공연,noun,演出,공연은 언제 끝납니까?,演出什么时候结束?,,
+13,UNIT 13,27,word,쌓이다,verb,要做的事情堆积如山,할 일이 산더미처럼 쌓였습니다.,要做的事情堆积如山。,hanja_origin:堆积,
+13,UNIT 13,28,word,싱겁다,adjective,口味淡;;味道淡,건강을 위해 싱겁게 먹는 습관을 지니도록 합시다.,为了身体健康，要养成清淡的饮食习惯。,hanja_origin:味道淡,antonym:짜다:咸
+13,UNIT 13,29,word,감동,noun,感动,이 책에서 큰 감동을 받았습니다.,从这本书中受到了很大的感动。,,
+13,UNIT 13,30,word,약,noun,药,약은 하루에 세 번 먹습니다.,一天吃三次药。,hanja_origin:药,related:약국:药店;;related:약사:药剂师
+13,UNIT 13,31,word,닭,noun,鸡,닭가슴살은 단백질 함량이 높습니다.,鸡胸肉富含蛋白质。,hanja_origin:鸡,related:닭고기:鸡肉
+13,UNIT 13,32,word,테니스,noun,网球,테니스를 좋아하지만 잘 치지는 못합니다.,虽然喜欢打网球，但是打得并不好。,hanja_origin:网球,
+13,UNIT 13,33,word,구두,noun,皮鞋,검정 구두를 신고 면접을 보러 가야 합니다.,得穿黑色皮鞋去面试。,hanja_origin:皮鞋,
+13,UNIT 13,34,word,경찰,noun,警察,사고가 발생하여 경찰에 신고했습니다.,发生事故，报警了。,hanja_origin:警察,related:경찰관:警官;;related:경찰서:警察局
+13,UNIT 13,35,word,대회,noun,大会;;比赛,말하기 대회에서 1등을 했습니다.,在演讲比赛中获得了第一名。,"hanja_origin:大会, 比赛",
+13,UNIT 13,36,word,잘,adverb,很好地;;好好地;;熟练地,한국어 잘하시네요.,韩语说得很好啊。,"hanja_origin:好好地, 增长, 熟练",
+13,UNIT 13,37,word,잘못,adverb,错误地,전화 잘못 걸었습니다.,打错电话了。,hanja_origin:错误地,
+13,UNIT 13,38,word,유행하다,verb,流行;;时兴,요즘 유행하는 한복들이 각양각색입니다.,最近流行的韩服各式各样。,"hanja_origin:流行, 时兴",
+13,UNIT 13,39,word,계속,adverb,持续;;一直,계속 기다리고 있었습니다.,一直在等。,hanja_origin:繼續，一直,
+13,UNIT 13,40,word,요즘,unknown,最近;;近期,요즘은 일자리 찾기가 매우 어렵습니다.;;요즘 한국어를 공부해요.,最近找工作很难。;;最近学习韩语。,hanja_origin:最近（요즈음的略语）,
+13,UNIT 13,41,word,님,unknown,尊称,지금 부모님은 고향에 삽니다.,现在爸妈在老家住。,hanja_origin:表示尊称,
+13,UNIT 13,42,word,칼,noun,刀,잘 드는 칼로 두부를 자르다.,快刀切豆腐。,hanja_origin:刀,
+13,UNIT 13,43,word,안내하다,verb,介绍;;引导,면접 시간과 장소를 안내하려고 합니다.,想要介绍面试时间和地点。,hanja_origin:介绍，引导,
+13,UNIT 13,44,word,남기다,verb,留下;;遗留,메시지를 남겨 주세요.,请留言。,hanja_origin:剩，留的使动形,
+13,UNIT 13,45,word,경험,noun,经验,해외 여행 경험을 알려드립니다.,告诉你海外旅行经验。,hanja_origin:经验,
+13,UNIT 13,46,word,따라가다,verb,跟随;;跟着走,강아지가 주인을 줄줄 따라갑니다.,小狗紧紧地跟着主人走。,hanja_origin:跟过去,synonym:따라오다:跟过来
+13,UNIT 13,47,word,킬로미터,noun,公里;;千米,저는 하루에 5킬로미터씩 걷습니다.,我一天步行5千米。,hanja_origin:公里，千米,
+13,UNIT 13,48,word,어렵다,adjective,困难;;艰难,기말 시험이 어렵습니다.,期末考试很难。,hanja_origin:困难,synonym:쉽다:容易;;antonym:쉽다:容易
+13,UNIT 13,49,word,정도,noun,程度;;左右,수영을 한 달 정도 배웠습니다.,我学了一个月左右的游泳。,hanja_origin:程度,
+13,UNIT 13,50,word,주다,verb,给予;;给,화분에 물을 줬어요.,给花盆浇了水。,hanja_origin:给予,
+13,UNIT 13,51,word,간장,noun,肝脏,혈액을 해독하고 정화하는 내장기관은 간장입니다.,解毒和净化血液的内脏器官是肝脏。,hanja_origin:肝脏,
+13,UNIT 13,52,word,추석,noun,中秋节,저는 추석에 한복을 입고 경복궁을 다녀왔습니다.,中秋节我穿上韩服去了景福宫。,hanja_origin:秋夕 中秋节,
+13,UNIT 13,53,word,유리,noun,玻璃,유리 조각에 손을 베었어요.,被玻璃碎片划伤了手。,hanja_origin:玻璃,related:조각:碎片
+13,UNIT 13,54,word,점원,noun,店员,점원에게 물건 값은 물었습니다.,向店员询问了物品的价格。,hanja_origin:店员,related:물건:物品;;related:값:价格
+13,UNIT 13,55,word,바쁘다,adjective,忙；忙碌,바쁘지만 알찬 하루였습니다.,虽然忙碌，但却是充实的一天。,hanja_origin:忙,antonym:한가하다:闲闲的，清闲
+13,UNIT 13,56,word,뉴욕,noun,纽约，美国城市,세계 각국에서 재능 있는 인재들이 꿈의 도시 뉴욕으로 모여듭니다.,世界各国有能力的人才聚集到梦想的城市——纽约。,loanword:New York / 纽约,related:도시:城市
+14,UNIT 14,1,word,실례하다,verb,失礼，冒犯,실례합니다. 숭례문까지 어떻게 가요?,打扰一下，到崇礼门怎么走？,hanja_origin:(失禮),
+14,UNIT 14,2,word,설악산,noun,雪岳山（山名）,친구랑 같이 설악산에 갔습니다.,跟朋友一起去了雪岳山。,hanja_origin:(雪嶽山),
+14,UNIT 14,3,word,안다,verb,抱,그는 아이를 품에 안고 있었습니다.,她把孩子抱在怀里。,hanja_origin:(抱),
+14,UNIT 14,4,word,보다,verb,看,영화를 보다가 잠들었습니다.,看电影看睡着了。,hanja_origin:(观看，看),
+14,UNIT 14,5,word,세우다,verb,使停车，立起,여기에 차를 세울 수 있습니까?,可以在这里停车吗？,hanja_origin:(서다의使动形),
+14,UNIT 14,6,word,다,adverb,全部,종류별로 다 샀어요.,按种类全买了。,hanja_origin:(全部),synonym:모두:全部，全部
+14,UNIT 14,7,word,틀다,verb,拧,나사를 틀어 보세요.,请拧一下螺丝。,hanja_origin:(拧),
+14,UNIT 14,8,word,아주,adverb,非常,강의가 아주 재미있었습니다.,课讲得很有意思。,hanja_origin:(非常),synonym:무척:非常
+14,UNIT 14,9,word,마시다,verb,喝,커피를 마시지 않는 사람들도 있습니다.,也有不喝咖啡的人。,hanja_origin:(喝),
+14,UNIT 14,10,word,인사하다,verb,打招呼，问候,어른들에게 깍듯이 인사를 했습니다.,对大人毕恭毕敬地行了礼。,hanja_origin:(人事),
+14,UNIT 14,11,word,학년,noun,年级,저는 현재 사범 대학 3학년인 재학생입니다.,我现在是师范大学三年级的在校生。,hanja_origin:(學年),
+14,UNIT 14,12,word,시키다,verb,使唤，点餐,다음부터 심부름을 시키지 마세요.,以后别再让我跑腿了。,hanja_origin:(使唤，点（餐）),
+14,UNIT 14,13,word,배탈,noun,吃坏了东西，闹肚子,음식을 잘못 먹어 배탈이 났어요.,"吃坏了东西, 闹肚子了。",hanja_origin:拉肚子,
+14,UNIT 14,14,word,수첩,noun,手册,수첩과 볼펜을 항상 갖고 다닙니다.,总是随身携带记事本和圆珠笔。,hanja_origin:手帖,
+14,UNIT 14,15,word,반찬,noun,菜肴；小菜,반찬 더 주세요.,请再拿点小菜。,hanja_origin:飯饌,
+14,UNIT 14,16,word,박물관,noun,博物馆,탈박물관에서 여러가지 탈을 봤습니다.,在面具博物馆看了各种面具。,hanja_origin:博物馆,
+14,UNIT 14,17,word,들어가다,verb,进去,꽃밭에 들어가지 마세요.,请勿入花坛。,hanja_origin:进去,synonym:들어오다:进来
+14,UNIT 14,18,word,하숙집,noun,租住的房子；寄宿房,하숙집 아주머니가 음식솜씨도 좋고 아주 친절하십니다.,寄宿房的大妈厨艺好人也很亲切。,hanja_origin:下宿,
+14,UNIT 14,19,word,한자,noun,汉字,아이들은 재미있는 놀이로 한자를 배웁니다.,孩子们用有趣的游戏来学习汉字。,hanja_origin:汉字,
+14,UNIT 14,20,word,건물,noun,建筑物,건물을 짓고 있는 중입니다.,正在盖建筑。,hanja_origin:建筑物,
+14,UNIT 14,21,word,무릎,noun,膝盖,무릎을 굽힐 때마다 아파요.,每次弯下膝盖时都会疼。,hanja_origin:膝盖,
+14,UNIT 14,22,word,휴지,noun,废纸,휴지를 아무데나 내버리지 마세요.,不要乱扔废纸。,hanja_origin:废纸,
+14,UNIT 14,23,word,프로그램,noun,节目；程序,그는 다수의 프로그램에서 활약 중입니다.,他活跃在多数节目中。,loanword:program,
+14,UNIT 14,24,word,화나다,verb,生气；发火,아빠가 저 때문에 엄청 화나셨습니다.,爸爸因我而生气了。,hanja_origin:生气，发火,
+14,UNIT 14,25,word,고추,noun,辣椒,고추를 넣으면 더 맛있어요.,放点辣椒更好吃。,hanja_origin:辣椒,related:고추장:辣椒酱
+14,UNIT 14,26,word,어둡다,adjective,昏暗,,,hanja_origin:昏暗,
+14,UNIT 14,27,word,아래,noun,下面,우산이 의자 아래에 있어요.,雨伞在椅子下面。,hanja_origin:下面,synonym:위:上面;;antonym:위:上面
+14,UNIT 14,28,word,고속버스,noun,高速巴士,고속버스를 타고 여수로 갑니다.,坐高速大巴去丽水。,loanword:高速bus,
+14,UNIT 14,29,word,채소,noun,蔬菜,채소를 직접 길러서 먹습니다.,亲自种菜吃。,hanja_origin:菜蔬,
+14,UNIT 14,30,word,부지런하다,adjective,勤快,그녀는 매우 부지런한 사람입니다.,她是个非常勤快的人。,hanja_origin:勤快,
+14,UNIT 14,31,word,잡지,noun,杂志,"이 잡지는 창간된 뒤, 지금까지 계속 발간되고 있습니다.",该杂志创刊以来，一直发行到现在。,hanja_origin:雑誌,
+14,UNIT 14,32,word,종이,noun,纸,종이컵은 씻지 않아도 되기 때문에 간편하게 사용할 수 있습니다.,纸杯可以不用清洗，所以使用起来很方便。,hanja_origin:纸,
+14,UNIT 14,33,word,자다,verb,睡觉,잠들었다가 깼습니다.,睡了又醒了。,hanja_origin:睡觉,
+14,UNIT 14,34,word,곱다,adjective,漂亮,노랗고 빨간 단풍이 정말 곱습니다.,又黄又红的枫叶真好看。,hanja_origin:漂亮,
+14,UNIT 14,35,word,자리,noun,位置，座位,지금 자리에 안 계십니다.,现在不在位子上。,hanja_origin:座位，位子,
+14,UNIT 14,36,word,방,noun,房间,빈 방이 있나요?,有空房间吗？,hanja_origin:房间,
+14,UNIT 14,37,word,있다,verb,有，在，存在,저는 여동생이 한 명 있어요.,我有一个妹妹。,hanja_origin:在，有,
+14,UNIT 14,38,word,즐기다,verb,享受，享乐,자신만의 인생을 즐기세요.,享受自己的人生吧。,hanja_origin:自·他 欢乐，安享,
+14,UNIT 14,39,word,매다,verb,系（鞋带等）,신발 끈을 매고 있습니다.,正在系鞋带。,hanja_origin:系,
+14,UNIT 14,40,word,감기,noun,感冒了;;感冒,감기에 걸려서 머리가 아프고 콧물이 납니다.;;날씨가 추우므로 감기에 안 걸리려면 옷을 많이 입어야 합니다.,感冒了，所以头疼流鼻涕。;;因为天气冷，所以不想感冒就要多穿些衣服。,hanja_origin:感冒,
+14,UNIT 14,41,word,길다,adjective,长;;长度较长,길고 짧은 건 대봐야 하지 않겠습니까?,是长是短要比了才能知道吧？,hanja_origin:长,synonym:짧다:短;;antonym:짧다:短
+14,UNIT 14,42,word,만,noun,一万;;万,다음달부터는 만 원 이상 물건을 사는 손님들께 승차권을 나누어 드립니다.,从下个月开始，将给购买一万韩元以上物品的顾客分发车票。,hanja_origin:万,
+14,UNIT 14,43,word,물론,adverb,当然;;理所当然,그거야 물론이죠.;;이 가수는 국내는 물론 해외에서 각종 무대에 오르고 있습니다.,那当然了。;;这位歌手不仅在国内，在国外也登上了各种舞台。,hanja_origin:当然,
+14,UNIT 14,44,word,부부,noun,夫妻;;夫妇,요즘 들어서 남녀 모두가 일하는 맞벌이 부부가 많아지는 추세입니다.,近年来，夫妻双方都工作的双职工家庭越来越多。,"hanja_origin:夫妇, 夫妻",
+14,UNIT 14,45,word,일식,noun,日食;;月食,일식과 월식은 천문현상입니다.,日食和月食是一种天文现象。,hanja_origin:日食,
+14,UNIT 14,46,word,습관,noun,习惯;;惯例,책을 읽는 습관을 길러야 합니다.,要养成读书的习惯。,hanja_origin:习惯,
+14,UNIT 14,47,word,자동차,noun,汽车,자동차 회사에 입사했습니다.,入职了一家汽车公司。,hanja_origin:汽车,
+14,UNIT 14,48,word,몽골,noun,蒙古,이것은 강건하고도 분방한 몽골 무용이다.,这是刚健奔放的蒙古舞。,hanja_origin:蒙古,
+14,UNIT 14,49,word,일기예보,noun,天气预报,출근 전에 언제나 일기예보를 확인합니다.,上班之前总是确认天气预报。,hanja_origin:天气预报,
+14,UNIT 14,50,word,뭐,pronoun,什么;;几乎什么,지금 뭐 하세요?,现在在干什么？,hanja_origin:什么（무엇的缩略语）,
+15,UNIT 15,1,word,최고,noun,最佳,지금까지 본 것 중에 최고예요.,这是我看过的最好的。,hanja_origin:(最高),antonym:최저:最低
+15,UNIT 15,2,word,검은색,noun,黑色,제가 좋아하는 색은 검은색입니다.,我喜欢的颜色是黑色。,hanja_origin:(黑色),
+15,UNIT 15,3,word,가게,noun,店铺,오늘 과일 가게에서 귤을 한 박스 샀습니다.,今天在水果店买了一箱橘子。,hanja_origin:(店舗),
+15,UNIT 15,4,word,짧다,adjective,短,바지가 길어서 짧게 고쳤습니다.,裤子太长，所以改短了。,hanja_origin:(短),
+15,UNIT 15,5,word,성격,noun,性格,저는 어머니하고 성격이 비슷해요.,我跟母亲性格相似。,hanja_origin:(性格),
+15,UNIT 15,6,word,갈비탕,noun,排骨汤,갈비탕을 한 그릇 주문했습니다.,我点了一碗排骨汤。,hanja_origin:(排骨汤),
+15,UNIT 15,7,word,사업가,noun,企业家,저는 무역관련 일을 하고 있는 사업가입니다.,我是从事贸易的企业家。,hanja_origin:(事業家),
+15,UNIT 15,8,word,산책,noun,散步,아버지는 매일 아침마다 산책을 합니다.,爸爸每天早上都去散步。,hanja_origin:(散策),
+15,UNIT 15,9,word,두다,verb,放，搁,지하철에 가방을 두고 내렸어요.,我把包落在地铁里了。,"hanja_origin:(放, 搁)",
+15,UNIT 15,10,word,글,noun,文字,그 선생님은 칠판에 글을 쓰고 있습니다.,那位老师在黑板上写字。,hanja_origin:(文字),
+15,UNIT 15,11,word,처음,noun,第一次,중국어를 배우기는 처음입니다.,这是第一次学中文。,hanja_origin:(第一次),antonym:마지막:最后
+15,UNIT 15,12,word,날짜,noun,日期,모임 날짜가 바뀌었습니다.,聚会日期变更了。,hanja_origin:(日期),
+15,UNIT 15,13,word,메뉴,noun,菜单,점심 메뉴는 돈까스입니다.,午餐菜单是炸猪排。,loanword:菜单/menu,
+15,UNIT 15,14,word,청바지,noun,牛仔裤,오늘 청바지에 티셔츠를 입었습니다.,今天穿了T恤搭牛仔裤。,hanja_origin:牛仔裤,
+15,UNIT 15,15,word,그,pronoun,那,그 사람 연락처를 아십니까?,知道他的联系方式吗?,hanja_origin:那,
+15,UNIT 15,16,word,그거,pronoun,那个,그거 하나 주세요.,那种给我一个吧。,hanja_origin:那个（그것的口语形）,
+15,UNIT 15,17,word,그것,pronoun,那个,그것은 아직 확정되지 않았습니다.,那个还没有确定。,hanja_origin:那个,
+15,UNIT 15,18,word,그곳,noun,那个地方,그곳에는 많은 사람들이 있었습니다.,那里有很多人。,hanja_origin:那个地方,
+15,UNIT 15,19,word,그날,noun,那天,그날은 집에 사람이 없어요.,那天家里没人。,hanja_origin:那天,
+15,UNIT 15,20,word,테이블,noun,桌子，圆桌,안경은 테이블 위에 있습니다.,眼镜在桌子上。,"loanword:桌子, 圆桌/table",
+15,UNIT 15,21,word,나타나다,verb,出现,가장 좋은 효과가 나타납니다.,展现出最好的效果。,hanja_origin:出现,
+15,UNIT 15,22,word,현재,noun,现在，当前,현재 기온이 가장 낮은 곳은 춘천입니다.,现在气温最低的是春川。,hanja_origin:(現在) 现在，当前,
+15,UNIT 15,23,word,요금,noun,费用,교통카드를 사용하면 버스를 갈아타도 요금을 한 번만 내면 됩니다.,如果使用交通卡，换乘公交车时只需支付一次费用。,hanja_origin:(料金) 费用;;usage:过去 过去,
+15,UNIT 15,24,word,도시,noun,城市,도시에서 시골로 내려와 귀농합니다.,从城里来到农村务农。,hanja_origin:(都市) 城市,
+15,UNIT 15,25,word,목,noun,脖子，嗓子,잘못된 자세 때문인지 목이 아픕니다.;;기침을 하면 목이 아픕니다.,可能是因为错误的姿势，导致脖子很疼。;;咳嗽的话嗓子会疼。,hanja_origin:脖子，嗓子,
+15,UNIT 15,26,word,생각하다,verb,思考,,,hanja_origin:思考,
+15,UNIT 15,27,word,컴퓨터,noun,电脑,저는 컴퓨터 회사에 다니고 있습니다.,我在电脑公司上班。,loanword:(computer) 电脑,
+15,UNIT 15,28,word,층,noun,层,3층에 빈 교실이 있습니다.,三楼有空教室。,hanja_origin:(層) 层,
+15,UNIT 15,29,word,가족,noun,家族,가족과 함께 동물원에 갔습니다.,跟家人一起去了动物园。,hanja_origin:(家族) 家族,
+15,UNIT 15,30,word,발음,noun,发音,틈틈히 발음 연습을 하고 있습니다.,抽空会做发音练习。,hanja_origin:(發音) 发音,
+15,UNIT 15,31,word,마늘,noun,大蒜,마늘은 강한 살균작용이 있습니다.,大蒜具有强烈的杀菌作用。,hanja_origin:大蒜,
+15,UNIT 15,32,word,피자,noun,比萨,피자 한 판 주문할까요?,点一份比萨吗？,loanword:(pizza) 比萨,
+15,UNIT 15,33,word,구경하다,verb,观看,축구경기를 구경하러 갔습니다.,去看了足球比赛。,hanja_origin:(體) 观看,
+15,UNIT 15,34,word,곳,noun,地方,이곳은 경치가 참 좋습니다.,这儿风景很好。,hanja_origin:地方,
+15,UNIT 15,35,word,감자,noun,土豆,감자튀김은 바삭하고 맛있습니다.,炸薯条又脆又好吃。,hanja_origin:土豆,synonym:고구마:地瓜
+15,UNIT 15,36,word,해,noun,太阳,내일 아침 새해맞이 해돋이를 보러 갑니다.,明天早上去看迎新的日出。,hanja_origin:太阳,
+15,UNIT 15,37,word,떨어지다,verb,掉,핸드폰이 땅에 떨어졌습니다.;;많은 사람들이 모여서 일하면 오히려 업무 효율성이 떨어지기 쉽습니다.,手机掉在地上了。;;如果很多人聚在一起工作，工作效率反而容易下降。,hanja_origin:(自) 掉,
+15,UNIT 15,38,word,나누다,verb,分配,일을 서로 나눠서 하면 빨리 끝낼 수 있습니다.,进行分工的话，很快就能干完活。,hanja_origin:(分配) 分,
+15,UNIT 15,39,word,행사,noun,活动,백화점에서는 세일 행사를 하고 있습니다.,百货商店正在进行促销活动。,hanja_origin:(行事) 活动,
+15,UNIT 15,40,word,가볍다,unknown,轻便且结实，实用性高,가볍고 튼튼해서 실용성이 아주 높아요.,因为又轻又结实，所以实用性很高。,hanja_origin:轻,antonym:무겁다:重
+15,UNIT 15,41,word,칠판,unknown,黑板,학창시절에 칠판에 낙서를 하던 기억이 나네요.,我记得学生时代在黑板上乱涂乱画过。,hanja_origin:漆板,
+15,UNIT 15,42,word,꿈,unknown,梦想,세계일주가 꿈이었습니다.,周游世界是我的梦想。,hanja_origin:梦,
+15,UNIT 15,43,word,다니다,unknown,(学校、公司等)定期去、往返,저는 한국 대학교에 다니고 있어요.,我就读于韩国大学。,hanja_origin:上(学)，通行,
+15,UNIT 15,44,word,계란,unknown,鸡蛋,매일 아침마다 계란을 한 개씩 먹습니다.,每天早晨吃一个鸡蛋。,hanja_origin:鸡蛋,
+15,UNIT 15,45,word,사이,unknown,之间；中间,친구 사이에 작은 오해가 생긴 것 같아요.,朋友之间好像产生了小小的误会。,hanja_origin:(两个)之间,
+15,UNIT 15,46,word,만지다,unknown,触摸,전시된 그림을 만지지 마시오.,请勿触摸展示的画作。,hanja_origin:摸,
+15,UNIT 15,47,word,상처,unknown,伤口,상처에 연고를 바르면 빨리 낫게 됩니다.,在伤口上涂软膏可以尽快愈合。,hanja_origin:伤口,
+15,UNIT 15,48,word,넓다,unknown,宽,좁은 집에서 넓은 집으로 이사했습니다.,从狭小的房子搬到了宽敞的房子里。,hanja_origin:宽,antonym:좁다:窄
+15,UNIT 15,49,word,흰색,unknown,白色,흰색 옷은 쉽게 더러워집니다.,白色衣服容易脏。,hanja_origin:白色,
+15,UNIT 15,50,word,메시지,unknown,信息，短信,상세 주소는 문자 메시지로 보내 드렸습니다.,详细地址我已经用短信发给您了。,loanword:message,
+15,UNIT 15,51,word,웬일,unknown,什么事,여긴 웬일이에요?,来这里有什么事吗？,hanja_origin:什么事，某个事情,
+15,UNIT 15,52,word,그만,unknown,停止;不要再…,그만 자고 어서 일어나요.,别睡了，快起床吧。,hanja_origin:到此为止，不再,
+15,UNIT 15,53,word,예쁘다,unknown,漂亮，颜色漂亮，设计也不错,색깔이 예쁘고 디자인도 괜찮아요.,颜色漂亮，设计也不错。,hanja_origin:漂亮,antonym:못생기다:丑
+16,UNIT 16,1,word,쓰이다,verb,被使用,계피는 약재로 쓰입니다.,桂皮被用作药材。,hanja_origin:被使用,
+16,UNIT 16,2,word,메다,verb,背，扛，挑,책가방을 메고 학교로 갔습니다.,背着书包上学了。,"hanja_origin:背, 挑, 扛",
+16,UNIT 16,3,word,머리,noun,头，头发,머리가 아파 집에서 좀 쉬었습니다.,因为头痛，所以在家休息了一下。,"hanja_origin:头, 头发",
+16,UNIT 16,4,word,냄새,noun,气味，气息,차 찌꺼기와 물을 함께 넣어 끓여주면 생선 냄새가 없어집니다.,如果把茶叶渣和水一起煮的话能去除鱼腥味。,hanja_origin:气味,
+16,UNIT 16,5,word,세탁기,noun,洗衣机,청바지를 세탁기에 넣어 세탁하게 되면 재질이 상할 수 있습니다.,把牛仔裤放进洗衣机里洗涤的话，材质可能会被损坏。,hanja_origin:洗衣机,related:세탁소:洗衣店
+16,UNIT 16,6,word,토마토,noun,西红柿,"토마토는 비타민과 미네랄, 식이섬유 등 양질의 영양소가 풍부합니다.",西红柿富含维生素、矿物质、膳食纤维等优质营养素。,loanword:tomato、西红柿,
+16,UNIT 16,7,word,내일,noun,明天,내일 만나요.,明天见吧。,hanja_origin:来日、明天,
+16,UNIT 16,8,word,듣다,verb,听,낮말은 새가 듣고 밤말은 쥐가 듣는다.,昼话有鸟听，夜话有鼠听。比喻隔墙有耳。,hanja_origin:听,
+16,UNIT 16,9,word,필요하다,adjective,需要,입학 시 필요한 서류가 뭐예요?,入学需要什么材料?,hanja_origin:必要,
+16,UNIT 16,10,word,나무,noun,树,강남구 압구정동에는 은행 나무가 아주 많습니다.,江南区狎鸥亭洞有很多银杏树。,hanja_origin:树,
+16,UNIT 16,11,word,잃어버리다,verb,丢掉，丢失,공항에서 여권과 지갑을 잃어버렸습니다.,在机场丢了护照和钱包。,"hanja_origin:丢掉, 丢失",
+16,UNIT 16,12,word,전공,noun,专业,대학에서 무엇을 전공했습니까?,你在大学里学的是什么专业？,hanja_origin:专业,
+16,UNIT 16,13,word,취미,noun,兴趣爱好,취미가 뭐예요?,兴趣爱好是什么？,hanja_origin:爱好,
+16,UNIT 16,14,word,파란색,noun,蓝色,파란색 코트를 샀는데 정말 예쁩니다.,买了一件蓝色大衣，很好看。,hanja_origin:蓝色,
+16,UNIT 16,15,word,대사관,noun,大使馆,대사관에서 비자를 받을 수 있습니다.,在大使馆能得到签证。,hanja_origin:大使馆,
+16,UNIT 16,16,word,마흔,unknown,四十岁,그녀는 마흔 살이 됐지만 여전한 동안 미모를 보이고 있습니다.,她今年虽然四十岁了，但依然保持着童颜美貌。,hanja_origin:四十,
+16,UNIT 16,17,word,치료하다,verb,治疗,다리를 치료하기 위해 병원에 갔습니다.,为了治腿去了医院。,hanja_origin:治疗,
+16,UNIT 16,18,word,또,unknown,又;;或者,제주도 다음에 또 가고 싶어요.;;전국에 눈 또는 비 예보가 있습니다.,想下次再去一趟济州岛。;;全国有降雪或降雨预报。,hanja_origin:又,
+16,UNIT 16,19,word,식사,noun,吃饭;;用餐,오늘은 구내식당에서 간단한 점심식사를 했습니다.,今天在单位食堂里吃了顿简单的午饭。,hanja_origin:吃饭,
+16,UNIT 16,20,word,조심하다,verb,小心;;注意;;谨慎,아이들에게 말을 할 때 매우 조심해야 합니다.,对孩子说话要多注意。,"hanja_origin:小心, 注意, 谨慎",synonym:주의하다:注意
+16,UNIT 16,21,word,자신,noun,自信;;信心;;把握,일을 잘할 자신이 있습니다.,我有信心把事情做好。,"hanja_origin:自信, 信心, 把握",synonym:자신감:自信心
+16,UNIT 16,22,word,흐리다,adjective,阴沉,흐리고 바람이 붑니다.,阴沉还到风。,hanja_origin:阴沉,
+16,UNIT 16,23,word,값,noun,价格,값이 비싼 대신 질이 좋습니다.,价钱贵，但是质量好。,hanja_origin:价格,synonym:가격:价格
+16,UNIT 16,24,word,그램,noun,克,,,hanja_origin:克,
+16,UNIT 16,25,word,내용,noun,内容,그 책은 어떤 내용인가요?,那本书的内容是什么？,hanja_origin:(内容),synonym:콘텐츠:内容
+16,UNIT 16,26,word,며칠,noun,几天,며칠 동안 머무르실 건가요?,打算住几天呢？,hanja_origin:(几天),
+16,UNIT 16,27,word,고치다,verb,修理;;改正,잘못된 독서습관을 고치세요.,请改正错误的读书习惯。,"hanja_origin:(修理, 改正)",synonym:수리하다:修理
+16,UNIT 16,28,word,역사,noun,历史,역사 박물관에 가 봤어요?,去过历史博物馆吗？,hanja_origin:(歴史),
+16,UNIT 16,29,word,더,adverb,更加;更多,졸업하려면 학점이 더 필요해요.,想毕业还需要更多的学分。,hanja_origin:(更加),
+16,UNIT 16,30,word,디자인,noun,设计,디자인이 마음에 들지 않습니다.,我不喜欢它的设计。,loanword:(design),synonym:디자이너:设计师
+16,UNIT 16,31,word,웃다,verb,笑;嘻笑,아이가 환하게 웃어요.,孩子笑得很灿烂。,"hanja_origin:(笑, 嘻笑)",antonym:울다:哭
+16,UNIT 16,32,word,기침,noun,咳嗽,머리가 아프고 기침이 납니다.,头疼而且咳嗽。,hanja_origin:(咳嗽),
+16,UNIT 16,33,word,친하다,adjective,亲密;关系好,이웃들과 친하게 지내고 싶어요.,我想和邻居好好相处。,hanja_origin:(亲密),
+16,UNIT 16,34,word,간식,noun,零食,간식으로 떡볶이를 먹었습니다.,把炒年糕当零食吃了。,hanja_origin:(间食),
+16,UNIT 16,35,word,정문,noun,正门,회사 정문에서 만나요.,在公司正门见吧。,hanja_origin:(正门),
+16,UNIT 16,36,word,과학,noun,科学,오늘 과학 원리를 알아 볼 수 있는 과학 체험관에 다녀왔습니다.,今天参观了可以了解到科学原理的科学体验馆。,hanja_origin:(科学),
+16,UNIT 16,37,word,사촌,noun,"堂兄(弟),堂姐(妹)",,,hanja_origin:(四寸),
+16,UNIT 16,38,word,많다,adjective,多,숙제가 너무 많아요.,作业太多了。,hanja_origin:多,antonym:적다:少
+16,UNIT 16,39,word,주로,adverb,主要地;;大部分地,학교 갈 때 주로 버스를 탑니다.,上学时主要坐公共车。,hanja_origin:主要地,
+16,UNIT 16,40,word,꽃,noun,花,꽃집에서 꽃을 샀습니다.,在花店买了花。,hanja_origin:花,related:꽃집:花店
+16,UNIT 16,41,word,멕시코,unknown,墨西哥（国家）,멕시코의 공식 언어는 스페인어입니다.,墨西哥的官方语言是西班牙语。,loanword:Mexico 墨西哥,
+16,UNIT 16,42,word,씩,adverb,每次;各自,저는 커피를 하루에 한 잔씩 마십니다.,我每天喝一杯咖啡。,hanja_origin:每次、各,
+16,UNIT 16,43,word,쯤,adverb,左右;大约;差不多,6시 반 쯤에 집에 도착했습니다.,6点半左右到家了。,hanja_origin:左右,
+16,UNIT 16,44,word,당근,noun,胡萝卜,당근에는 베타카로틴이 풍부합니다.,胡萝卜富含β胡萝卜素。,hanja_origin:胡萝卜,
+16,UNIT 16,45,word,건너편,noun,对面,길 건너편에 우체국이 있습니다.,马路对面有邮局。,hanja_origin:对面,
+16,UNIT 16,46,word,연락처,noun,联系方式;联络方式,그녀의 연락처를 가르쳐 주시겠어요?,能告诉我她的联系方式吗？,hanja_origin:連絡處 联系方式,
+16,UNIT 16,47,word,수도,noun,首都,서울은 한국의 수도입니다.,首尔是韩国的首都。,hanja_origin:首都,
+16,UNIT 16,48,word,건강하다,adjective,健康,저는 어릴 때부터 수영을 해서 건강합니다.,我从小就游泳，所以很健康。,hanja_origin:健康,
+16,UNIT 16,49,phrase,김포 공항,unknown,金浦机场,오늘 오전 김포 공항을 통해 출국을 합니다.,今天上午通过金浦机场出国。,hanja_origin:金浦機場 金浦机场,
+16,UNIT 16,50,word,새우,noun,虾,새우 튀김은 아이들에게 인기가 많습니다.,炸虾深受孩子们的喜爱。,hanja_origin:蝦 虾,
+17,UNIT 17,1,word,따뜻하다,adjective,温暖，温情,저는 남을 배려할 줄 아는 마음이 따뜻한 사람이 좋습니다.,我喜欢懂得关爱别人、内心温暖的人。,hanja_origin:暖和,
+17,UNIT 17,2,word,천천히,adverb,慢慢地，缓慢地,천천히 말하면 알아들을 수 있습니다.,慢慢说的话，我能听懂。,hanja_origin:慢慢地,
+17,UNIT 17,3,word,방학,noun,假期，放假期间,방학이라 학교에 학생들이 별로 없습니다.,因为放假，所以学校里没多少学生。,hanja_origin:放學/寒暑假,
+17,UNIT 17,4,word,이야기,noun,谈话，故事,친구를 만나 이런저런 이야기를 했습니다.,见到朋友说了这样那样的话。,hanja_origin:说话，故事,
+17,UNIT 17,5,word,초대하다,verb,邀请，招待,파티에 초대하고 싶습니다.,想邀请你参加派对。,hanja_origin:招待,related:초대장:邀请函
+17,UNIT 17,6,word,코트,noun,大衣,코트 입을 계절이 왔네요.,穿大衣的季节到了。,loanword:coat / 大衣,
+17,UNIT 17,7,word,부탁,noun,请求，拜托,부탁 한 가지 들어 주시겠습니까?,我能拜托您一件事吗？,hanja_origin:付託 / 拜托，嘱托,
+17,UNIT 17,8,word,사이다,noun,汽水，碳酸饮料,사이다를 마시면 속이 트입니다.,喝完汽水后，心里变得舒畅。,loanword:cider / 汽水,
+17,UNIT 17,9,word,외출,noun,外出，出门,외출 준비 다 됐어요?,准备好出门了吗？,hanja_origin:外出，出门,
+17,UNIT 17,10,word,극장,noun,剧场，剧院,극장 안에서는 음식을 먹을 수 없습니다.,剧场里不能吃东西。,hanja_origin:劇場,
+17,UNIT 17,11,word,곧,adverb,马上，立即，即刻,한 시간 전에 출발했으니 곧 도착할 거예요.,一个小时前出发了，应该马上就到了。,hanja_origin:立刻,synonym:즉시:立刻
+17,UNIT 17,12,word,회사원,noun,公司职员，职工,아버지는 회사원이고 어머니는 공무원입니다.,父亲是公司职员，母亲是公务员。,hanja_origin:职员,
+17,UNIT 17,13,word,받다,verb,收，适合,붕어빵 한 봉지를 사고 거스름돈을 받았습니다.,买了一袋鲷鱼饼后，收到了找零。,hanja_origin:自·他,
+17,UNIT 17,14,word,특별히,adverb,特别地,특별히 좋아하는 음악이 있습니까?,有特别喜欢的音乐吗？,hanja_origin:特别,
+17,UNIT 17,15,word,스페인어,noun,西班牙语,긴 시간 동안 스페인어를 독학해 왔습니다.,自学了很长时间的西班牙语。,loanword:Spain语,
+17,UNIT 17,16,word,유명하다,adjective,有名,서울에서 이 식당이 제일 유명해요.,在首尔，这家饭店最有名。,hanja_origin:有名,
+17,UNIT 17,17,word,매우,adverb,非常，十分,이번 시험은 매우 쉬웠습니다.,这次考试很容易。,,
+17,UNIT 17,18,word,쉽다,adjective,容易,찾기 쉬워요.,很容易找到。,,antonym:어렵다:困难
+17,UNIT 17,19,word,되다,verb,变成，成为,세월이 흘러 지금은 어른이 되었습니다.,时光流逝，如今已长大成人。,hanja_origin:(人或事物),
+17,UNIT 17,20,word,나쁘다,adjective,坏,오늘 기분이 나빠요.,今天心情不好。,,antonym:좋다:好
+17,UNIT 17,21,word,나빠지다,verb,变坏，变得越来越差,시력이 많이 나빠졌어요.,视力变差了许多。,hanja_origin:自,antonym:좋아지다:变好
+17,UNIT 17,22,word,휴가,noun,休假,휴가 때 어디 갈 거예요?,休假要去哪里？,hanja_origin:休假,
+17,UNIT 17,23,word,선배,noun,前辈，师兄（姐），学长（姐）,그는 친한 친구이자 2년 선배입니다.,他既是好朋友，又是高两届的学长。,hanja_origin:先辈,related:후배:后辈
+17,UNIT 17,24,word,환영하다,verb,欢迎,우리 집에 오신 것을 환영합니다.,欢迎来我家。,hanja_origin:欢迎,
+17,UNIT 17,25,word,함께,adverb,一起,저는 도서관에서 자주 친구와 함께 공부를 합니다.,我经常和朋友一起在图书馆学习。,hanja_origin:一起,synonym:같이:一起
+17,UNIT 17,26,word,못하다,verb,不能;;无法,운동을 자주는 못하지만 늘 짬을 내어 열심히 하고 있습니다.,虽然不能经常运动，但总是抽空锻炼身体。,hanja_origin:他(用于“-지”之后),
+17,UNIT 17,27,word,몸살,noun,过劳而病;;浑身酸痛,몸살이 나서 그런지 온몸이 쑤시네요.,可能是病了，浑身都疼。,hanja_origin:名,
+17,UNIT 17,28,word,항상,adverb,经常,항상 그런 것은 아닙니다.,不总是那样的。,hanja_origin:副;;usage:항상의含义是“始终，没有例外地”，所以并不是简单的“经常”。写作中的“经常、常常”可以使用言、자주等。,related:통상;;자주:一般;;经常
+17,UNIT 17,29,phrase,볼펜,noun,圆珠笔,볼펜 좀 빌려 줄래요?,能借我圆珠笔吗？,hanja_origin:名,
+17,UNIT 17,30,word,우표,noun,邮票,저는 어릴 때 우표를 열심히 모았습니다.,我小时候用心集过邮。,hanja_origin:名,
+17,UNIT 17,31,word,민속촌,noun,民俗村,한국민속촌에서 한국 특유의 문화를 체험할 수 있습니다.,在韩国民俗村，可以体验到韩国特有的文化。,hanja_origin:名,
+17,UNIT 17,32,word,전자사전,noun,电子词典,전자사전으로 단어를 검색합니다.,用电子词典查单词。,hanja_origin:名,
+17,UNIT 17,33,word,뜨겁다,adjective,烫,국이 너무 뜨거워요.,汤很烫。,hanja_origin:形,synonym:차갑다:凉;;antonym:차갑다:凉
+17,UNIT 17,34,word,스포츠,noun,体育,제가 가장 좋아하는 스포츠는 축구입니다.,我最喜欢的运动是踢足球。,hanja_origin:名,
+17,UNIT 17,35,word,외숙모,noun,舅妈,외숙모께 안부 전화를 했습니다.,给舅妈打了电话问候。,hanja_origin:名,
+17,UNIT 17,36,word,부엌,noun,厨房,어머니는 부엌에서 음식을 하고 계십니다.,妈妈正在厨房里做饭。,hanja_origin:名,
+17,UNIT 17,37,word,길,noun,路,길을 잃었어요.,迷路了。,hanja_origin:名,
+17,UNIT 17,38,word,이틀,noun,两天,저는 일주일에 이틀을 쉽니다.,我一周休息两天。,hanja_origin:数,related:사흘:三天;;related:나흘:四天
+17,UNIT 17,39,word,기타,noun,吉他，其他,기타를 배운 지 3개월 정도 됐습니다.,吉他已经学了约三个月了。,hanja_origin:吉他，其他,
+17,UNIT 17,40,word,티셔츠,noun,T恤,한정판 티셔츠를 출시했습니다.,推出了限量版T恤。,loanword:T恤,
+17,UNIT 17,41,word,질,noun,质量;;品质,질이 좋고 값도 저렴합니다.,质量好，价格也便宜。,hanja_origin:品质,
+17,UNIT 17,42,word,아프다,adjective,疼,어디가 아프세요?,哪儿不舒服？,hanja_origin:疼,
+17,UNIT 17,43,word,빠르다,adjective,快速；兴奋,빠르고 신나는 노래를 좋아합니다.,喜欢节奏快、欢快的歌曲。,hanja_origin:快,
+17,UNIT 17,44,word,만나다,verb,见面,우리 언제 만나요?,我们什么时候见面？,hanja_origin:遇到，相逢,
+17,UNIT 17,45,word,겨울,noun,冬天,겨울에는 따뜻하고 여름에는 시원합니다.,冬暖夏凉。,hanja_origin:冬天,
+17,UNIT 17,46,word,보이다,verb,被看见,저기 보이는 건물은 뭐예요?,那边（看得见）的建筑物是什么？,hanja_origin:被看见,
+17,UNIT 17,47,word,인상,noun,印象,인상이 참 좋으시네요.,印象真的很好呢。,hanja_origin:印象,synonym:이미지:印象
+17,UNIT 17,48,word,거기,adverb,在那里,거기서 뭐 해요?,在那里做什么？,hanja_origin:那里,
+17,UNIT 17,49,word,예약,noun,预约,호텔 예약을 해 놓았습니다.,已经预约了酒店。,hanja_origin:预约,
+17,UNIT 17,50,word,물,noun,水,건강을 지키려면 하루에 물을 8잔 마셔야 합니다.,为了维持健康，每天要喝8杯水。,hanja_origin:水,
+17,UNIT 17,51,word,구름,noun,云,하늘에 구름 한 점 없습니다.,天空万里无云。,hanja_origin:云,
+17,UNIT 17,52,word,밝다,adjective,明亮,집이 깨끗하고 밝아요.,房子干净又明亮。,hanja_origin:明亮,antonym:어둡다:昏暗
+18,UNIT 18,1,word,성함,noun,姓名(对人的敬语),성함이 어떻게 되세요?,您怎么称呼?,hanja_origin:(姓名),synonym:이름:姓名
+18,UNIT 18,2,word,볶음밥,noun,炒饭,볶음밥은 간단한 재료로 손쉽게 만들 수 있습니다.,炒饭可以用简单的材料轻松制作。,hanja_origin:(炒饭),
+18,UNIT 18,3,word,괜찮다,adjective,"还可以,不错",짐이 무겁지 않아서 괜찮습니다.,行李不重，还可以。,"hanja_origin:还可以,不错",
+18,UNIT 18,4,word,못,adverb,不能(还没有做到),아직 성적표를 못 봤어요.,还没见到成绩单。,hanja_origin:不能;;usage:못是客观否定（没能），안表示主观否定（不想）,antonym:있다 (能):能
+18,UNIT 18,5,word,사장,noun,社长,그분은 저희 회사의 사장님입니다.,他是我们公司的社长。,hanja_origin:(社长),
+18,UNIT 18,6,word,포장,noun,包装,포장은 어떻게 해 드릴까요?,您想要什么样的包装？,hanja_origin:(包装),
+18,UNIT 18,7,word,교과서,noun,教科书,새 학기 교과서가 모두 10권이네요.,新学期的教科书共有10本。,hanja_origin:(教科书),
+18,UNIT 18,8,word,택시,noun,出租车,늦을 것 같아서 택시를 탔습니다.,怕来不及，所以坐了出租车。,loanword:(taxi),
+18,UNIT 18,9,word,정보,noun,信息,이 대학교에 관한 정보를 알고 싶습니다.,我想知道关于这所大学的信息。,hanja_origin:(情報),
+18,UNIT 18,10,word,짐,noun,行李,짐이 많아서 택배로 보내려고 합니다.,因为行李很多，所以打算寄快递。,hanja_origin:行李,
+18,UNIT 18,11,phrase,작은 아버지,noun,叔叔,저에게는 작은 아버지가 두 분 계십니다.,我有两位叔叔。,hanja_origin:叔叔,synonym:작은 어머니:婶婶
+18,UNIT 18,12,word,바꾸다,verb,替换,,,hanja_origin:替换,
+18,UNIT 18,13,word,바꾸다,verb,更换; 变换,회의 장소가 바뀌었습니다.,开会地点换了。,"hanja_origin:更换, 变换 (바꾸다의 약칭)",
+18,UNIT 18,14,word,한,adverb,大约,한 50세 중반쯤 되어 보입니다.,看起来大约55岁左右。,hanja_origin:大约,
+18,UNIT 18,15,word,서로,adverb,相互; 彼此,우리는 서로 사이 좋게 지냅니다.,我们相处得很好。,hanja_origin:相互,
+18,UNIT 18,16,word,백,noun,百,볼펜 가격은 한 개당 오백 원입니다.,圆珠笔每支五百韩元。,hanja_origin:百,
+18,UNIT 18,17,word,닫다,verb,关（门窗）,추워서 창문을 닫았습니다.,冷得把窗户关上了。,hanja_origin:关（门窗）,
+18,UNIT 18,18,word,닫히다,verb,被关上,바람이 불어서 문이 저절로 닫혔어요.,因为刮风，门自己关上了。,hanja_origin:被关上（닫다의 피동형）,
+18,UNIT 18,19,word,경치,noun,风景; 景色,경치가 참 좋네요.,景色真美呀。,hanja_origin:风景，景色,
+18,UNIT 18,20,word,입구,noun,入口,지하철 입구가 어디예요?,地铁入口在哪里？,hanja_origin:入口,
+18,UNIT 18,21,word,벽,noun,墙壁,허전했던 벽에는 어느새 벽화가 그려져 있었습니다.,空荡的墙壁不知什么时候被画上了壁画。,hanja_origin:墙壁,
+18,UNIT 18,22,word,죽다,verb,死,귀여운 강아지가 있었는데 지난 1월에 갑자기 병으로 죽었어요.,以前有只可爱的⼩狗，但是今年1月突然病死了。,hanja_origin:死,
+18,UNIT 18,23,word,말씀하다,verb,说话,도움이 필요하면 언제든지 말씀하세요.,如果有什么需要帮助的，请随时开口。,hanja_origin:说话,
+18,UNIT 18,24,word,대부분,noun,大部分,추석에는 사람들이 대부분 고향에 갑니다.,中秋节人们大多回故乡。,hanja_origin:大部分,synonym:대다수:大多数
+18,UNIT 18,25,word,나이,noun,年龄,나이가 어떻게 되세요?,您多大年纪？,hanja_origin:年龄,synonym:연세:年岁，年龄
+18,UNIT 18,26,word,서류,noun,文件,필요한 서류를 정리했습니다.,整理了所需的文件。,hanja_origin:書類,
+18,UNIT 18,27,word,크리스마스,noun,圣诞节,메리 크리스마스!,圣诞快乐！,loanword:Christmas,
+18,UNIT 18,28,word,치약,noun,牙膏,치약이 조금밖에 안 남았어요.,牙膏只剩一点儿了。,hanja_origin:齒藥,
+18,UNIT 18,29,word,새로,adverb,新的,제가 핸드폰을 잃어버려서 어쩔 수 없이 새로 하나 샀어요.,我的手机弄丢了，只好新买了一个。,hanja_origin:新,
+18,UNIT 18,30,word,노트,noun,笔记本,"저는 강의를 듣는 동안, 교수님의 강의나 판서 내용을 노트에 기록합니다.",我在听课期间，把教授所讲的内容和板书内容记在笔记本上。,loanword:note 笔记本,related:노트북:笔记本电脑
+18,UNIT 18,31,word,수건,noun,毛巾,세안하고 얼굴을 수건으로 닦습니다.,洗脸后用毛巾擦脸。,hanja_origin:手巾,
+18,UNIT 18,32,word,야구,noun,棒球,야구를 보러 잠실 야구장에 갔습니다.,去蚕室棒球场观看了棒球比赛。,hanja_origin:野球,
+18,UNIT 18,33,word,갖다,verb,拥有;;拿着,조카가 인형을 갖고 싶어해서 선물로 사 주었어요.,因为侄女想要玩偶，所以作为礼物买了送给她。,hanja_origin:(动词),
+18,UNIT 18,34,word,가구,noun,家具;;家庭,제가 원하는 가구를 직접 만듭니다.;;한국의 1인 가구 수가 증가하고 있습니다.,我亲自做自己想要的家具。;;韩国的单身家庭数量正在增加。,hanja_origin:家具，家庭,
+18,UNIT 18,35,word,연습하다,verb,练习,저는 한국어 회화를 연습하고 있습니다.,我在练习韩语会话。,hanja_origin:練習,
+18,UNIT 18,36,word,커피숍,noun,咖啡厅,근처 커피숍에서 커피를 마시며 친구를 기다리기로 했습니다.,约好在附近的咖啡厅边喝咖啡边等朋友。,loanword:coffee shop,
+18,UNIT 18,37,word,타다,verb,坐;;乘,엘리베이터를 타고 올라가십시오.,请坐电梯上去。,hanja_origin:坐，乘,
+18,UNIT 18,38,word,축하하다,verb,庆祝,졸업을 축하합니다.,祝贺你毕业。,hanja_origin:祝贺,
+18,UNIT 18,39,word,혼자,noun,独自，一个人,혼자 왔어요?,一个人来的吗?,hanja_origin:独自，一个人,
+18,UNIT 18,40,word,시골,noun,农村,시골에서 어린 시절을 보냈습니다.,我在乡下度过了童年生活。,hanja_origin:农村,
+18,UNIT 18,41,word,원,noun,韩元（货币单位）,연극 티켓 가격은 3만원입니다.,话剧票价为3万韩元。,hanja_origin:韩元,
+18,UNIT 18,42,word,고양이,noun,猫,저는 개도 좋아하고 고양이도 좋아합니다.,我喜欢狗，也喜欢猫。,hanja_origin:猫,
+18,UNIT 18,43,word,경주,noun,庆州,경주는 신라의 중심지였습니다.,庆州曾经是新罗的中心。,hanja_origin:庆州,
+18,UNIT 18,44,word,서양,noun,西方,서양에서 시작된 '크라우드 펀딩'이 최근 아시아에서 각광을 받고 있습니다.,从西方兴起的“众筹”最近在亚洲受到了关注。,hanja_origin:西方,synonym:동양:东方
+18,UNIT 18,45,word,바람,noun,风,오늘은 바람이 너무 많이 불어요.,今天风刮得太厉害了。,hanja_origin:风,
+18,UNIT 18,46,word,금연,noun,禁烟,금연 구역에서 담배를 피우지 마십시오.;;간접흡연으로 고통 받는 사람들을 위하여 금연 조치를 취해야 합니다.,不要在禁烟区吸烟。;;要为因二手烟而受苦的人采取禁烟措施。,hanja_origin:禁烟,
+18,UNIT 18,47,word,지하,noun,地下,지하에 온천이 있습니다.,地下有温泉。,hanja_origin:地下,synonym:지상:地上，地面
+18,UNIT 18,48,word,도착하다,verb,到达,방금 집에 도착했습니다.,刚到家。,hanja_origin:到达,synonym:출발하다:出发
+18,UNIT 18,49,word,배우,noun,演员,그녀의 직업은 연극 배우입니다.,她的职业是话剧演员。,hanja_origin:演员,
+18,UNIT 18,50,word,대답하다,verb,回答,선생님의 질문에 손을 들고 대답하세요.,请举手回答老师的提问。,hanja_origin:回答,synonym:질문하다:提问
+18,UNIT 18,51,word,계산하다,verb,结账;;计算,신용 카드로 계산할게요.,我要用信用卡结账。,hanja_origin:(計算),
+18,UNIT 18,52,word,졸업하다,verb,毕业,올해 대학을 졸업했습니다.,今年大学毕业了。,hanja_origin:(卒業),
+18,UNIT 18,53,word,기쁘다,adjective,高兴,너무 기뻐서 잠을 잘 수가 없어요.,因为太高兴而睡不着觉。,hanja_origin:喜,antonym:슬프다:伤心
+18,UNIT 18,54,word,기뻐하다,verb,感到高兴,아이들은 손뼉을 치며 기뻐합니다.,孩子们高兴地鼓掌。,hanja_origin:自·他 高兴,antonym:슬퍼하다:伤心
+18,UNIT 18,55,word,떡국,noun,年糕汤,한국 사람들은 설날에 떡국을 먹습니다.,韩国人春节喝年糕汤。,hanja_origin:年糕汤,
+18,UNIT 18,56,word,옆,noun,旁边,커피숍 옆에 은행이 있습니다.,咖啡厅旁边有银行。,hanja_origin:旁边,
+18,UNIT 18,57,word,소식,noun,消息,그분의 소식을 들었어요?,听到那位的消息了吗？,hanja_origin:(消息),
+18,UNIT 18,58,word,느리다,adjective,慢;;缓慢,인터넷 속도가 너무 느려요.,网速太慢了。,hanja_origin:慢、缓慢,antonym:빠르다:快
+18,UNIT 18,59,word,금방,adverb,刚刚;;马上,금방 집에 도착했어요.;;거기로 금방 갈게요.;;나는 운동을 조금만 쉬어도 살이 금방 찝니다.,刚到家。;;马上到那里去。;;我只要稍微不运动就会长胖。,,
+18,UNIT 18,60,word,사다,verb,买;购买,어제 백화점에서 치마를 샀어요.,昨天在百货商店买了裙子。,hanja_origin:购买,antonym:팔다:贩卖
+19,UNIT 19,1,word,볶다,verb,炒;;烘炒,카페에서 직접 원두를 볶아서 커피를 만듭니다.,咖啡厅直接炒咖啡豆来制作咖啡。,hanja_origin:他炒,
+19,UNIT 19,2,word,캐나다,noun,加拿大,저는 캐나다 사람입니다.,我是加拿大人。,loanword:Canada 加拿大,
+19,UNIT 19,3,word,적다,verb,休息日太少了;;写,휴일이 너무 적어요.;;여기에 이름을 적어 주세요.,休息日太少了。;;请在这里写上名字。,"hanja_origin:他少,写",antonym:많다:多
+19,UNIT 19,4,word,주머니,noun,口袋;;衣兜;;裤兜,지갑을 바지 주머니에 넣고 다닙니다.,钱包放在裤兜里随身携带。,hanja_origin:名 口袋,related:호주머니:衣兜
+19,UNIT 19,5,word,배구,noun,排球,그는 학창시절 배구 선수였습니다.,他在学生时代是排球运动员。,hanja_origin:排球,
+19,UNIT 19,6,word,그릇,noun,碗;盘子;器皿,그릇이 깨져 산산조각이 났어요.;;식당에서 비빔밥 한 그릇을 시켰습니다.,碗摔了个粉碎。;;在饭店点了一碗拌饭。,"hanja_origin:碗,盘子,器皿",
+19,UNIT 19,7,word,번,noun,号码;次,"표 사는 곳은 7번, 버스 타는 곳은 5번이에요.",买票的地方是7号，坐公交车的地方是5号。,hanja_origin:番 号，次,
+19,UNIT 19,8,word,번호,noun,电话号码,전화번호가 틀렸습니다.,电话号码错了。,hanja_origin:番号 号码,
+19,UNIT 19,9,word,데리다,verb,带领,저는 동생을 데리고 스키장에 갔습니다.,我带着弟弟去了滑雪场。,"hanja_origin:带领（常以데리고, 데려, 데리러的形式使用）",
+19,UNIT 19,10,word,지우개,noun,橡皮擦,지우개가 있어요?,有橡皮擦吗？,"hanja_origin:橡皮,橡皮擦",related:고무:橡胶
+19,UNIT 19,11,word,서비스,noun,服务,냉장고가 고장이 나서 서비스 센터에 전화를 했어요.,冰箱出现了故障，所以给服务中心打了电话。,loanword:service 服务,
+19,UNIT 19,12,word,껌,noun,口香糖,껌을 씹는 것은 긴장을 푸는 데 도움을 줍니다.,嚼口香糖有助于缓解紧张情绪。,loanword:(gum),
+19,UNIT 19,13,word,에어컨,noun,空调,에어컨 좀 틀어 주시겠어요?,能开一下空调吗？,loanword:(air conditioner),synonym:선풍기:电风扇
+19,UNIT 19,14,word,뜻,noun,意思,무슨 뜻인지 모르겠어요.,不知道是什么意思。,,
+19,UNIT 19,15,word,홈페이지,noun,主页，首页,더 많은 정보는 홈페이지를 보시면 됩니다.,更多信息可浏览主页。,loanword:(homepage),
+19,UNIT 19,16,word,떡볶이,noun,炒年糕,떡볶이는 종류가 다양합니다.,炒年糕种类繁多。,,
+19,UNIT 19,17,word,주황색,noun,橘黄色,감나무에 주황색 감이 주렁주렁 열렸어요.,柿子树上挂满了橘黄色的柿子。,hanja_origin:(朱黃色),
+19,UNIT 19,18,word,양,noun,量,저렴하고 양도 많고 맛도 좋습니다.,价格低廉，量多，味道也很好。,hanja_origin:(量),
+19,UNIT 19,19,word,병,noun,病，瓶,많은 병을 조기 예방할 수 있습니다.,很多病可以提前预防。,hanja_origin:(瓶)(病),
+19,UNIT 19,20,word,냉면,noun,冷面,냉면은 시원하고 맛있어요.,冷面不仅凉爽，还好吃。,hanja_origin:(冷麵),
+19,UNIT 19,21,word,태국,noun,泰国,태국 음식은 매콤한 맛과 독특한 향으로 한국에서 인기가 많습니다.,泰国菜以其辣味和独特的香味在韩国深受欢迎。,hanja_origin:(泰國),
+19,UNIT 19,22,word,아내,noun,妻子,남편은 회사원이고 아내는 주부입니다.,丈夫是公司职员，妻子是家庭主妇。,,
+19,UNIT 19,23,word,떠나다,verb,离开,한 시에 집을 떠났어요.,一点钟离开了家。,,
+19,UNIT 19,24,word,무료,adjective,免费,일본어를 무료로 배울 수 있어요.,可以免费学习日语。,hanja_origin:(無料),
+19,UNIT 19,25,word,가격,noun,价格,가격이 싸고 품질도 좋네요.,价格便宜，质量也好。,hanja_origin:(價格),
+19,UNIT 19,26,word,장미,noun,玫瑰花,장미꽃 두 송이 주세요.,给我两朵玫瑰花。,hanja_origin:玫瑰,
+19,UNIT 19,27,word,치과,noun,牙科,이가 아파서 치과에 갔어요.,因为牙疼，去了牙科。,hanja_origin:歯科,
+19,UNIT 19,28,word,악기,noun,乐器,악기를 다룰 줄 아세요?,你会演奏乐器吗？,hanja_origin:楽器,
+19,UNIT 19,29,word,양식,noun,西餐,중식을 먹을까요? 아니면 양식을 먹을까요?,想吃中餐还是西餐？,hanja_origin:洋食,
+19,UNIT 19,30,word,근처,noun,附近,지금 헬스장 근처에요.,现在在健身房附近。,hanja_origin:近處,synonym:부근:附近
+19,UNIT 19,31,word,기르다,verb,养(花、宠物等),어머니는 꽃을 기르는 것을 좋아합니다.,妈妈喜欢养花。,hanja_origin:养,
+19,UNIT 19,32,word,화장하다,verb,化妆,화장대 앞에 앉아 화장합니다.,坐在梳妆台前化妆。,hanja_origin:化粧,
+19,UNIT 19,33,word,필름,noun,胶卷,디지털 영화를 찍는 것이 필름 촬영에 비해 비용 부담도 적고 작업도 수월해요.,拍数码电影比胶片拍摄成本低，操作也简单。,loanword:film,
+19,UNIT 19,34,word,약속,noun,约定,전 약속이 있어서 먼저 갈게요.,我有约了，先走了。,hanja_origin:約束,
+19,UNIT 19,35,word,이유,noun,理由，原因,이유가 뭐예요?,原因是什么呢？,"hanja_origin:理由, 原因",
+19,UNIT 19,36,word,남산,noun,南山,산책을 좋아하는 친구들과 남산을 산책하였습니다.,我和喜欢散步的朋友们一起去南山散步了。,hanja_origin:南山,
+19,UNIT 19,37,word,목소리,noun,声音,그는 목소리가 커요.,他嗓门很大。,"hanja_origin:嚷音, 喘门",
+19,UNIT 19,38,word,싸우다,verb,吵架，打架,친구와 사소한 일로 싸웠어요.,为了小事跟朋友吵了架。,hanja_origin:打架,antonym:화해하다:和解
+19,UNIT 19,39,word,그러나,unknown,但是,,,,
+19,UNIT 19,40,word,원하다,verb,想要;;期望,원하는 게 뭐죠?,你想要的是什么？,hanja_origin:(願) 期望,
+19,UNIT 19,41,word,맥주,noun,啤酒,맥주 한 병 더 주세요.,请再给我一瓶啤酒。,hanja_origin:(麥酒) 啤酒,
+19,UNIT 19,42,word,라면,noun,方便面,라면을 많이 먹으면 비만이 되기 쉽습니다.,多吃方便面容易造成肥胖。,hanja_origin:(拉面) 方便面,
+19,UNIT 19,43,word,엽서,noun,明信片,친구들과 가족들에게 엽서를 보냈어요.,给朋友和家人们寄了明信片。,hanja_origin:(葉書) 明信片,
+19,UNIT 19,44,word,딸기,noun,草莓,딸기는 비타민 C가 풍부합니다.,草莓富含维生素C。,hanja_origin:草莓,
+19,UNIT 19,45,word,수박,noun,西瓜,여름철에 사람들이 가장 많이 찾는 과일은 수박이라고 합니다.,夏季人们买得最多的水果据说是西瓜。,hanja_origin:西瓜,
+19,UNIT 19,46,word,초록색,noun,翠绿色,아이가 초록색 잔디 위에서 마음껏 뛰놀아요.,孩子在翠绿色草坪上尽情地玩耍。,hanja_origin:(草綠色) 翠绿色,
+19,UNIT 19,47,word,관심,noun,关心;;兴趣,한국 문화에 관심 있어요.;;아이의 미래에 관심을 가지지 않는 부모가 없을 것입니다.,我对韩国文化感兴趣。;;对孩子的未来不关心的父母估计是没有的。,hanja_origin:(關心) 关心,
+19,UNIT 19,48,word,사물,noun,事物,한 가지 일이나 사물의 한 면만 보고 판단하지 마시다.,不要只看一件事或一样事物的一面做判断。,hanja_origin:(事物) 事物,
+19,UNIT 19,49,word,주인,noun,主人,그 가게의 주인이 바뀌었어요.,那家店铺的主人换了。,hanja_origin:(主人) 主人,
+19,UNIT 19,50,word,떼들다,verb,喧哗;;吵闹,공공장소에서 큰소리로 떠들지 마세요.,不要在公共场所大声喧哗。,hanja_origin:(團·集) (大声) 喧哗,synonym:시끄럽다:嘈杂，喧闹;;antonym:조용하다:安静
+19,UNIT 19,51,word,주부,noun,主妇,우리 어머니는 주부이십니다.,我母亲是位家庭主妇。,hanja_origin:(主婦) 主妇,
+19,UNIT 19,52,word,모두,unknown,全部;;大家,모두 몇 분이십니까?;;모두 안녕하세요.,一共几位？;;大家好。,"hanja_origin:(副·名) 全部, 大家",
+19,UNIT 19,53,word,모든,adjective,全部的;;所有的,모든 준비가 다 됐습니다.,一切都准备好了。,hanja_origin:所有的,
+19,UNIT 19,54,word,시끄럽다,adjective,吵闹的;;嘈杂的,밖이 너무 시끄러워 잠을 잘 수가 없습니다.,外面太吵了，没法睡觉。,hanja_origin:嘈杂,
+19,UNIT 19,55,word,드리다,verb,给；献上,어머니께 꽃을 사 드리는 게 어때요?,给母亲买束花怎么样？,hanja_origin:奉上，敬赠,
+19,UNIT 19,56,word,자유,noun,自由,자유 시간을 어떻게 보내세요?,自由时间怎么过？,hanja_origin:自由,
+19,UNIT 19,57,word,달리다,verb,悬挂,포도덩굴에 포도가 주렁주렁 달렸어요.,葡萄藤上挂着一串串的葡萄。,hanja_origin:(水果等)垂挂，悬,
+19,UNIT 19,58,word,쓰기,noun,写作;书写,자주 써야 쓰기 실력이 향상됩니다.,要经常写作，实力才能得到提高。,hanja_origin:写作,
+19,UNIT 19,59,word,공책,noun,笔记本,가방에는 연필과 공책이 있습니다.,包里有铅笔和笔记本。,hanja_origin:空册 笔记本,
+19,UNIT 19,60,word,신다,verb,穿(鞋),새 신을 신고 싶습니다.,想穿新鞋。,hanja_origin:穿(鞋),
+19,UNIT 19,61,word,은행원,noun,银行职员,은행원이 하던 업무를 모바일뱅킹이 빠르게 대체하고 있습니다.,手机银行正在迅速取代银行职员的业务。,hanja_origin:银行职员,
+19,UNIT 19,62,word,작다,adjective,小,손목시계는 작고 예뻐요.,手表又小又漂亮。,hanja_origin:小,
+19,UNIT 19,63,word,카페,noun,咖啡馆,요즘 만화방이 발전한 형태의 만화카페가 인기라고 합니다.,最近从漫画屋发展起来的漫画咖啡馆人气很旺。,loanword:café 咖啡馆,synonym:커피숍:咖啡厅
+19,UNIT 19,64,word,모시다,verb,侍奉;;照顾,부모님을 모시고 살고 있습니다.,和父母一起住。,hanja_origin:侍奉 (父母或老人),
+19,UNIT 19,65,word,복숭아,noun,桃子,복숭아는 과즙이 풍부합니다.,桃子水分很多。,hanja_origin:桃子,
+20,UNIT 20,1,word,스키,noun,滑雪,스키를 탄 적이 없어서 어느 스키장이 좋은지 잘 모릅니다.,因为没滑过雪，所以不太清楚哪家滑雪场好。,hanja_origin:滑雪,related:스키장:滑雪场
+20,UNIT 20,2,word,권,noun,书本;;卷,한 달에 책을 몇 권 읽어요?,你一个月读几本书？,hanja_origin:本,
+20,UNIT 20,3,word,죽,noun,粥,매일 아침 죽을 끓여 먹습니다.,每天早上煮粥喝。,hanja_origin:粥,
+20,UNIT 20,4,word,나흘,noun,四天,다음달 5일부터 나흘 동안 연휴입니다.,从下个月5日起连休四天。,hanja_origin:四天,
+20,UNIT 20,5,word,평일,noun,平日;;工作日,평일에는 공부하고 일하느라고 바빠요.,工作日忙于学习和工作。,hanja_origin:平时,related:휴일:休息日
+20,UNIT 20,6,word,치마,noun,裙子,바지보다는 치마를 더 좋아합니다.,比起裤子，更喜欢裙子。,hanja_origin:裙子,
+20,UNIT 20,7,word,누구,pronoun,谁,누구를 찾으세요?,您找谁？,hanja_origin:谁,
+20,UNIT 20,8,word,돕다,verb,帮助,저는 가난한 사람을 자주 돕습니다.,我经常帮助穷人。,hanja_origin:帮助,
+20,UNIT 20,9,word,냉장고,noun,冰箱,냉장고가 가득 차 있어요.,冰箱被装满了。,hanja_origin:冰箱,
+20,UNIT 20,10,word,부드럽다,adjective,柔软,이 커피는 맛이 부드럽고 향이 좋아요.,这杯咖啡口感柔和，香味扑鼻。,hanja_origin:柔软,
+20,UNIT 20,11,word,김치찌개,noun,泡菜汤,김치찌개는 좀 매워요.,泡菜汤有点辣。,hanja_origin:泡菜汤,related:된장찌개:大酱汤
+20,UNIT 20,12,word,어리다,adjective,年轻，不成熟,동생은 저보다 한 살 어려요.,弟弟比我小一岁。,hanja_origin:年轻，不成熟,
+20,UNIT 20,13,word,얼마나,adverb,多，多么，多久,얼마나 걸려요?,需要多久？,hanja_origin:多，多么，多久,
+20,UNIT 20,14,word,소풍,noun,兜风,야외로 소풍 갑시다.,去野外郊游吧。,hanja_origin:(逍风),
+20,UNIT 20,15,word,무섭다,adjective,害怕,무서운 영화를 좋아해요?,喜欢恐怖电影吗？,hanja_origin:害怕,
+20,UNIT 20,16,word,일본,noun,日本,제 친구는 일본에서 왔습니다.,我的朋友来自日本。,hanja_origin:(日本),
+20,UNIT 20,17,word,컵,noun,杯子,누가 컵을 깼어요?,谁打碎了杯子？,loanword:(cup),
+20,UNIT 20,18,word,깨다,verb,打破,말썽꾸러기 동생이 유리창을 깼어요.,捣蛋鬼弟弟打碎了玻璃窗。,hanja_origin:打破,
+20,UNIT 20,19,word,깨지다,verb,破，被打碎,꽃병이 깨졌어요.,花瓶碎了。,hanja_origin:破，被打碎（깨어지다的略语）,
+20,UNIT 20,20,word,목적,noun,目的,목적을 달성하기 위하여 열심히 노력합니다.,为了达到目的而拼命努力。,hanja_origin:(目的),
+20,UNIT 20,21,word,펴다,verb,铺,이불을 펴고 잘 준비를 합니다.,铺被子准备睡觉。,hanja_origin:铺,
+20,UNIT 20,22,word,주무시다,verb,睡觉,할아버지는 이미 주무시고 계셨습니다.,爷爷已经睡了。,hanja_origin:睡觉（자다的敬语）,
+20,UNIT 20,23,word,요리,noun,菜肴,요즘 요리 학원에서 요리를 배웁니다.,最近在烹饪学校学习做料理。,hanja_origin:(料理),
+20,UNIT 20,24,word,갈아타다,verb,换乘,다음역에서 버스를 갈아타세요.,在下一站换乘公交车吧。,hanja_origin:换乘,
+20,UNIT 20,25,word,마리,unknown,头，只,우리집에는 고양이가 한 마리 있어요.,我家有一只猫。,hanja_origin:(禽兽、鱼类、昆虫) 头，只,
+20,UNIT 20,26,word,원피스,noun,连衣裙,저는 원피스를 많이 입고 다닙니다.,我经常穿连衣裙。,loanword:(one-piece),
+20,UNIT 20,27,word,결혼식,noun,婚礼,결혼식이 언제예요?,婚礼什么时候举行？,hanja_origin:(結婚式) 婚礼,
+20,UNIT 20,28,word,결혼하다,verb,结婚,내년에 결혼할 거예요.;;김대리는 학교 선배가 소개해 준 사람과 결혼했습니다.,我打算明年结婚。;;金代理和学校前辈介绍的人结婚了。,hanja_origin:(結婚) 结婚,
+20,UNIT 20,29,word,출장,noun,出差,해외 출장을 자주 다닙니다.,经常去国外出差。,hanja_origin:(出張) 出差,
+20,UNIT 20,30,word,만들다,verb,制作,도자기를 직접 만들었습니다.,亲手做了一个陶器。,"hanja_origin:(制作, 造) 制作",
+20,UNIT 20,31,word,얘기하다,verb,说话;;讲话,"할 얘기가 있는데, 시간 있어요?",我有话要说，请问有空吗？,"hanja_origin:说话, 讲话 (이야기하다的略语)",
+20,UNIT 20,32,word,소고기,noun,牛肉,소고기가 너무 질겨요.,牛肉很硬。,hanja_origin:牛肉,
+20,UNIT 20,33,word,아파트,noun,公寓,저는 작은 아파트에서 삽니다.,我住在小公寓里。,loanword:(apartment) 公寓,
+20,UNIT 20,34,word,단점,noun,缺点,누구나 다 장점과 단점이 있습니다.,每个人都有自己的长处和短处。,hanja_origin:(短点) 缺点,
+20,UNIT 20,35,word,태권도,noun,跆拳道,태권도를 배운 지 1년 가까이 됩니다.,跆拳道学了近一年了。,hanja_origin:(跆拳道) 跆拳道,
+20,UNIT 20,36,word,조금,adverb,稍微;;一点;;一丁点,조금만 기다려 주세요.,请稍等一下。,"hanja_origin:稍微, 一点, 一丁点",
+20,UNIT 20,37,word,블라우스,noun,宽松女罩衫;;女衬衫,블라우스가 구겨져 있어서 다림질하고 있어요.,因为罩衫皱巴巴的，所以正在熨呢。,"loanword:(blouse) 宽松女罩衫, 女衬衫",
+20,UNIT 20,38,word,부동산,noun,房地产,부동산을 통해 현재 살고 있는 집을 구했습니다.,通过房产中介找到了现在居住的房子。,hanja_origin:(不動産) 房地产,
+20,UNIT 20,39,word,바지,noun,裤子,이 바지 라인이 나팔바지 디자인이에요.,这条裤子是喇叭裤款式。,hanja_origin:裤子,
+20,UNIT 20,40,word,섬,noun,岛,통영에서 배를 타고 섬에 갔어요.,从统营乘船到岛上去了。,hanja_origin:岛,
+20,UNIT 20,41,word,세일하다,verb,"减价, 打折",백화점에서 지금 세일하고 있어요.,百货商店正在打折。,loanword:sale,synonym:할인하다:打折
+20,UNIT 20,42,word,추다,verb,跳舞,춤을 추면 기분이 좋습니다.,跳起舞来心情很好。,hanja_origin:舞,
+20,UNIT 20,43,word,간단하다,adjective,简单,간단하게 계란찜을 만들었어요.,简单做了鸡蛋羹。,hanja_origin:簡單,
+20,UNIT 20,44,word,팀,noun,团队,어느 팀이 더 강할까요?,哪个队更强？,loanword:team,
+20,UNIT 20,45,word,엘리베이터,noun,电梯,엘리베이터를 타고 올라가십시오.,请坐电梯上去。,loanword:elevator,synonym:승강기:电梯
+20,UNIT 20,46,word,귤,noun,橘子,"귤을 다 먹은 후, 귤껍질을 전자레인지 청소에 이용할 수 있습니다.",橘子吃完后，可以利用橘子皮清洁微波炉。,hanja_origin:橘,
+20,UNIT 20,47,word,건너다,verb,"渡过, 越过",징검다리를 밟고 강을 건너요.,踩着河里的石头过河。,hanja_origin:渡,
+20,UNIT 20,48,word,건너가다,verb,"穿过, 越过",차를 보고 길을 건너가세요.,看好车再过马路吧。,"hanja_origin:越过, 穿过",
+20,UNIT 20,49,word,된장,noun,大酱,된장찌개 냄새가 구수합니다.,大酱汤的味道浓郁。,hanja_origin:大酱,synonym:된장찌개:大酱汤
+20,UNIT 20,50,word,심하다,adjective,"严重, 过分",심하게 다쳤어요?;;1년 중 겨울에 미세먼지 오염이 가장 심하므로 마스크를 꼭 껴야 합니다.,伤得严重吗？;;一年中冬天的雾霾最严重，所以必须戴口罩。,"hanja_origin:过分, 厉害",
+20,UNIT 20,51,word,야채,noun,蔬菜,어린이들은 과일과 야채를 더 많이 먹어야 해요.,孩子们应该多吃些水果和蔬菜。,hanja_origin:野菜,
+20,UNIT 20,52,word,한강,noun,汉江（地名）,한강에서 배를 탔어요.,我在汉江坐了船。,hanja_origin:漢江,
+20,UNIT 20,53,word,참,adverb,真正地,,,hanja_origin:真正地,
+20,UNIT 20,54,word,결정하다,verb,决定,고민해 보고 결정할 겁니다.,我会考虑之后再决定。,hanja_origin:決定,
+20,UNIT 20,55,word,국립,noun,国立,국립 박물관에 가 본 적 있나요?,去过国立博物馆吗？,hanja_origin:國立,
+20,UNIT 20,56,word,연휴,noun,"连休, 长假",황금연휴를 기다리고 있어요.,正在等待黄金长假。,"hanja_origin:連休, 节假日",
+20,UNIT 20,57,word,부치다,verb,寄,공항에서 짐을 부치고 비행기를 탔어요.,在机场托运了行李，然后坐上了飞机。,hanja_origin:寄,
+20,UNIT 20,58,word,굽다,verb,烤,할아버지는 고구마를 굽습니다.,爷爷在烤地瓜。,hanja_origin:烤,
+20,UNIT 20,59,word,소파,noun,沙发,소파에 앉아서 책을 읽어요.,坐在沙发上读书。,loanword:sofa 沙发,
+20,UNIT 20,60,word,입원하다,verb,住院,장염으로 지금 병원에 입원했어요.,因为肠炎而住院了。,hanja_origin:入院,
+20,UNIT 20,61,word,밑,noun,下面,나무 밑에서 비를 피해요.,在树下避雨。,hanja_origin:下面,synonym:위:上面;;antonym:위:上面
+20,UNIT 20,62,word,옷장,noun,衣柜,옷장에는 옷이 가득해요.,衣柜里装满了衣服。,hanja_origin:衣柜,
+20,UNIT 20,63,word,구하다,verb,救，求,물에 빠진 사람을 구해 줬어요.;;약을 구하러 갔습니다.;;일자리를 구하다.;;목숨을 구하다.,救了落水者。;;去求药。;;求职。;;救命。,hanja_origin:救，求;;usage:구하다指求得不容易获得的东西；얻다指通过努力后得到；받다指接收别人给的东西。,synonym:찾다:寻找

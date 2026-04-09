@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1774929662956,
+    "uploadDate": "2026-03-31",
+    "createdAt": "2026-03-31T04:01:02.956Z",
+    "title": "1",
+    "description": "1",
+    "type": "vocab",
+    "ownerRole": "teacher",
+    "fileUrl": "/uploads/1774929662951-屏幕截图 2026-01-08 191407.png",
+    "fileName": "屏幕截图 2026-01-08 191407.png",
+    "fileSize": "441.8 KB",
+    "isPublished": true
+  },
+  {
+    "id": 1774925565741,
+    "uploadDate": "2026-03-31",
+    "createdAt": "2026-03-31T02:52:45.741Z",
+    "title": "1",
+    "description": "1",
+    "type": "video",
+    "ownerRole": "teacher",
+    "fileUrl": "/uploads/1774925565714-320.mp4",
+    "fileName": "320.mp4",
+    "fileSize": "5.73 MB",
+    "isPublished": true
+  }
+]

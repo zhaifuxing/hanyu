@@ -1,0 +1,56 @@
+{
+  "2015-41-TOPIK I": {
+    "examId": "2015-41-TOPIK I",
+    "started": true,
+    "currentTrackIndex": 0,
+    "currentQuestionIndex": 0,
+    "userAnswers": {},
+    "score": null,
+    "updatedAt": "2026-04-08T13:24:52.576Z"
+  },
+  "2015-41-TOPIK II": {
+    "examId": "2015-41-TOPIK II",
+    "started": true,
+    "currentTrackIndex": 0,
+    "currentQuestionIndex": 0,
+    "userAnswers": {},
+    "score": null,
+    "updatedAt": "2026-04-08T13:18:48.513Z"
+  },
+  "2016-47-TOPIK I": {
+    "examId": "2016-47-TOPIK I",
+    "started": true,
+    "currentTrackIndex": 0,
+    "currentQuestionIndex": 0,
+    "userAnswers": {},
+    "score": null,
+    "updatedAt": "2026-04-08T13:14:45.191Z"
+  },
+  "2017-52-TOPIK I": {
+    "examId": "2017-52-TOPIK I",
+    "started": true,
+    "currentTrackIndex": 0,
+    "currentQuestionIndex": 0,
+    "userAnswers": {},
+    "score": null,
+    "updatedAt": "2026-04-08T13:24:29.523Z"
+  },
+  "2018-60-TOPIK I": {
+    "examId": "2018-60-TOPIK I",
+    "started": true,
+    "currentTrackIndex": 0,
+    "currentQuestionIndex": 0,
+    "userAnswers": {},
+    "score": null,
+    "updatedAt": "2026-04-08T13:16:54.303Z"
+  },
+  "2023-35-TOPIK II": {
+    "examId": "2023-35-TOPIK II",
+    "started": true,
+    "currentTrackIndex": 0,
+    "currentQuestionIndex": 0,
+    "userAnswers": {},
+    "score": null,
+    "updatedAt": "2026-04-08T13:17:03.342Z"
+  }
+}

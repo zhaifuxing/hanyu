@@ -1,0 +1,457 @@
+{
+  "progress": {
+    "intro-1": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-25T09:59:53.686Z",
+      "completedAt": "2026-03-25T09:59:53.686Z"
+    },
+    "intro-2": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "试卷.pdf",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-25T13:30:37.296Z",
+      "completedAt": "2026-03-25T13:30:37.296Z"
+    },
+    "intro-3": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "quizAnswers": {
+        "fill-2": [
+          " 打网球的气味"
+        ],
+        "single-3": [
+          "1"
+        ]
+      },
+      "updatedAt": "2026-03-25T13:36:36.103Z",
+      "completedAt": "2026-03-25T13:36:36.102Z"
+    },
+    "intro-4": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-25T13:36:54.159Z",
+      "completedAt": "2026-03-25T13:36:54.158Z"
+    },
+    "grammar-1-1": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-25T13:39:22.405Z",
+      "completedAt": "2026-03-25T13:39:22.405Z"
+    },
+    "grammar-1-2": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "试卷.pdf",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-25T13:40:04.829Z",
+      "completedAt": "2026-03-25T13:40:04.829Z"
+    },
+    "grammar-1-3": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "quizAnswers": {
+        "fill-2": [
+          "1"
+        ],
+        "single-3": [
+          "0"
+        ]
+      },
+      "updatedAt": "2026-03-25T13:40:12.693Z",
+      "completedAt": "2026-03-25T13:40:12.693Z"
+    },
+    "grammar-1-4": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-25T13:40:26.077Z",
+      "completedAt": "2026-03-25T13:40:26.077Z"
+    },
+    "grammar-1-5": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "试卷.pdf",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-25T13:40:35.541Z",
+      "completedAt": "2026-03-25T13:40:35.541Z"
+    },
+    "grammar-1-6": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "quizAnswers": {
+        "fill-2": [
+          "1"
+        ],
+        "single-3": [
+          "0"
+        ]
+      },
+      "updatedAt": "2026-03-25T13:41:59.333Z",
+      "completedAt": "2026-03-25T13:41:59.333Z"
+    },
+    "grammar-1-7": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-25T13:42:06.893Z",
+      "completedAt": "2026-03-25T13:42:06.892Z"
+    },
+    "grammar-1-8": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "试卷.pdf",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-25T13:42:13.557Z",
+      "completedAt": "2026-03-25T13:42:13.556Z"
+    },
+    "grammar-1-9": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "quizAnswers": {
+        "fill-2": [
+          "1"
+        ],
+        "single-3": [
+          "0"
+        ]
+      },
+      "updatedAt": "2026-03-25T13:42:17.516Z",
+      "completedAt": "2026-03-25T13:42:17.516Z"
+    },
+    "grammar-1-10": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-25T13:42:25.940Z",
+      "completedAt": "2026-03-25T13:42:25.940Z"
+    },
+    "grammar-1-11": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "试卷.pdf",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-25T13:42:36.860Z",
+      "completedAt": "2026-03-25T13:42:36.860Z"
+    },
+    "grammar-1-12": {
+      "watchRatio": 0.8483221141342546,
+      "homeworkCompleted": true,
+      "quizAnswers": {
+        "fill-2": [
+          "1"
+        ],
+        "single-3": [
+          "0"
+        ]
+      },
+      "updatedAt": "2026-03-30T07:17:06.524Z",
+      "completedAt": "2026-03-30T07:17:06.524Z"
+    },
+    "grammar-1-13": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:17:23.596Z",
+      "completedAt": "2026-03-30T07:17:23.596Z"
+    },
+    "grammar-1-14": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "试卷.pdf",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:17:33.540Z",
+      "completedAt": "2026-03-30T07:17:33.540Z"
+    },
+    "grammar-1-15": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "quizAnswers": {
+        "fill-2": [
+          "1"
+        ],
+        "single-3": [
+          "0"
+        ]
+      },
+      "updatedAt": "2026-03-30T07:17:38.636Z",
+      "completedAt": "2026-03-30T07:17:38.636Z"
+    },
+    "grammar-1-16": {
+      "watchRatio": 0.9246743914122555,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:17:48.619Z",
+      "completedAt": "2026-03-30T07:17:48.619Z"
+    },
+    "grammar-1-17": {
+      "watchRatio": 0.9048148717991953,
+      "homeworkCompleted": true,
+      "uploadedFileName": "试卷.pdf",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:18:32.523Z",
+      "completedAt": "2026-03-30T07:18:32.523Z"
+    },
+    "grammar-1-18": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "quizAnswers": {
+        "fill-2": [
+          "1"
+        ],
+        "single-3": [
+          "0"
+        ]
+      },
+      "updatedAt": "2026-03-30T07:18:36.795Z",
+      "completedAt": "2026-03-30T07:18:36.795Z"
+    },
+    "grammar-1-19": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:18:44.436Z",
+      "completedAt": "2026-03-30T07:18:44.436Z"
+    },
+    "grammar-1-20": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "试卷.pdf",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:18:51.443Z",
+      "completedAt": "2026-03-30T07:18:51.443Z"
+    },
+    "grammar-2-1": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:19:04.123Z",
+      "completedAt": "2026-03-30T07:19:04.123Z"
+    },
+    "grammar-2-2": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "试卷.pdf",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:19:10.820Z",
+      "completedAt": "2026-03-30T07:19:10.819Z"
+    },
+    "grammar-2-3": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "quizAnswers": {
+        "fill-2": [
+          "1"
+        ],
+        "single-3": [
+          "0"
+        ]
+      },
+      "updatedAt": "2026-03-30T07:19:17.443Z",
+      "completedAt": "2026-03-30T07:19:17.443Z"
+    },
+    "grammar-2-4": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:19:23.499Z",
+      "completedAt": "2026-03-30T07:19:23.499Z"
+    },
+    "grammar-2-5": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "试卷.pdf",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:19:32.868Z",
+      "completedAt": "2026-03-30T07:19:32.868Z"
+    },
+    "grammar-2-6": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "quizAnswers": {
+        "fill-2": [
+          "1"
+        ],
+        "single-3": [
+          "0"
+        ]
+      },
+      "updatedAt": "2026-03-30T07:19:39.523Z",
+      "completedAt": "2026-03-30T07:19:39.523Z"
+    },
+    "grammar-2-7": {
+      "watchRatio": 0.9400939158649966,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:19:46.387Z",
+      "completedAt": "2026-03-30T07:19:46.387Z"
+    },
+    "grammar-2-8": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "试卷.pdf",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:19:52.371Z",
+      "completedAt": "2026-03-30T07:19:52.371Z"
+    },
+    "grammar-2-9": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "quizAnswers": {
+        "fill-2": [
+          "1"
+        ],
+        "single-3": [
+          "0"
+        ]
+      },
+      "updatedAt": "2026-03-30T07:19:57.195Z",
+      "completedAt": "2026-03-30T07:19:57.195Z"
+    },
+    "grammar-2-10": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:20:05.067Z",
+      "completedAt": "2026-03-30T07:20:05.066Z"
+    },
+    "grammar-2-11": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "试卷.pdf",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:20:10.866Z",
+      "completedAt": "2026-03-30T07:20:10.866Z"
+    },
+    "grammar-2-12": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "quizAnswers": {
+        "fill-2": [
+          "1"
+        ],
+        "single-3": [
+          "0"
+        ]
+      },
+      "updatedAt": "2026-03-30T07:20:15.644Z",
+      "completedAt": "2026-03-30T07:20:15.643Z"
+    },
+    "grammar-2-13": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:20:22.444Z",
+      "completedAt": "2026-03-30T07:20:22.443Z"
+    },
+    "grammar-2-14": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "试卷.pdf",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:20:29.340Z",
+      "completedAt": "2026-03-30T07:20:29.339Z"
+    },
+    "grammar-2-15": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "quizAnswers": {
+        "fill-2": [
+          "1"
+        ],
+        "single-3": [
+          "0"
+        ]
+      },
+      "updatedAt": "2026-03-30T07:20:34.642Z",
+      "completedAt": "2026-03-30T07:20:34.642Z"
+    },
+    "grammar-2-16": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:20:42.251Z",
+      "completedAt": "2026-03-30T07:20:42.251Z"
+    },
+    "grammar-2-17": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "试卷.pdf",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:20:48.539Z",
+      "completedAt": "2026-03-30T07:20:48.539Z"
+    },
+    "grammar-2-18": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "quizAnswers": {
+        "fill-2": [
+          "1"
+        ],
+        "single-3": [
+          "0"
+        ]
+      },
+      "updatedAt": "2026-03-30T07:20:52.259Z",
+      "completedAt": "2026-03-30T07:20:52.259Z"
+    },
+    "grammar-2-19": {
+      "watchRatio": 0.9286228875844078,
+      "homeworkCompleted": true,
+      "uploadedFileName": "01.mp3",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:20:59.323Z",
+      "completedAt": "2026-03-30T07:20:59.322Z"
+    },
+    "grammar-2-20": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "试卷.pdf",
+      "quizAnswers": {},
+      "updatedAt": "2026-03-30T07:21:08.379Z",
+      "completedAt": "2026-03-30T07:21:08.379Z"
+    },
+    "topik1-exams-2015-41-TOPIK I": {
+      "watchRatio": 1,
+      "homeworkCompleted": false,
+      "quizAnswers": {},
+      "updatedAt": "2026-04-08T13:24:50.800Z"
+    },
+    "topik1-exams-2016-47-TOPIK I": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "quizAnswers": {},
+      "updatedAt": "2026-04-08T13:14:48.967Z",
+      "completedAt": "2026-04-08T13:14:48.967Z"
+    },
+    "topik1-exams-2017-52-TOPIK I": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "quizAnswers": {},
+      "updatedAt": "2026-04-08T13:24:33.451Z",
+      "completedAt": "2026-04-08T13:24:33.451Z"
+    }
+  },
+  "selectedPhaseId": "topik1-exams",
+  "selectedUnitId": "topik1-exams-2015-41-TOPIK I",
+  "updatedAt": "2026-04-08T13:24:51.420Z"
+}

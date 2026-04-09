@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "sector": {
+    "sector_id": "korean_book_001",
+    "title": "Word List 1",
+    "lang": "ko",
+    "base_lang": "zh-CN",
+    "level": "beginner",
+    "description": ""
+  },
+  "units": [
+    {
+      "unit_id": "u001",
+      "unit_no": 1,
+      "title": "第一课",
+      "subtitle": "",
+      "order": 1
+    }
+  ],
+  "items": [
+    {
+      "item_id": "u001_0001",
+      "unit_id": "u001",
+      "order_in_unit": 1,
+      "item_type": "word",
+      "headword": "중국",
+      "display_text": "중국",
+      "normalized_text": "중국",
+      "pos": ["noun"],
+      "senses": [
+        {
+          "sense_no": 1,
+          "glosses": [
+            {
+              "lang": "zh-CN",
+              "text": "中国",
+              "is_primary": true
+            }
+          ],
+          "examples": [],
+          "notes": [],
+          "relations": []
+        }
+      ],
+      "book_notes": [],
+      "search_forms": ["중국"],
+      "tags": [],
+      "extra": {}
+    }
+  ]
+}
+
+
+{
+  "schema_version": "1.0",
+  "sector": {
+    "sector_id": "string",
+    "title": "string",
+    "lang": "ko",
+    "base_lang": "zh-CN",
+    "level": "beginner | intermediate | advanced | mixed",
+    "description": "string"
+  },
+  "units": [
+    {
+      "unit_id": "string",
+      "unit_no": 1,
+      "title": "string",
+      "subtitle": "string",
+      "order": 1
+    }
+  ],
+  "items": [
+    {
+      "item_id": "string",
+      "unit_id": "string",
+      "order_in_unit": 1,
+      "item_type": "word | phrase | sentence | expression",
+      "headword": "string",
+      "display_text": "string",
+      "normalized_text": "string",
+      "pos": ["noun"],
+      "senses": [
+        {
+          "sense_no": 1,
+          "glosses": [
+            {
+              "lang": "zh-CN",
+              "text": "string",
+              "is_primary": true
+            }
+          ],
+          "examples": [
+            {
+              "ko": "string",
+              "zh-CN": "string"
+            }
+          ],
+          "notes": [
+            {
+              "type": "etymology | hanja_origin | loanword | usage | grammar | pronunciation | variant | memo",
+              "text": "string"
+            }
+          ],
+          "relations": [
+            {
+              "relation_type": "synonym | antonym | derived | related | honorific | base_form | conjugation",
+              "text": "string",
+              "gloss": "string"
+            }
+          ]
+        }
+      ],
+      "book_notes": [
+        {
+          "type": "memo",
+          "text": "string"
+        }
+      ],
+      "search_forms": ["string"],
+      "tags": ["string"],
+      "extra": {}
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "progress": {
+    "intro-1": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "uploadedFileName": "2.jpg",
+      "quizAnswers": {},
+      "updatedAt": "2026-04-07T13:21:35.930Z",
+      "completedAt": "2026-04-07T13:21:35.930Z"
+    },
+    "intro-2": {
+      "watchRatio": 0.9953717281798702,
+      "homeworkCompleted": true,
+      "uploadedFileName": "1.jpg",
+      "quizAnswers": {},
+      "updatedAt": "2026-04-07T13:22:07.786Z",
+      "completedAt": "2026-04-07T13:22:07.786Z"
+    },
+    "intro-3": {
+      "watchRatio": 1,
+      "homeworkCompleted": true,
+      "quizAnswers": {
+        "fill-2": [
+          "111"
+        ],
+        "single-3": [
+          "2"
+        ]
+      },
+      "updatedAt": "2026-04-07T13:22:37.676Z",
+      "completedAt": "2026-04-07T13:22:37.676Z"
+    },
+    "intro-4": {
+      "watchRatio": 0.9859993691018206,
+      "homeworkCompleted": true,
+      "uploadedFileName": "1.jpg",
+      "quizAnswers": {},
+      "updatedAt": "2026-04-07T13:23:10.184Z",
+      "completedAt": "2026-04-07T13:23:10.184Z"
+    }
+  },
+  "selectedPhaseId": "grammar-1",
+  "selectedUnitId": "grammar-1-1",
+  "updatedAt": "2026-04-09T12:44:06.474Z"
+}

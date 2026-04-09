@@ -1,0 +1,71 @@
+.container {
+  position: fixed;
+  z-index: 9999;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  user-select: none;
+  touch-action: none;
+}
+
+.dragHandle {
+  padding: 8px 12px;
+  background-color: #FFF5EE;
+  cursor: move;
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+  color: #333;
+}
+
+.canvasContainer {
+  padding: 10px;
+  background-color: #fff;
+}
+
+.canvas {
+  width: 300px;
+  height: 200px;
+  border: 1px solid #EEB4A4;
+  background-color: #fff;
+  display: block;
+  touch-action: none;
+}
+
+.buttonGroup {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.button {
+  padding: 6px 12px;
+  font-size: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #333;
+}
+
+.button:hover {
+  opacity: 0.9;
+  border-color: #E2A946;
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+.buttonPrimary {
+  border-color: #E2A946;
+  background-color: #E2A946;
+  color: #fff;
+}
+
+.buttonPrimary:hover {
+  background-color: #D49B38;
+  border-color: #D49B38;
+}
