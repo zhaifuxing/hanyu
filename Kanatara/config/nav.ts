@@ -5,8 +5,6 @@ export interface NavItem {
   creatorOnly?: boolean;
 }
 
-export const TEACHER_EMAILS = ["teacher@kanatara.com", "admin@kanatara.com", "test@kanatara.com"];
-
 export const NAV_ITEMS: readonly NavItem[] = [
   { href: "/ladder", label: "阶梯学习" },
   { href: "/exam", label: "真题练习" },

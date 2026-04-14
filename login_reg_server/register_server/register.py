@@ -27,6 +27,7 @@ class RegisterForm(BaseModel):
     password: str
     invite_code: str | None = None
     inviteCode: str | None = None
+    role: str = "STUDENT"
 
 def hash_password(password: str) -> str:
     """对密码进行 SHA-256 哈希"""
@@ -48,6 +49,7 @@ def ensure_schema(conn=None):
             id INT AUTO_INCREMENT PRIMARY KEY,
             email VARCHAR(255) NOT NULL UNIQUE,
             password VARCHAR(255) NOT NULL,
+            role VARCHAR(20) NOT NULL DEFAULT 'STUDENT',
             inviteCodeId INT NOT NULL,
             createdAt DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
             updatedAt DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
@@ -124,6 +126,11 @@ def register_user(data: RegisterForm):
             ensure_schema(conn)
 
             invite_code = data.invite_code or data.inviteCode
+            # 验证 role 值
+            valid_roles = ("STUDENT", "TEACHER", "CREATOR")
+            role = data.role.upper() if data.role else "STUDENT"
+            if role not in valid_roles:
+                role = "STUDENT"
             default_invite_code_id = get_or_create_default_invite_code(conn)
             if not default_invite_code_id:
                 raise HTTPException(status_code=500, detail="Failed to get invite code")
@@ -159,12 +166,13 @@ def register_user(data: RegisterForm):
             
             conn.execute(
                 text("""
-                    INSERT INTO users (email, password, inviteCodeId, createdAt, updatedAt)
-                    VALUES (:email, :password, :inviteCodeId, NOW(), NOW())
+                    INSERT INTO users (email, password, role, inviteCodeId, createdAt, updatedAt)
+                    VALUES (:email, :password, :role, :inviteCodeId, NOW(), NOW())
                 """),
                 {
                     "email": data.email,
                     "password": password_hash,
+                    "role": role,
                     "inviteCodeId": invite_code_id
                 }
             )

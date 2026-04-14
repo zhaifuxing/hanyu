@@ -63,6 +63,7 @@ def ensure_schema(conn=None):
             id INT AUTO_INCREMENT PRIMARY KEY,
             email VARCHAR(255) NOT NULL UNIQUE,
             password VARCHAR(255) NOT NULL,
+            role VARCHAR(20) NOT NULL DEFAULT 'STUDENT',
             inviteCodeId INT NOT NULL,
             createdAt DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
             updatedAt DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
@@ -135,7 +136,7 @@ def login_user(data: LoginForm, response: Response):
         with engine.begin() as conn:
             ensure_schema(conn)
             user = conn.execute(
-                text("SELECT id, email, password FROM users WHERE email=:email"),
+                text("SELECT id, email, password, role FROM users WHERE email=:email"),
                 {"email": data.email}
             ).fetchone()
         
@@ -179,7 +180,8 @@ def login_user(data: LoginForm, response: Response):
         return {
             "message": "Login success",
             "user_id": user.id,
-            "email": user.email
+            "email": user.email,
+            "role": user.role
         }
     
     except HTTPException:
@@ -210,7 +212,7 @@ def get_me(session_id: Optional[str] = Cookie(None)):
         with engine.begin() as conn:
             ensure_schema(conn)
             user = conn.execute(
-                text("SELECT id, email FROM users WHERE id=:id"),
+                text("SELECT id, email, role FROM users WHERE id=:id"),
                 {"id": user_id}
             ).fetchone()
         
@@ -222,7 +224,8 @@ def get_me(session_id: Optional[str] = Cookie(None)):
         return {
             "user": {
                 "user_id": user.id,
-                "email": user.email
+                "email": user.email,
+                "role": user.role
             }
         }
     

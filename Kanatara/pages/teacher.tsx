@@ -2,32 +2,17 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { useAuth } from "../context/AuthContext";
 
-// 特殊账户列表（前端开发时使用）
-const TEACHER_EMAILS = [
-  "teacher@kanatara.com",
-  "admin@kanatara.com",
-  "test@kanatara.com",
-];
-
 const TeacherPage = () => {
   const { user, initializing } = useAuth();
-  const [isAuthorized, setIsAuthorized] = useState(false);
   const [loading, setLoading] = useState(true);
 
-  useEffect(() => {
-    if (!user && !initializing) {
-      setLoading(false);
-      return;
-    }
+  // 通过 role 判断是否为教师
+  const isAuthorized = !!user && user.role === "TEACHER";
 
-    // 检查是否是特殊账户
-    if (user && TEACHER_EMAILS.includes(user.email)) {
-      setIsAuthorized(true);
-    } else {
-      setIsAuthorized(false);
+  useEffect(() => {
+    if (!initializing) {
+      setLoading(false);
     }
-    
-    setLoading(false);
   }, [user, initializing]);
 
   // 未登录或不是特殊账户

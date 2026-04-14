@@ -17,8 +17,6 @@ type ResourceItem = {
   ownerRole?: "teacher" | "creator";
 };
 
-const TEACHER_EMAILS = ["teacher@kanatara.com", "admin@kanatara.com", "test@kanatara.com"];
-
 const TeacherResourcesPage = () => {
   const { user, initializing } = useAuth();
   const [activeTab, setActiveTab] = useState<"all" | ResourceType>("all");
@@ -26,7 +24,7 @@ const TeacherResourcesPage = () => {
   const [resources, setResources] = useState<ResourceItem[]>([]);
   const [loading, setLoading] = useState(true);
 
-  const isAuthorized = !!user && TEACHER_EMAILS.includes(user.email);
+  const isAuthorized = !!user && user.role === "TEACHER";
 
   const loadResources = async () => {
     const res = await fetch("/api/teacher/resources");
