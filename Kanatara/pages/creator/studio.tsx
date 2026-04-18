@@ -219,6 +219,7 @@ const CreatorUploadModal = ({ onClose, onUploaded }: { onClose: () => void; onUp
         const formData = new FormData();
         formData.append("day", courseDay);
         formData.append("title", title);
+        formData.append("description", description);
         formData.append("level", courseLevel);
         formData.append("originUrl", courseOriginUrl);
         formData.append("sentences", sentencesText);
@@ -312,11 +313,16 @@ const CreatorUploadModal = ({ onClose, onUploaded }: { onClose: () => void; onUp
           </div>
         ) : (
           <div className="border border-dashed border-warm-peach/30 rounded-lg p-4 text-center">
-            <input ref={fileInputRef} type="file" className="hidden" onChange={(e) => setFile(e.target.files?.[0] || null)} />
+            <input ref={fileInputRef} type="file" className="hidden" accept={type === "video" ? "video/*" : undefined} onChange={(e) => setFile(e.target.files?.[0] || null)} />
             <button type="button" className="px-4 py-2 rounded-lg border border-warm-peach/30" onClick={() => fileInputRef.current?.click()}>
               选择文件
             </button>
             <div className="text-xs text-warm-text-sub/70 mt-2">{file ? file.name : "未选择文件"}</div>
+            {type === "video" && (
+              <div className="text-[11px] text-warm-text-sub/60 mt-2">
+                普通视频上传后会自动进入视频模块，并分配新的 Day。
+              </div>
+            )}
           </div>
         )}
         <div className="flex gap-2">
@@ -333,4 +339,3 @@ const CreatorUploadModal = ({ onClose, onUploaded }: { onClose: () => void; onUp
 };
 
 export default CreatorStudioPage;
-

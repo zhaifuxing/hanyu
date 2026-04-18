@@ -2,13 +2,6 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { useAuth } from "../context/AuthContext";
 
-// 特殊账户列表（前端开发时使用）
-const TEACHER_EMAILS = [
-  "teacher@kanatara.com",
-  "admin@kanatara.com",
-  "test@kanatara.com",
-];
-
 const TeacherPage = () => {
   const { user, initializing } = useAuth();
   const [isAuthorized, setIsAuthorized] = useState(false);
@@ -20,8 +13,7 @@ const TeacherPage = () => {
       return;
     }
 
-    // 检查是否是特殊账户
-    if (user && TEACHER_EMAILS.includes(user.email)) {
+    if (user?.role === "TEACHER") {
       setIsAuthorized(true);
     } else {
       setIsAuthorized(false);

@@ -12,6 +12,7 @@ export type UploadedVideoCourse = {
   id: number;
   day: number;
   title: string;
+  description?: string;
   level: string;
   cover?: string;
   originUrl?: string;
@@ -75,4 +76,3 @@ export const upsertVideoCourse = (
   writeVideoCourses(all);
   return created;
 };
-

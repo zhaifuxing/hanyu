@@ -2,7 +2,7 @@ import Link from "next/link";
 import { useRouter } from "next/router";
 import { useAuth } from "../context/AuthContext";
 import { useState } from "react";
-import { NAV_ITEMS, TEACHER_EMAILS } from "@/config/nav";
+import { NAV_ITEMS } from "@/config/nav";
 
 interface NavBarProps {
   setShowHandwritingPad?: (show: boolean) => void;
@@ -13,7 +13,7 @@ export const NavBar: React.FC<NavBarProps> = ({ setShowHandwritingPad }) => {
   const { user, logout } = useAuth();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  const isTeacher = !!user && TEACHER_EMAILS.includes(user.email);
+  const isTeacher = user?.role === "TEACHER";
   const isCreator = user?.role === "CREATOR";
 
   const filteredNavItems = NAV_ITEMS.filter((item) => {
@@ -109,4 +109,3 @@ export const NavBar: React.FC<NavBarProps> = ({ setShowHandwritingPad }) => {
 };
 
 export default NavBar;
-

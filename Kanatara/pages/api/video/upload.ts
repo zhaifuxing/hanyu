@@ -1,20 +1,19 @@
 import type { NextApiRequest, NextApiResponse } from "next";
 import formidable from "formidable";
-import fs from "fs";
-import path from "path";
 import { upsertVideoCourse, type VideoSentence } from "../../../lib/videoCourseStore";
+import {
+  PUBLIC_VIDEO_COVER_DIR,
+  PUBLIC_VIDEO_DIR,
+  TEMP_UPLOAD_DIR,
+  ensureUploadStorage,
+  storeUploadedFile,
+} from "../../../lib/uploadStorage";
 
 export const config = {
   api: {
     bodyParser: false,
   },
 };
-
-const UPLOAD_DIR = path.join(process.cwd(), "public", "uploads");
-
-if (!fs.existsSync(UPLOAD_DIR)) {
-  fs.mkdirSync(UPLOAD_DIR, { recursive: true });
-}
 
 const firstField = (v: string[] | undefined, fallback = "") => (v && v.length ? String(v[0]) : fallback);
 
@@ -43,8 +42,9 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   }
 
   try {
+    ensureUploadStorage();
     const form = formidable({
-      uploadDir: UPLOAD_DIR,
+      uploadDir: TEMP_UPLOAD_DIR,
       keepExtensions: true,
       maxFileSize: 500 * 1024 * 1024,
       filename: (_name, _ext, part) => `${Date.now()}-${part.originalFilename}`,
@@ -72,14 +72,35 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     }
 
     const sentences = normalizeSentences(firstField(fields.sentences, "[]"));
+    const fullVideoSaved = storeUploadedFile({
+      file: fullVideo,
+      targetDir: PUBLIC_VIDEO_DIR,
+      publicPrefix: "/video",
+    });
+    const segmentVideoSaved =
+      segmentVideo.filepath === fullVideo.filepath
+        ? fullVideoSaved
+        : storeUploadedFile({
+            file: segmentVideo,
+            targetDir: PUBLIC_VIDEO_DIR,
+            publicPrefix: "/video",
+          });
+    const coverSaved = cover
+      ? storeUploadedFile({
+          file: cover,
+          targetDir: PUBLIC_VIDEO_COVER_DIR,
+          publicPrefix: "/video/covers",
+        })
+      : null;
     const saved = upsertVideoCourse({
       day,
       title,
+      description: firstField(fields.description) || undefined,
       level: firstField(fields.level, "中级"),
       originUrl: firstField(fields.originUrl) || undefined,
-      cover: cover ? `/uploads/${path.basename(cover.filepath)}` : undefined,
-      fullVideo: `/uploads/${path.basename(fullVideo.filepath)}`,
-      segment: `/uploads/${path.basename(segmentVideo.filepath)}`,
+      cover: coverSaved?.fileUrl,
+      fullVideo: fullVideoSaved.fileUrl,
+      segment: segmentVideoSaved.fileUrl,
       sentences,
       ownerRole: firstField(fields.ownerRole, "teacher") === "creator" ? "creator" : "teacher",
       isPublished: firstField(fields.isPublished, "true") === "true",
@@ -96,4 +117,3 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     });
   }
 }
-

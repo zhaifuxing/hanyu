@@ -22,5 +22,75 @@
     "id": 1774928245161,
     "createdAt": "2026-03-31T03:37:25.161Z",
     "updatedAt": "2026-03-31T03:37:25.161Z"
+  },
+  {
+    "day": 4,
+    "title": "自动同步测试",
+    "description": "资源管理上传后自动进入视频模块",
+    "level": "中级",
+    "fullVideo": "/video/1776350019148-1776345651167-test.mp4",
+    "segment": "/video/1776350019148-1776345651167-test.mp4",
+    "sentences": [
+      {
+        "korean": "이 영상은 아직 문장 해설이 등록되지 않았습니다.",
+        "chinese": "该视频暂未录入逐句精听内容。",
+        "words": [
+          "문장 해설",
+          "등록되다"
+        ],
+        "note": "资源管理上传后自动进入视频模块"
+      }
+    ],
+    "ownerRole": "teacher",
+    "isPublished": true,
+    "id": 1776350019150,
+    "createdAt": "2026-04-16T14:33:39.149Z",
+    "updatedAt": "2026-04-16T14:33:39.149Z"
+  },
+  {
+    "day": 5,
+    "title": "test2",
+    "level": "中级",
+    "fullVideo": "/video/1776351543573-test2.mp4",
+    "segment": "/video/1776351543573-test2.mp4",
+    "sentences": [
+      {
+        "korean": "이 영상은 아직 문장 해설이 등록되지 않았습니다.",
+        "chinese": "该视频暂未录入逐句精听内容。",
+        "words": [
+          "문장 해설",
+          "등록되다"
+        ],
+        "note": "test2 已上传到视频模块。当前可先进行完整观看，后续可再补充片段和逐句讲解。"
+      }
+    ],
+    "ownerRole": "teacher",
+    "isPublished": true,
+    "id": 1776351543574,
+    "createdAt": "2026-04-16T14:59:03.574Z",
+    "updatedAt": "2026-04-16T14:59:03.574Z"
+  },
+  {
+    "day": 6,
+    "title": "test3",
+    "level": "中级",
+    "fullVideo": "/video/1776352753541-test.mp4",
+    "segment": "/video/1776352753541-test.mp4",
+    "sentences": [
+      {
+        "korean": "이 영상은 아직 문장 해설이 등록되지 않았습니다.",
+        "chinese": "该视频暂未录入逐句精听内容。",
+        "words": [
+          "문장 해설",
+          "등록되다"
+        ],
+        "note": "test3 已上传到视频模块。当前可先进行完整观看，后续可再补充片段和逐句讲解。"
+      }
+    ],
+    "ownerRole": "teacher",
+    "isPublished": true,
+    "id": 1776352753541,
+    "createdAt": "2026-04-16T15:19:13.541Z",
+    "updatedAt": "2026-04-16T15:19:13.541Z"
   }
 ]

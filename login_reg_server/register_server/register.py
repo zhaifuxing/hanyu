@@ -27,10 +27,48 @@ class RegisterForm(BaseModel):
     password: str
     invite_code: str | None = None
     inviteCode: str | None = None
+    role: str | None = None
 
 def hash_password(password: str) -> str:
     """对密码进行 SHA-256 哈希"""
     return hashlib.sha256(password.encode()).hexdigest()
+
+
+def normalize_role(role: str | None) -> str:
+    """将角色标准化为数据库支持的枚举值"""
+    normalized = (role or "STUDENT").strip().upper()
+    allowed_roles = {"STUDENT", "TEACHER", "CREATOR"}
+    if normalized not in allowed_roles:
+        raise HTTPException(status_code=400, detail="Invalid role")
+    return normalized
+
+
+def ensure_users_role_column(conn):
+    """兼容旧库：若 users 表缺少 role 列则补齐"""
+    role_column_exists = conn.execute(
+        text(
+            """
+            SELECT COUNT(*) AS count
+            FROM INFORMATION_SCHEMA.COLUMNS
+            WHERE TABLE_SCHEMA = DATABASE()
+              AND TABLE_NAME = 'users'
+              AND COLUMN_NAME = 'role'
+            """
+        )
+    ).scalar()
+
+    if role_column_exists:
+        return
+
+    conn.execute(
+        text(
+            """
+            ALTER TABLE users
+            ADD COLUMN role ENUM('STUDENT', 'TEACHER', 'CREATOR') NOT NULL DEFAULT 'STUDENT' AFTER password
+            """
+        )
+    )
+
 
 def ensure_schema(conn=None):
     """确保注册/登录所需的核心表存在"""
@@ -48,6 +86,7 @@ def ensure_schema(conn=None):
             id INT AUTO_INCREMENT PRIMARY KEY,
             email VARCHAR(255) NOT NULL UNIQUE,
             password VARCHAR(255) NOT NULL,
+            role ENUM('STUDENT', 'TEACHER', 'CREATOR') NOT NULL DEFAULT 'STUDENT',
             inviteCodeId INT NOT NULL,
             createdAt DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
             updatedAt DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
@@ -63,11 +102,13 @@ def ensure_schema(conn=None):
     if conn is not None:
         for sql in statements:
             conn.execute(text(sql))
+        ensure_users_role_column(conn)
         return
 
     with engine.begin() as local_conn:
         for sql in statements:
             local_conn.execute(text(sql))
+        ensure_users_role_column(local_conn)
 
 @app.on_event("startup")
 def on_startup():
@@ -122,6 +163,7 @@ def register_user(data: RegisterForm):
     try:
         with engine.begin() as conn:
             ensure_schema(conn)
+            role = normalize_role(data.role)
 
             invite_code = data.invite_code or data.inviteCode
             default_invite_code_id = get_or_create_default_invite_code(conn)
@@ -159,12 +201,13 @@ def register_user(data: RegisterForm):
             
             conn.execute(
                 text("""
-                    INSERT INTO users (email, password, inviteCodeId, createdAt, updatedAt)
-                    VALUES (:email, :password, :inviteCodeId, NOW(), NOW())
+                    INSERT INTO users (email, password, role, inviteCodeId, createdAt, updatedAt)
+                    VALUES (:email, :password, :role, :inviteCodeId, NOW(), NOW())
                 """),
                 {
                     "email": data.email,
                     "password": password_hash,
+                    "role": role,
                     "inviteCodeId": invite_code_id
                 }
             )

@@ -17,8 +17,6 @@ type ResourceItem = {
   ownerRole?: "teacher" | "creator";
 };
 
-const TEACHER_EMAILS = ["teacher@kanatara.com", "admin@kanatara.com", "test@kanatara.com"];
-
 const TeacherResourcesPage = () => {
   const { user, initializing } = useAuth();
   const [activeTab, setActiveTab] = useState<"all" | ResourceType>("all");
@@ -26,7 +24,7 @@ const TeacherResourcesPage = () => {
   const [resources, setResources] = useState<ResourceItem[]>([]);
   const [loading, setLoading] = useState(true);
 
-  const isAuthorized = !!user && TEACHER_EMAILS.includes(user.email);
+  const isAuthorized = user?.role === "TEACHER";
 
   const loadResources = async () => {
     const res = await fetch("/api/teacher/resources");
@@ -206,6 +204,7 @@ const UploadModal = ({ onClose, onUploaded }: { onClose: () => void; onUploaded:
         const formData = new FormData();
         formData.append("day", courseDay);
         formData.append("title", title);
+        formData.append("description", description);
         formData.append("level", courseLevel);
         formData.append("originUrl", courseOriginUrl);
         formData.append("sentences", sentencesText);
@@ -338,11 +337,16 @@ const UploadModal = ({ onClose, onUploaded }: { onClose: () => void; onUploaded:
           </div>
         ) : (
           <div className="border border-dashed border-warm-peach/30 rounded-lg p-4 text-center">
-            <input ref={fileInputRef} type="file" className="hidden" onChange={(e) => setFile(e.target.files?.[0] || null)} />
+            <input ref={fileInputRef} type="file" className="hidden" accept={type === "video" ? "video/*" : undefined} onChange={(e) => setFile(e.target.files?.[0] || null)} />
             <button type="button" className="px-4 py-2 rounded-lg border border-warm-peach/30" onClick={() => fileInputRef.current?.click()}>
               选择文件
             </button>
             <div className="text-xs text-warm-text-sub/70 mt-2">{file ? file.name : "未选择文件"}</div>
+            {type === "video" && (
+              <div className="text-[11px] text-warm-text-sub/60 mt-2">
+                普通视频上传后会自动进入视频模块，并分配新的 Day。
+              </div>
+            )}
           </div>
         )}
         <label className="flex items-center gap-2 text-sm text-warm-text-sub/80">

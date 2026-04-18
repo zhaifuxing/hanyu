@@ -1,4 +1,5 @@
 import type { NextApiRequest, NextApiResponse } from "next";
+import path from "path";
 import { readManagedResources } from "../../../lib/contentResourceStore";
 import { readVideoCourses } from "../../../lib/videoCourseStore";
 
@@ -26,9 +27,9 @@ const handler = (req: NextApiRequest, res: NextApiResponse) => {
           id: item.id,
           title: `[课程 Day ${item.day}] ${item.title}`,
           type: "video" as const,
-          description: "系统课程视频（支持精听）",
+          description: item.description || "系统课程视频（支持精听）",
           fileUrl: item.fullVideo,
-          fileName: `day${item.day}_full.mp4`,
+          fileName: path.basename(item.fullVideo),
           fileSize: "-",
           uploadDate: item.updatedAt.slice(0, 10),
           isPublished: item.isPublished,

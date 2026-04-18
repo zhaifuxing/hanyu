@@ -70,6 +70,8 @@ services:
     restart: always
     ports:
       - "3000:3000"
+    env_file:
+      - ./Kanatara/.env.example
     environment:
       NODE_ENV: development
       REDIS_URL: "redis://redis:6379"

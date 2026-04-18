@@ -47,6 +47,34 @@ def hash_password(password: str) -> str:
     """对密码进行 SHA-256 哈希"""
     return hashlib.sha256(password.encode()).hexdigest()
 
+
+def ensure_users_role_column(conn):
+    """兼容旧库：若 users 表缺少 role 列则补齐"""
+    role_column_exists = conn.execute(
+        text(
+            """
+            SELECT COUNT(*) AS count
+            FROM INFORMATION_SCHEMA.COLUMNS
+            WHERE TABLE_SCHEMA = DATABASE()
+              AND TABLE_NAME = 'users'
+              AND COLUMN_NAME = 'role'
+            """
+        )
+    ).scalar()
+
+    if role_column_exists:
+        return
+
+    conn.execute(
+        text(
+            """
+            ALTER TABLE users
+            ADD COLUMN role ENUM('STUDENT', 'TEACHER', 'CREATOR') NOT NULL DEFAULT 'STUDENT' AFTER password
+            """
+        )
+    )
+
+
 def ensure_schema(conn=None):
     """确保登录/注册所需的核心表存在"""
     statements = [
@@ -63,6 +91,7 @@ def ensure_schema(conn=None):
             id INT AUTO_INCREMENT PRIMARY KEY,
             email VARCHAR(255) NOT NULL UNIQUE,
             password VARCHAR(255) NOT NULL,
+            role ENUM('STUDENT', 'TEACHER', 'CREATOR') NOT NULL DEFAULT 'STUDENT',
             inviteCodeId INT NOT NULL,
             createdAt DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
             updatedAt DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
@@ -78,11 +107,13 @@ def ensure_schema(conn=None):
     if conn is not None:
         for sql in statements:
             conn.execute(text(sql))
+        ensure_users_role_column(conn)
         return
 
     with engine.begin() as local_conn:
         for sql in statements:
             local_conn.execute(text(sql))
+        ensure_users_role_column(local_conn)
 
 @app.on_event("startup")
 def on_startup():
@@ -135,7 +166,7 @@ def login_user(data: LoginForm, response: Response):
         with engine.begin() as conn:
             ensure_schema(conn)
             user = conn.execute(
-                text("SELECT id, email, password FROM users WHERE email=:email"),
+                text("SELECT id, email, password, role FROM users WHERE email=:email"),
                 {"email": data.email}
             ).fetchone()
         
@@ -179,7 +210,8 @@ def login_user(data: LoginForm, response: Response):
         return {
             "message": "Login success",
             "user_id": user.id,
-            "email": user.email
+            "email": user.email,
+            "role": user.role,
         }
     
     except HTTPException:
@@ -210,7 +242,7 @@ def get_me(session_id: Optional[str] = Cookie(None)):
         with engine.begin() as conn:
             ensure_schema(conn)
             user = conn.execute(
-                text("SELECT id, email FROM users WHERE id=:id"),
+                text("SELECT id, email, role FROM users WHERE id=:id"),
                 {"id": user_id}
             ).fetchone()
         
@@ -222,7 +254,8 @@ def get_me(session_id: Optional[str] = Cookie(None)):
         return {
             "user": {
                 "user_id": user.id,
-                "email": user.email
+                "email": user.email,
+                "role": user.role,
             }
         }
     
