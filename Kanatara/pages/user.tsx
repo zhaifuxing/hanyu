@@ -1,6 +1,12 @@
-import { FormEvent, useState } from "react";
+import { FormEvent, useEffect, useState } from "react";
 import { useAuth } from "../context/AuthContext";
 import { useAuthGuard } from "../hooks/useAuthGuard";
+
+const ROLE_LABEL: Record<string, string> = {
+  STUDENT: "普通用户",
+  TEACHER: "教师",
+  CREATOR: "博主",
+};
 
 const UserPage = () => {
   const { logout } = useAuth();
@@ -35,7 +41,7 @@ const UserPage = () => {
       <div className="flex items-center justify-between">
         <div>
           <h1 className="text-2xl font-bold text-warm-text">用户中心</h1>
-          <p className="text-warm-text-sub/70 text-sm">查看个人信息、积分、邀请码。未来将接入实名资料修改。</p>
+          <p className="text-warm-text-sub/70 text-sm">查看个人信息、权限等级与学习进度。</p>
         </div>
         <button onClick={logout} className="text-sm text-[#E2A946] underline">
           退出账号
@@ -49,8 +55,12 @@ const UserPage = () => {
           <h3 className="font-semibold text-warm-text">基本信息</h3>
           <p className="text-sm text-warm-text-sub/80">邮箱：{user?.email}</p>
           <p className="text-sm text-warm-text-sub/80">积分：{user?.points ?? 0}</p>
-          <p className="text-sm text-warm-text-sub/80">邀请码：KANATARA-2025</p>
-          <p className="text-xs text-warm-text-sub/50">提示：邀请码来自 InviteCode 表，可通过脚本生成。</p>
+          <p className="text-sm text-warm-text-sub/80">
+            权限等级：
+            <span className="inline-block ml-1 px-2 py-0.5 rounded-full text-xs font-medium bg-[#E2A946]/15 text-[#E2A946]">
+              {ROLE_LABEL[user?.role ?? ""] ?? "普通用户"}
+            </span>
+          </p>
         </div>
         <form
           className="bg-white rounded-2xl border border-warm-peach/20 p-5 space-y-4"
@@ -87,16 +97,19 @@ const UserPage = () => {
         <h3 className="font-semibold text-warm-text mb-2">学习进度</h3>
         <div className="grid md:grid-cols-3 gap-4 text-sm">
           <div className="p-4 border border-warm-peach/20 rounded-lg text-center">
-            <p className="text-3xl font-bold text-[#E2A946]">68%</p>
-            <p className="text-warm-text-sub/70">梯度课程完成度</p>
+            <p className="text-3xl font-bold text-[#E2A946]">—</p>
+            <p className="text-warm-text-sub/70">梯度学习进度</p>
+            <p className="text-xs text-warm-text-sub/50 mt-1">暂无数据</p>
           </div>
           <div className="p-4 border border-warm-peach/20 rounded-lg text-center">
-            <p className="text-3xl font-bold text-[#E2A946]">42</p>
-            <p className="text-warm-text-sub/70">累计任务</p>
+            <p className="text-3xl font-bold text-[#E2A946]">—</p>
+            <p className="text-warm-text-sub/70">单词学习进度</p>
+            <p className="text-xs text-warm-text-sub/50 mt-1">暂无数据</p>
           </div>
           <div className="p-4 border border-warm-peach/20 rounded-lg text-center">
-            <p className="text-3xl font-bold text-emerald-500">128h</p>
-            <p className="text-warm-text-sub/70">累计学习时长</p>
+            <p className="text-3xl font-bold text-emerald-500">—</p>
+            <p className="text-warm-text-sub/70">每日视频进度</p>
+            <p className="text-xs text-warm-text-sub/50 mt-1">暂无数据</p>
           </div>
         </div>
       </div>

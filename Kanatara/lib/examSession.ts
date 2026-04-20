@@ -3,6 +3,12 @@ export type ExamScore = {
   total: number;
 };
 
+export type ExamHistoryEntry = {
+  score: ExamScore;
+  submittedAt: string;
+  elapsedSeconds: number;
+};
+
 export type StoredExamSession = {
   examId: string;
   started: boolean;
@@ -11,6 +17,16 @@ export type StoredExamSession = {
   userAnswers: Record<string, number | null>;
   score: ExamScore | null;
   updatedAt: string;
+  /** 是否跳过听力 */
+  skipListening: boolean;
+  /** 考试开始时间戳 */
+  startedAt: string | null;
+  /** 交卷时间戳 */
+  submittedAt: string | null;
+  /** 本次用时（秒） */
+  elapsedSeconds: number;
+  /** 历史成绩记录 */
+  history: ExamHistoryEntry[];
 };
 
 export const createDefaultExamSession = (examId: string): StoredExamSession => ({
@@ -21,6 +37,11 @@ export const createDefaultExamSession = (examId: string): StoredExamSession => (
   userAnswers: {},
   score: null,
   updatedAt: new Date().toISOString(),
+  skipListening: false,
+  startedAt: null,
+  submittedAt: null,
+  elapsedSeconds: 0,
+  history: [],
 });
 
 const sanitizeAnswers = (value: unknown) => {

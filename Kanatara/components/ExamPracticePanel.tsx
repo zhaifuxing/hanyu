@@ -2,6 +2,11 @@ import { useRouter } from "next/router";
 import { useCallback, useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
 import type { ExamScore, StoredExamSession } from "../lib/examSession";
 
+const formatTime = (seconds: number) => {
+  const m = Math.floor(seconds / 60).toString().padStart(2, "0");
+  const s = (seconds % 60).toString().padStart(2, "0");
+  return `${m}:${s}`;
+};
 export type ClientExam = {
   id: string;
   title: string;
@@ -68,6 +73,23 @@ export const ExamPracticePanel = ({
   const [isDrawing, setIsDrawing] = useState(false);
   const [sessionStatus, setSessionStatus] = useState<"idle" | "loading" | "saving" | "saved" | "error">("idle");
   const [isResetting, setIsResetting] = useState(false);
+  const [elapsed, setElapsed] = useState(0);
+
+  useEffect(() => {
+    if (session.started && !session.score) {
+      if (session.startedAt) {
+        const start = new Date(session.startedAt).getTime();
+        const interval = setInterval(() => {
+          setElapsed(Math.floor((Date.now() - start) / 1000));
+        }, 1000);
+        return () => clearInterval(interval);
+      }
+    } else if (session.elapsedSeconds) {
+      setElapsed(session.elapsedSeconds);
+    } else {
+      setElapsed(0);
+    }
+  }, [session.started, session.score, session.startedAt, session.elapsedSeconds]);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -251,11 +273,9 @@ export const ExamPracticePanel = ({
 
     if (!session.started || session.score) {
       audio.pause();
-      audio.currentTime = 0;
+      if (!session.score) audio.currentTime = 0;
       return;
     }
-
-    audio.play().catch(() => undefined);
   }, [currentExam, session.currentTrackIndex, session.score, session.started, updateSession]);
 
   useEffect(
@@ -302,7 +322,10 @@ export const ExamPracticePanel = ({
     clearAnnotations();
     setPenEnabled(false);
     setSaveMessage(null);
-    setSession(createStartedSession(currentExam.id));
+    const newSession = createStartedSession(currentExam.id);
+    newSession.startedAt = new Date().toISOString();
+    newSession.skipListening = session.skipListening;
+    setSession(newSession);
   };
 
   const handleSubmit = () => {
@@ -318,7 +341,16 @@ export const ExamPracticePanel = ({
       },
       { correct: 0, total: totalQuestions },
     );
-    updateSession({ score });
+    const submittedAt = new Date().toISOString();
+    let elapsedSeconds = 0;
+    if (session.startedAt) {
+      elapsedSeconds = Math.floor((new Date(submittedAt).getTime() - new Date(session.startedAt).getTime()) / 1000);
+    }
+    const history = [...(session.history || [])];
+    if (score) {
+      history.push({ score, submittedAt, elapsedSeconds });
+    }
+    updateSession({ score, submittedAt, elapsedSeconds, history });
     onExamSubmitted?.({ examId: selectedExamId, score, answeredCount });
   };
 
@@ -469,14 +501,48 @@ export const ExamPracticePanel = ({
     <div className="space-y-4 rounded-2xl border border-warm-peach/20 bg-white p-6">
       <p className="text-sm text-warm-text-sub/80">试卷和你上次的作答记录会自动绑定到当前账号。点击“开始考试”后会自动载入听力音频。</p>
       {metaText ? <span className="text-xs text-warm-text-sub/70">当前试卷：{metaText}</span> : null}
+      <div className="flex items-center gap-2 mt-4 pt-4 border-t border-warm-peach/10">
+        <label className="flex items-center gap-2 text-sm text-warm-text cursor-pointer">
+          <input 
+            type="checkbox" 
+            checked={session.skipListening} 
+            onChange={(e) => updateSession({ skipListening: e.target.checked })} 
+            className="w-4 h-4 rounded border-warm-peach/40 text-[#E2A946] focus:ring-[#E2A946]"
+          />
+          <span>跳过听力（不做听力题，不显示音频播放器）</span>
+        </label>
+      </div>
     </div>
   );
 
   const renderStarted = () => (
     <>
-      <audio
-        ref={audioRef}
-        className="hidden"
+      <div className={`space-y-2 mb-4 ${session.skipListening ? "hidden" : "block"}`}>
+        <div className="flex items-center justify-between rounded-xl bg-white p-3 border border-warm-peach/20">
+          <div className="flex flex-col">
+            <span className="text-sm font-semibold text-warm-text">听力播放</span>
+            <span className="text-xs text-warm-text-sub/70">当前: {currentExam?.audioFiles[session.currentTrackIndex]?.name ?? "无"}</span>
+          </div>
+          <select 
+            className="text-xs border border-warm-peach/30 rounded px-2 py-1 bg-white outline-none focus:border-[#E2A946]"
+            onChange={(e) => {
+              if (audioRef.current) audioRef.current.playbackRate = parseFloat(e.target.value);
+            }}
+            defaultValue="1"
+            disabled={!!session.score}
+          >
+            <option value="0.5">0.5x</option>
+            <option value="0.75">0.75x</option>
+            <option value="1">1.0x (正常)</option>
+            <option value="1.25">1.25x</option>
+            <option value="1.5">1.5x</option>
+            <option value="2">2.0x</option>
+          </select>
+        </div>
+        <audio
+          ref={audioRef}
+          controls
+          className="w-full h-12 outline-none rounded bg-[#FFF9F5]"
         onEnded={() => {
           const lastIndex = Math.max((currentExam?.audioFiles.length ?? 1) - 1, 0);
           if (session.currentTrackIndex < lastIndex) {
@@ -485,6 +551,7 @@ export const ExamPracticePanel = ({
         }}
         preload="none"
       />
+      </div>
       <div className={`grid gap-6 ${embedded ? "" : "lg:grid-cols-[1.6fr,1fr]"}`}>
         <div className="space-y-3 rounded-2xl border border-warm-peach/20 bg-white p-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
@@ -535,7 +602,13 @@ export const ExamPracticePanel = ({
               <p className="text-xs text-warm-text-sub/70">作答区 · 自动保存</p>
               <p className="font-semibold text-warm-text">共 {totalQuestions} 题 · 已答 {answeredCount}</p>
             </div>
-            {session.score ? <span className="rounded-full bg-emerald-50 px-3 py-1 text-sm text-emerald-700">得分 {session.score.correct}/{session.score.total}</span> : null}
+            {session.score ? (
+              <span className="rounded-full bg-emerald-50 px-3 py-1 text-sm text-emerald-700">
+                得分 {session.score.correct}/{session.score.total} · 用时 {formatTime(session.elapsedSeconds || elapsed)}
+              </span>
+            ) : (
+              session.started ? <span className="rounded-full bg-warm-peach/20 px-3 py-1 text-sm text-warm-text/80 font-mono">用时 {formatTime(elapsed)}</span> : null
+            )}
           </div>
 
           {currentQuestion ? (
@@ -560,6 +633,7 @@ export const ExamPracticePanel = ({
                         type="radio"
                         name={`q-${currentQuestion.answerKeyId}`}
                         checked={session.userAnswers[currentQuestion.answerKeyId] === choice}
+                        disabled={!!session.score}
                         onChange={() =>
                           updateSession({
                             userAnswers: {
@@ -610,9 +684,30 @@ export const ExamPracticePanel = ({
           )}
 
           {session.score ? (
-            <div className="space-y-2">
-              <p className="text-sm font-semibold text-warm-text">结果回顾</p>
-              <div className="grid gap-2 sm:grid-cols-2">
+            <div className="space-y-4">
+              <div className="rounded-xl bg-[#FFF9F5] border border-warm-peach/30 p-4 shrink-0">
+                <h4 className="text-sm font-semibold text-warm-text mb-3">汇总统计</h4>
+                <div className="grid grid-cols-3 gap-2 text-center divide-x divide-warm-peach/20">
+                  <div>
+                    <p className="text-2xl font-bold text-emerald-600">{session.score.correct}</p>
+                    <p className="text-xs text-warm-text-sub">正确</p>
+                  </div>
+                  <div>
+                    <p className="text-2xl font-bold text-rose-500">{session.score.total - session.score.correct}</p>
+                    <p className="text-xs text-warm-text-sub">错误</p>
+                  </div>
+                  <div>
+                    <p className="text-2xl font-bold text-[#E2A946]">
+                      {Math.round((session.score.correct / session.score.total) * 100)}%
+                    </p>
+                    <p className="text-xs text-warm-text-sub">正确率</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="space-y-2">
+                <p className="text-sm font-semibold text-warm-text">结果回顾</p>
+                <div className="grid gap-2 sm:grid-cols-2">
                 {results.map((item) => (
                   <div key={item.answerKeyId} className={`rounded-md border p-2 text-sm ${item.correct ? "border-emerald-300 bg-emerald-50" : "border-rose-300 bg-rose-50"}`}>
                     <div className="flex items-center justify-between">
@@ -626,6 +721,22 @@ export const ExamPracticePanel = ({
                   </div>
                 ))}
               </div>
+              
+              {session.history && session.history.length > 0 && (
+                <div className="space-y-2 pt-4 border-t border-warm-peach/20">
+                  <p className="text-sm font-semibold text-warm-text">历史成绩 ({session.history.length}次)</p>
+                  <div className="space-y-2 max-h-40 overflow-y-auto pr-1">
+                    {[...session.history].reverse().map((entry, idx) => (
+                      <div key={idx} className="flex items-center justify-between text-xs bg-white border border-warm-peach/20 rounded p-2">
+                        <span className="text-warm-text-sub">{new Date(entry.submittedAt).toLocaleString()}</span>
+                        <span className="font-medium">
+                          得分: {entry.score.correct}/{entry.score.total} · 用时: {formatTime(entry.elapsedSeconds)}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
           ) : null}
         </div>
